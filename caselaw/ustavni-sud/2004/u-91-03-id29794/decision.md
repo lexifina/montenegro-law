@@ -1,0 +1,62 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2004-06-07
+date_basis: filed
+filed: "2004-06-07"
+number: "U br.91 /03"
+type: "Rjesenje"
+procedure: "U-PRAKSA"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U br.91 /03, iddok 29794)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 29794
+osporeni_akt: "Odluka o pristupanju izradi izmjena i dopuna Detaljnog urbanističkog plana Poslovni centar Kruševac – u Podgorici, u dijelu koji se odnosi na objekat VIII"
+---
+
+# U br.91 /03 (2004-06-07)
+
+```
+USTAVNI SUD REPUBLIKE CRNE GORE
+U br.91/03
+7. maj 2004.godine
+P o d g o r i c a
+
+Ustavni sud Republike Crne Gore, u sastavu: predsjednik prof.dr Radoje Korać i sudije – Radovan Krivokapić, Veselin Racković, Fetija Međedović i Zoran Smolović, na osnovu odredaba člana 113. stav 1. tačka 2. Ustava Republike Crne Gore, člana 20. stav 1. tačka 5., člana 53. stav 2. i člana 57. tač. 3. i 4. Zakona o Ustavnom sudu Republike Crne Gore (''Službeni list Republike Crne Gore'', br.21/93), na sjednici od 7. maja 2004.godine, donio je
+R J E Š E NJ E
+
+NE PRIHVATA SE inicijativa za pokretanje postupka za ocjenjivanje ustavnosti i zakonitosti odredbe člana 1. Odluke o pristupanju izradi izmjena i dopuna Detaljnog urbanističkog plana ''Poslovni centar Kruševac'' – u Podgorici, u dijelu koji se odnosi na objekat VIII (''Službeni list Republike Crne Gore – opštinski propisi'', br. 25/02) koju je donijela Skupština opštine Podgorica na sjednici od 12. decembra 2002. godine.
+
+ODBACUJE SE inicijativa za poketanje postupka za ocjenjivanje ustavnosti i zakonitosti Urbanističko- tehničkih uslova br. Up.08-352-1164-11656 od 13. februara 1994. godine.
+
+ODBACUJE SE zahtjev za donošenje privremene naredbe i obustavu izvršavanja pojedinačnih akata i radnji preduzetih na osnovu osporenih akata.
+
+O b r a z l o ž e nj e
+
+Ljiljana Radević, iz Podgorice, dala je inicijativu za pokretanje postupka za ocjenjivanje ustavnosti i zakonitosti akata označenih u dispozitivu ovog rješenja, navodeći: da Ustavni sud treba da utvrdi nesaglasnost dijela odredbe člana 4. koji se odnosi na objekat VIII i pripadajuću urbanističku parcelu, Odluke o detaljnom urbanističkom planu ''Poslovni centar Kruševac'' u Podgorici (''Službeni list Republike Crne Gore – opštinski propisi'' br. 29/92) Zona B i izdatih Urbanističko-tehničkih uslova za taj objekat od njegove novacije izvršene 2. marta 2000. godine prihvatanjem najpovoljnijeg – prvoplasiranog rada ''ARS'' autora Svetlane – Kane Radević, po konkursu za izradu idejno arhitektonsko-urbanističkog rješenja objekta VIII koji je decembra 1999. godine raspisao Društveni fond za gradjevinsko zemljište, poslovni prostor i puteve Podgorica, kao i nesaglasnost Odluke o izmjenama i dopunama navedenog DUP-a, sa istih razloga; da je planirani objekat VIII i pripadjuća urbanistička parcela nesaglasan sa crtežima umjetničkog-autorskog djela ARS u odnosu na: geometrijski oblik; horizontalni gabarit, horizontalne dimenzije, dužinu, širinu, vertikalni gabrit- spratnost, visinu, lokaciju objekta, presjeke fasade, unutrašnju dispoziciju ulaza za stanovanje, garažnih mjesta, skloništa, uredjenje slobodnih površina i dr; da je raspisivač konkursa preuzeo obaveze iz člana 2, 7. 1 i 7. 2 konkursa da najpovoljnije arhitektonsko urbanističko idejno rješenje oglasom ustupi invesitorima; da se osporenim aktima Skupštine opštine Podgorica suprotno odredbama člana 29. stav 2. Univerzalne deklaracije o ljudskim pravima ograničava pravo autoru prvoplasiranog umjetničkog dijela da bude priznat u postupku ustupanja putem oglasa idejno arhitektonsko-urbanističkog rješenja i pravo naslednika za iskorišćavanjem autorskog djela na citiranoj urbanističkoj parceli; da je 31. jula 2003. godine, pojedinačnim aktom, nezakonito izvršen prenos prava korišćenja na spornoj katastarskoj parceli sa Opštine Podgorica na preduzeće ''Promocija plus'' DOO Podogrica, koje u to vrijeme nije bilo čak ni registrovano kod Privrednog suda u Podgorici; da je Ministarstvo zaštite životne sredine i uredjenja prostora rješenjem br. 0602-3018/03 od 17. septembra 2003. godine, preduzeću DOO Zetagradnja izdalo gradjevinsku dozvolu za izgradnju osporenog objekta, iako to preduzeće nema ni pravo svojine, ni pravo korišćenja na zemljištu na kojem gradi. Istovremeno, zahtijevala je da Sud naredi obustavu izvršavanja akata i radnji preduzetih na osnovu osporenih akata.
+
+Ustavni sud je, nakon razmatranja sadržine osporene odredbe člana 1. Odluke, u dijelu koji se odnosi na objekat VIII, utvrdio da nema osnova za pokretanje postupka za ocjenjivanje njene ustavnosti i zakonitosti, a da se odbaci inicijativa za pokretanje postupka za ocjenjivanje ustavnosti i zakonitosti osporenih Urbanističko tehničkih uslova.
+
+Osporenom odredbom Odluke propisano je da se pristupa izradi izmjena i dopuna Detaljnog urbanističkog plana ''Poslovni centar- Kruševac'' u Podgorici (''Službeni list Republike Crne Gore'', opštinski propisi'', br. 29/92) za zonu B (član 1.).
+
+Osporenim urbanističko-tehničkim uslovima za izgradnju stambeno poslovnog objekta V i VIII utvrdjena je lokacija planiranih objekata, namjene objekata, parcelacija, regulacija i nivelacija, horizontalni i vertikalni gabariti, oblikovanje prostora i primjena materijala, uredjenje terena, pješačke komunikacije, opšti i posebni uslovi (uslovi za zaštitu i očuvanje životne sredine i uslovi od nteresa za ONO), prirodni uslovi, tehnička dokumentacija, saobraćaj, elektrotehnička infrastruktura, telekomunikacije i elektroenergetika.
+
+Ustavom Republike Crne Gore propisano je: da se zakonom u skladu sa Ustavom uredjuje način ostvarivanja sloboda i prava ako je to nephodno za njihovo ostvarivanje i druga pitanja od interesa za Republiku (član 12. tačka 1. i 4.); da gradjani u lokalnoj samoupravi odlučuju neposredno i preko slobodno izabranih predstavnika o odredjenim javnim i drugim poslovima od neposrednog interesa za lokalno stanovništvo (član 66. stav 3.); da zakon mora biti saglasan sa Ustavom, a drugi propis i opšti akt sa Ustavom i zakonom (član 107.).
+
+Zakonom o planiranju i uredjenju prostora (''Službeni list Republike Crne Gore'', br. 16/95 i 22/95) propisano je: da se izradi prostornog i urbanističkog plana pristupa na osnovu odluke Skupštine Republike odnosno Skupštine jednice lokalne samouprave nadležne za donošenje plana, kojom se odredjuje vrsta plana, teritorija, odnosno područje koje plan obuhvata; način finansiranja i iznos finansijskih sredstava potrebnih za izradu plana; rokovi izrade plana, vrijeme za koje se plan donosi kao i organ, odnosno preduzeće ili ustanova koja će se starati o pripremnim poslovima na izradi i donošenju plana (član 19); da je organ jednice lokalne uprave obavezan da obavijesti ministarstvo nadlžno za poslove uredjenja prostora o donošenju odluke o pristupanju izradi prostornog i urbanističkog plana (člana 24), da prostorni plan jedinice lokalne samouprave, generalni urbanistički plan, urabnistički plan naselja, detaljni urbanistički plan i urbanistički projekat donosi skupština jedinice lokalne samouprave (član 34. stav 2), da se izmjene i dopune prostornog i urbanističkog plana vrše na način i po postupku utvrdjenom ovim zakonom za izradu i donošenje plana (član 41.stav 1), da rješenje o lokaciji za izgradnju objekata sadrži, naročito: osnovne podatke o investitoru, orjentacioni gabarit objekta; vrstu i namjenu objekta ili radova koje treba izvesti, kao i druge podatke od značaja za izradu tehničke dokumentacije; da su sastavni dio rješenja iz stava 1. ovog člana i urbanističko-tehnički uslovi koji sadrže, naročito: namjenu objekta; situaciju terena (situacioni plan) s granicama urbanističke parcele i odnosima prema susjednim parcelama, odnosno mjesta izgradnje objekta ili izvodjenje radova kojima se prostor privodi namjeni predvidjenoj prostornim, odnosno urbanističkim planom (član 54. stav 1 i 2 alineja 1.i 2.).
+
+Iz citiranih odredaba Ustava Republike Crne Gore proizilazi, da se zakonom, pored ostalog, uredjuju i druga pitanja od interesa za Republiku. Saglasno tome, Republika je Zakonom o planiranju i uredjenju prostora uredila pitanje planiranja prostora, tako što je propisala više vrsta planova, njhov sadržaj i detaljan postupak njihovog donošenja. Iz odredbi čl. 18. do 34. Zakona proizilazi da se radi o strogo formalnom postupku i da je u donošenju planova obezbijedjeno učešće državnih organa, organa lokane samouprave, stručnih organa, privrednih subjekata i gradjana, kako bi doneseni plan bio izraz potreba i interesa svih ovih subjekata. Odredbama člana 34. Zakona propisano je, izmedju ostalog, da prostorni plan jedinice lokalne samouprave, generalni urbanistički plan, urbanistički plan naselja, detaljni urbnistički plan i urbanistički projekat donosi skupština jedinice lokane samoprave, dok je odredbama člana 41. stav 1. ovog Zakona, propisano da se izmjene i dopune prostornog i urbanističkog plana vrše na način i po postupku utvrdjenom ovim zakonom za izradu i donošenje plana. Iz Zakona dalje proizilazi da se izradi prostornog i urbanističkog plana pristupa na osnovu odluke skupštine jedinice lokane samouprave nadležne za donošenje plana kojom se odredjuje: vrsta plana, teritorija odnosno područje koje plan obuhvata, način finansiranja i iznos finansijskih sredstava potrebnih za izradu plana, rokovi izrade plana, vrijeme za koje se plan donosi, kao i organ odnosno preduzeće ili ustanova koja će se starati o pripremnim poslovima na izradi i donošenju plana. Nadalje, organ jedinice lokalne uprave obavezan je da obavijesti Ministarstvo nadležno za poslove uredjenja prostora o donošenju odluke o pristupanju izradi prostornog i urbanističkog plana. U konkretnom slučaju, Skupština opštine je osporenom Odlukom, saglasno odredbama člana 19. i 41. stav 1. Zakona o planiranju i uređenju prostora, odredila područje koje obuhvataju izmjene i dopune plana, iznos finansijskih sredstava potrebnih za izradu izmjena i dopuna plana i pravno lice koje će obezbijediti ta sredstva, rokove za izradu plana, vrjeme za koje se plan donosi, kao i organ koji će obavljati pripremne poslove na izradi i donošenju izmjena i dopuna Plana. Uz to, nadležni organ opštine Podgorica je aktom br. 08-351/03-195 od 22. januara 2003. godine, saglasno obavezi utvrdjenoj odredbom člana 24. istog Zakona, obavijestio Ministarstvo zaštite životne sredine i uredjenja prostora o donošenju osporene Odluke o pristupanju izradi izmjena i dopuna Detaljnog urbanističkog plana ''Poslovni centar – Kruševac''. Iz izloženog proizilazi, da je Skupština opštine Podgorica osporenu Odluku donijela po zakonom propisanom postupku za donošenje prostornih i urbanističkih planova, pa ista, a samim tim i osporeni dio odrebe člana 1, nije nesaglasna sa Ustavom i zakonom. Pri tome, Ustavni sud saglasno odredbama člana 113. Ustava Republike Crne Gore, nije nadležan da ocjenjuje pojedine djelove tehničke dokumentacije sadržane u Elaboratu za izradu plana, kao ni plansko rješenje na konkretnom zemljištu i opravdanost pojednih urbanističko-tehničkih rješenja, što se pored ostalog zahtijevalo podnijetom inicijativom. Ustavni sud, takodje nije nadležan da odlučuje o sporovima o autorskim i imovinskim pravima na gradjevinskom zemljištu, jer o tim sporovima saglasno odredbama člana 16. stav 2. tačka a. i člana 20. stav 1. tačka 4. Zakona o sudovima (''Službeni list Republike Crne Gore'', br.5/02) odlučuje nadležni sud.
+
+Osim toga, Ustavni sud je utvrdio da ni osporeni Urbanističko- tehnički uslovi ne mogu biti predmet ocjene ustavnosti i zakonitosti pred ovim Sudom, jer se ne radi o aktu kojim se ustanovaljavaju prava i obaveze građana, već o aktu koji se saglasno odredbama člana 54. Zakona o planiranju i uredjenju prostora, donosi u konkretnoj upravnoj stvari kao sastavni dio pojedinačnog akta- rješenja o lokaciji za izgradnju objekta, odnosno da ne postoje procesne pretpostavke za vodjenje postupka i odlučivanje.
+
+S obzirom, da Ustavni sud u ovom predmetu nije prihvatio inicijativu, to nema procesnih pretpostavki da, saglasno odredbama člana 115. stav 2. Ustava Republike Crne Gore, naredi obustavu izvršavanja pojedinačnih akata i radnji preduzetih na osnovu osporenih akata.
+
+Na osnovu iznijetih razloga riješeno je kao u dispozitivu rješenja.
+
+PREDSJEDNIK
+USTAVNOG SUDA REPUBLIKE CRNE GORE, Prof.dr Radoje Korać
+PREDSJEDNIK
+REDAKCIONE KOMISIJE,
+Veselin Racković
+SUDIJA IZVJESTILAC,
+Zoran Smolović
+```
