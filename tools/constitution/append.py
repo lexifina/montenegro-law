@@ -1,0 +1,123 @@
+"""Constitutional laws for the implementation of the Constitution of Montenegro (Ustav, član 158).
+
+Recreates, in the repository's layout for laws (zakon/<year of publication>/<PIS id>/README.md + clan-NNN.md),
+the constitutional laws adopted with the Constitution and its amendments, as published in the Službeni list
+Crne Gore and served by the official legal information system (sluzbenilist.me, PIS):
+
+  334833  Ustavni zakon za sprovođenje Ustava Crne Gore            (SL CG 1/2007,   in force 2007-10-22)
+  336182  Ustavni zakon za sprovođenje Amandmana I do XVI          (SL CG 38/2013,  in force 2013-07-31)
+  397528  Ustavni zakon za sprovođenje Amandmana XVII do XXI       (SL CG 126/2026, in force 2026-08-24)
+
+The text layer of each official PDF (https://www.sluzbenilist.me/propisi/<id>/download) is kept, as extracted,
+in tools/constitution/sources/<id>.txt; the sha256 of each PDF is recorded below and in the act's README. This
+script splits that text into articles (a paragraph ends where a line ends with . : or ; and the next line starts
+a new sentence; a numbered item "1) " always starts a line) and, with --commit, makes one commit per act, oldest first.
+
+Usage (stdlib only), from the repository root:
+    python tools/constitution/append.py [--check-pdf <dir with downloaded PDFs>] [--commit]
+"""
+import argparse, hashlib, os, re, subprocess
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+ACTS = [
+    dict(id='334833', year='2007', date='2007-10-22', published='2007-10-25', gazette='Službeni list Crne Gore, broj 1/2007',
+         title='Ustavni zakon za sprovođenje Ustava Crne Gore', script='cyr',
+         author='Ustavni zakon za sprovođenje Ustava Crne Gore <ustavni-zakon-2007@sluzbenilist.invalid>',
+         sha='7c1a1648b04f73547288a3a2d25728293716860d28ea9769032705a46619036d',
+         note='Text as first published (SL CG 1/2007). Later amendments (SL CG 9/2008, 4/2009, 71/2009 and 22/2010) '
+              'are not applied here.'),
+    dict(id='336182', year='2013', date='2013-07-31', published='2013-08-02', gazette='Službeni list Crne Gore, broj 38/2013',
+         title='Ustavni zakon za sprovođenje Amandmana I do XVI na Ustav Crne Gore', script='lat',
+         author='Ustavni zakon za sprovođenje Amandmana I do XVI <ustavni-zakon-2013@sluzbenilist.invalid>',
+         sha='42326237498fa592b31e442beed7f572eac5959cdf26be341112bf77d303b2e1',
+         note='In force on the day of proclamation (član 9), 31 July 2013 (proclamation decision of that day).'),
+    dict(id='397528', year='2026', date='2026-08-24', published='2026-08-26', gazette='Službeni list Crne Gore, broj 126/2026',
+         title='Ustavni zakon za sprovođenje Amandmana XVII do XXI na Ustav Crne Gore', script='lat',
+         author='Ustavni zakon za sprovođenje Amandmana XVII do XXI <ustavni-zakon-2026@sluzbenilist.invalid>',
+         sha='8748e137588093c9d3a49db6b0aaa37e3487b4e611d01c26942b8a2a6225c16e',
+         note='In force on the day of proclamation (član 4), 24 August 2026 (PIS: Datum stupanja na snagu 24.08.2026).'),
+]
+ART = re.compile(r'^(?:Član|Члан)\s+(\d+)$')
+END = re.compile(r'^(?:СУ-СК Број|SU-SK Broj|Broj:)')
+NEWSTART = re.compile(r'^(?:\d+\)|[A-ZČĆŠŽĐА-ЯЂЈЉЊЋЏ„"])')
+
+
+def articles(text):
+    lines = [re.sub(r'\s+', ' ', l).strip() for l in text.split('\n')]
+    lines = [l for l in lines if l and not re.fullmatch(r'\d+', l)]
+    # the law itself starts at its own first article (after the proclamation decision)
+    start = next(i for i, l in enumerate(lines) if ART.match(l))
+    arts, cur = [], None
+    for l in lines[start:]:
+        if END.match(l):
+            break
+        m = ART.match(l)
+        if m:
+            cur = [int(m.group(1)), []]; arts.append(cur); continue
+        paras = cur[1]
+        if paras and not re.match(r'\d+\) ', l) and not (re.search(r'[.:;]$', paras[-1]) and NEWSTART.match(l)):
+            paras[-1] += ' ' + l
+        else:
+            paras.append(l)
+    return arts
+
+
+def write(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8', newline='\n') as f:
+        f.write(text)
+
+
+def build(act):
+    src = open(os.path.join(ROOT, 'tools', 'constitution', 'sources', act['id'] + '.txt'), encoding='utf-8').read()
+    arts = articles(src)
+    folder = os.path.join(ROOT, 'zakon', act['year'], act['id'])
+    word = 'Члан' if act['script'] == 'cyr' else 'Član'
+    rows = []
+    for n, paras in arts:
+        fn = 'clan-%03d.md' % n
+        write(os.path.join(folder, fn), '# %s %d\n%s\n' % (word, n, '\n'.join(paras)))
+        rows.append('| %s %d | [%s](%s) | 0 |  |' % (word, n, fn, fn))
+    url = 'https://www.sluzbenilist.me/propisi/' + act['id']
+    readme = ['# ' + act['title'], '',
+              '%s · 1 versions, from %s (latest in force: %s) · <%s>' % (act['title'], act['date'], act['date'], url), '',
+              '| Provision | File | Changes | Last changed |', '| --- | --- | ---: | --- |'] + rows + [
+              '', 'Constitutional law adopted under Article 158 of the Constitution (Ustav Crne Gore). '
+              '%s, published %s. %s' % (act['gazette'], act['published'], act['note']), '',
+              'Official text: <%s/download> (sha256 `%s`).' % (url, act['sha'])]
+    write(os.path.join(folder, 'README.md'), '\n'.join(readme) + '\n')
+    return folder, len(arts)
+
+
+def commit(act, n):
+    url = 'https://www.sluzbenilist.me/propisi/' + act['id']
+    name, mail = act['author'][:-1].split(' <')
+    env = dict(os.environ, GIT_AUTHOR_NAME=name, GIT_AUTHOR_EMAIL=mail, GIT_AUTHOR_DATE=act['date'] + 'T12:00:00+0200',
+               GIT_COMMITTER_NAME='Lexifina', GIT_COMMITTER_EMAIL='montenegro-law@lexifina.com')
+    env.pop('GIT_COMMITTER_DATE', None)
+    msg = ('%s\n\n%s (%s), %d articles. Constitutional law under Article 158 of the Constitution.\n\n'
+           'Law: %s\nKind: constitution\nEnacted: %s\nPublished: %s\nIn-force: %s\nSource: %s\n'
+           % (act['title'], act['title'], act['gazette'], n, act['title'], act['date'], act['published'], act['date'], url))
+    git = ['git', '-C', ROOT, '-c', 'user.name=Lexifina', '-c', 'user.email=montenegro-law@lexifina.com']
+    subprocess.run(git + ['add', '--sparse', 'zakon/%s/%s' % (act['year'], act['id']), 'tools/constitution/append.py',
+                          'tools/constitution/sources/%s.txt' % act['id']], check=True)
+    subprocess.run(git + ['commit', '-q', '-m', msg], check=True, env=env)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--check-pdf')
+    ap.add_argument('--commit', action='store_true')
+    a = ap.parse_args()
+    for act in ACTS:
+        if a.check_pdf:
+            h = hashlib.sha256(open(os.path.join(a.check_pdf, act['id'] + '.pdf'), 'rb').read()).hexdigest()
+            assert h == act['sha'], (act['id'], h)
+        folder, n = build(act)
+        print(act['id'], n, 'articles')
+        if a.commit:
+            commit(act, n)
+
+
+if __name__ == '__main__':
+    main()
