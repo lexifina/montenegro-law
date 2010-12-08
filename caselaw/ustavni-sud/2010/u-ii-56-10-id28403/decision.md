@@ -1,0 +1,68 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2010-12-08
+date_basis: text
+filed: "2010-10-06"
+number: "U-II br. 56/10"
+type: "Odluka"
+procedure: "U-II Postupak za ocjenu saglasnosti drugih propisa i opštih akata sa Ustavom i zakonom"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-II br. 56/10, iddok 28403)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 28403
+osporeni_akt: "Odluka Skupštine Glavnog grada –Podgorice o raspolaganju gradjevinskim zemljištem u 2010 godini (član 4)"
+---
+
+# U-II br. 56/10 (2010-12-08)
+
+```
+Ustavni sud Crne Gore u sastavu: predsjednik dr Milan Marković i sudije - Desanka Lopičić, Miodrag Iličković, Fetija Međedović, Đole Sekulović i Miodrag Latković, na osnovu odredaba člana 149 stav 1 tačka 2 Ustava Crne Gore, člana 32 tačka 9 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08), na sjednici od 8. decembra 2010. godine, većinom glasova, donio je
+
+O D L U K U
+
+ODBIJA SE predlog za utvrđivanje neustavnosti i nezakonitosti odredbe člana 4 Odluke o raspolaganju građevinskim zemljištem u 2010. godini (»Službeni list Crne Gore - opštinski propisi«, br.16/10), koju je donijela Skupština Glavnog grada - Podgorice, na sjednici od 16.,19. i 20. aprila 2010. godine.
+
+Ova odluka objaviće se u »Službenom listu Crne Gore« i »Službenom listu Crne Gore - opštinski propisi«
+
+O b r a z l o ž e nj e
+
+Predlogom pet poslanika Socijalističke narodne partije u Skupštini Crne Gore, pokrenut je postupak za ocjenu ustavnosti i zakonitosti odredbe člana 4 Odluke, navedene u izreci.
+
+U predlogu se u suštini istče: da je osporena odredba Odluke suprotna odredbama člana 45 stav 1 alineja 9 Zakona o lokalnoj samoupravi, člana 6 stav 1 i člana 29 stav 2 Zakona o državnoj imovini, Uredbi Vlade Crne Gore i Statutu Glavnog grada, jer je ovim propisima utvrđeno da imovinom opštine, shodno njenoj namjeni, raspolaže Skupština, odnosno nadležni organ opštine u skladu sa zakonom i statutom i da nije propisano da prenos prava na građevinskom zemljištu može vršiti gradonačelnik. Takođe navode, da iz odredaba Ustava, Zakona o lokalnoj samoupravi i Zakona o državnoj imovini nesumnjivo proizilazi da imovinom Glavnog grada raspolaže Skupština Glavnog grada i da nepokretnim i pokretnim stvarima i drugim dobrima u državnoj imovini, na kojima određena svojinska ovlašćenja vrši Glavni grad, u postupku propisanim Zakonom o državnoj imovini i podzakonskim aktima Vlade.
+
+U odgovoru donosioca akta na predlog navodi se: da je Skupština Glavnog grada, polazeći od Ustavom i Zakonom o lokalnoj samoupravi datih ovlašćenja, donijela Odluku o raspolaganju građevinskim zemljištem u 2010. godini, kao opšti pravni akt, kojom je u skladu sa Programom uređenja prostora Glavnog grada za 2010. godinu, koje će biti predmet raspolaganja u 2010. godini, radi izgradnje objekata predviđenih planskom dokumentacijom i odredila da su predmet raspolaganja urbanističke parcele na kojima u 2009. godini, nije prenijeto pravo, navodeći pri tom brojeve parcela, njihovu namjenu i površinu; da je na taj način, u skladu sa svojim nadležnostima odlučila o predmetu prenosa na građevinskom zemljištu u 2010. godini, a osporenim članom 4 Odluke odredila da će prenos prava na tim urbanističkim parcelama vršiti Gradonačelnik, u skladu sa propisima kojima je uređen način i postupak prenosa; da iz navedene odredbe Odluke ne proizilazi pravo Gradonačelnika da raspolaže građevinskim zemljištem, na način da on odlučuje o parcelama koje će se prenijeti, već samo da u izvršenju ove odluke vrši prenos parcela o kojima je u funkciji raspolaganja već odlučila Skupština i to u skladu sa propisima kojima je uređen način i postupak prenosa, što je u funkciji izvršnog organa Glavnog grada; da na to ukazuje i član 5 Odluke kojim je propisano da će ukoliko se tokom kalendarske godine ukaže potreba za prenos prava raspolaganja građevinskim zemljištem, mimo zemljišta iz čl. 2 i 3 ove odluke, Skupština Glavnog grada odlučiti posebnom odlukom; da je u postupku prenosa prava raspolaganja građevinskim zemljištem Gradonačelnik saglasno osporenoj odredbi Odluke dužan da postupa u skladu sa Uredbom Vlade, kojom je uređen način, postupak, zaključenje ugovora, uslovi prodaje i davanje u zakup državne imovine, donoseći, pri tom, pojedinačna akta za izvršenje ove odluke, za šta kroz podnošenje izvještaja o radu najmanje jednom godišnje odgovara Skupštini Glavnog grada i da Skupština kao predstavnički organ građana Glavnog grada, koji donosi propise i opšte akte, ne može sprovoditi upravni postupak, koji se vodi u postupku prenosa imovine.
+
+Ustavni sud je nakon razmatranja sadržine osporene odredbe člana 4 Odluke, utvrdio da nije nesaglasna sa Ustavom i zakonom.
+
+Ustavom Crne Gore propisano je: da se zakonom, u skladu sa Ustavom, uređuje način ostvarivanja ljudskih prava i sloboda, kada je to neophodno za njihovo ostvarivanje i uređuje sistem lokalne samouprave (član 16 tač. 1 i 4); da opština ima svojstvo pravnog lica, da opština donosi statut i opšte akte i da su organi opštine skupština i predsjednik (član 115); da opština vrši određena svojinska ovlašćenja na stvarima u državnoj svojini u skladu sa zakonom i da opština ima imovinu (član 116 st. 1 i 2); da je opština samostalna u vršenju svojih nadležnosti (član 117 stav 1) i da zakon mora biti saglasan sa Ustavom i potvrđenim međunarodnim ugovorima, a drugi propis mora biti saglasan sa Ustavom i zakonom (član 145).
+
+Zakonom o lokalnoj samoupravi (»Službeni list Republike Crne Gore«, br. 42/03, 28/04, 75/05 i 13/06 i »Službeni list Crne Gore« br. 88/09 i 03/10) propisano je da imovinu opštine čine nepokretne i pokretne stvari, novčana sredstva, hartije od vrijednosti i druga imovinska prava, u skladu sa zakonom, da opština raspolaže i upravlja svojom imovinom shodno njenoj namjeni, u skladu sa zakonom i dobrom praksom ekonomskog i finansijskog menadžmenta; da su opština i javne službe čiji je ona osnivač dužne da vode evidenciju o svojoj imovini i da se Imovina opštine iskazuje u skladu sa zakonom. (član 40); da su organi opštine skupština opštine i predsjednik opštine, da je skupština predstavnički organ građana opštine i da je predsjednik opštine izvršni organ opštine (član 41); da skupština donosi statut;donosi propise i druge opšte akte; donosi planove i programe razvoja opštine; donosi lokalna planska dokumenta; donosi program uređenja prostora, raspolaže imovinom i razmatra izvještaje predsjednika opštine (član 45 stav 1 tač. 1, 2,3,4,5, 9 i 19 ); da predsjednik opštine predstavlja i zastupa opštinu, odgovoran je za izvršavanje odluka i drugih akata koje donosi skupština i donosi akte za njihovo izvršavanje i vrši i druge poslove utvrđene zakonom, statutom i drugim aktima opštine (član 57 tač. 1,12 i 14) i da za vršenje poslova iz svoje nadležnosti predsjednik opštine odgovara skupštini i da u slučaju nezakonitog vršenja ili nevršenja prenesenih i povjerenih poslova, Vlada obavještava skupštinu i predlaže preduzimanje mjera (član 59 stav 1 i 3).
+
+Zakonom o državnoj imovini (»Službeni list Crne Gore« br. 21/09) propisano je, da se ovim zakonom uređuje korišćenje, upravljanje i raspolaganje stvarima i drugim dobrima koja pripadaju Crnoj Gori ili lokalnoj samoupravi (član 1); da je vlasnik stvari u državnoj svojini Crna Gora, da određena svojinska ovlašćenja na stvarima u državnoj svojini vrše opštine na način propisan ovim zakonom, da svojinska ovlašćenja na stvarima u državnoj svojini vrše i drugi subjekti: državni organi, organi lokalne samouprave i javnih službi čiji je osnivač Crna Gora, odnosno lokalna samouprava i drugi organi i organizacije koji koriste sredstva budžeta ili upravljaju državnom imovinom, u skladu sa zakonom i drugim propisom donesenim na osnovu zakona (član 4); da imovinska prava i ovlašćenja u pogledu državne imovine vrši Vlada Crne Gore, odnosno organ jedinice lokalne samouprave određen zakonom i statutom opštine, odnosno Skupština Crne Gore iznad određene vrijednosti, pod uslovima i na način utvrđen ovim zakonom, ako posebnim zakonom nije drukčije određeno i da nadležni organi javne službe vrše imovinska prava i ovlašćenja u pogledu državne imovine koja je na njih prenesena, pod uslovima i na način utvrđen ovim zakonom, ako posebnim zakonom nije drukčije određeno (član 6); da nepokretnim i pokretnim stvarima i drugim dobrima u državnoj imovini, na kojima svojinska ovlašćenja vrši Crna Gora, raspolaže Vlada ukoliko ovim zakonom nije drukčije određeno, da nepokretnim i pokretnim stvarima i drugim dobrima u državnoj imovini, na kojima određena svojinska ovlašćenja vrši opština, raspolaže nadležni organ opštine u skladu sa ovim zakonom i statutom, da o raspolaganju stvarima i drugim dobrima u državnoj imovini iznad vrijednosti od 150.000.000 € , na predlog Vlade, odlučuje Skupština Crne Gore (član 29) i da se prodaja i davanje u zakup stvari i drugih dobara u državnoj imovini vrši javnim nadmetanjem ili na osnovu prikupljenih ponuda, a izuzetno neposrednom pogodbom i da način, postupak, zaključenje ugovora, uslove prodaje i davanja u zakup državne imovine propisuje Vlada (član 40 st. 1 i 4).
+
+Osporenom odredbom Odluke propisano je da će prenos prava na građevinskom zemljištu iz člana 2 ove odluke vršiti Gradonačelnik, u skladu sa propisima kojima je uređen način i postupak prenosa.
+
+Iz citiranih odredaba Ustava i zakona proizilazi da građani u lokalnoj samoupravi odlučuju neposredno i preko slobodno izabranih predstavnika, da uređuju i upravljaju određenim javnim i drugim poslovima u interesu lokalnog stanovništva, da je osnovni oblik lokalne samouprave opština ,da opština ima svojstvo pravnog lica, da ima imovinu, da su organi opštine skupština opštine i predsjednik opštine, da je skupština predstavnički organ građana, a predsjednik opštine izvršni organ opštine, da skupština donosi propise i druge opšte akte, da raspolaže imovinom, a da predsjednik opštine predstavlja i zastupa opštinu i da je odgovoran za izvršenje odluka i drugih akata koje donosi skupština i donosi akte za njihovo izvršavanje.
+
+Kada je predmet ustavnosudske ocijene propis, koji se u pravilu donosi radi sprovođenja zakona, on mora biti u skladu sa zakonom na osnovu kojeg je donesen, a samim tim i sa Ustavom. U postupku ocjene njegove ustavnosti i zakonitosti ispituje se, stoga, je li on donesen od strane ovlašćenog organa, da li je donosilac imao zakonsko ovlašćenje za njegovo donošenje (pravni osnov za donošenje) i odgovara li propis po svom sadržaju okvirima koje mu je odredio zakon.
+
+Saglasno ustavnom i zakonskom ovlašćenju Skupština Glavnog grada -Podgorica, je donijela Odluku o raspolaganju građevinskim zemljištem u 2010. godini, kojom je, u skladu sa Programom uređenja prostora Glavnog grada za 2010. godinu, odredila građevinsko zemljište koje će biti predmet raspolaganja u 2010. godini, radi izgradnje objekata predviđenih planskom dokumentacijom. Predmet raspolaganja građevinskim zemljištem su urbanističke parcele određene po broju, namjeni i površini u članu 2 ove odluke, na kojima nije prenijeto pravo.
+Pravni osnov, naveden u preambuli Odluke, sadržan je u članu 45 stav 1 tačka 9 Zakona o lokalnoj samoupravi i članu 29 stav 2 Zakona o državnoj imovini.
+Naime, tim odredbama propisano je da je skupština opštine, kao predstavnički organ, ovlašćena da donosi opšte akte i da raspolaže imovinom i da nepokretnim i pokretnim stvarima i drugim dobrima u državnoj imovini, na kojima određena svojinska ovlašćenja vrši opština, raspolaže nadležni organ opštine u skladu sa ovim zakonom i statutom.
+
+Po ocjeni Suda, Skupština opštine je bila ovlašćena da donese Odluku o raspolaganju građevinskim zemljištem i odredi zemljište koje će biti predmet raspolaganja u 2010. godini, u svrhu realizacije prostorno planske dokumentacije i da osporenom odredbom člana 4 Odluke, propiše da će prenos prava na građevinskom zemljištu vršiti Gradonačelnik u skladu sa propisima kojima je uređen način i postupak prenosa. Dakle, propisivanje osporenom odredbom Odluke da Gradonačelnik vrši prenos prava raspolaganja građevinskim zemljištem, odnosno građevinskim parcelama u okviru je datog ovlašćenja za donošenje predmetne odluke i saglasno je člana 57 Zakona kojim je propisano, da je predsjednik opštine odgovoran je za izvršavanje odluka i drugih akata koje donosi skupština i da donosi akte za njihovo izvršavanje.
+
+Osporenom odredbom Odluke nije propisano da pravo raspolaganja na građevinskom zemljištu ima Gradonačelnik, odnosno da on odlučuje o pravu raspolaganja tim zemljištem, već da u izvršavanju Odluke realizuje konkretno ovlašćenje Skupštine Glavnog grada u pogledu raspolaganja tim građevinskim zemljištem. Na taj način se stiču uslovi za realizaciju Odluke saglasno Zakonu o imovini (javno nadmetanje.. itd.), kao i uslovi za donošenje pojedinačnih akata na osnovu iste.
+
+Stoga, Skupština Glavnog grada je, kao donosilac Odluke, čija se odredba osporava postupila saglasno Ustavu i zakonu i, samim tim, nije prekoračila zakonska ovlašćenja za uređivanje odnosa koji su predmet osporene odredbe Odluke.
+
+Pri tome, Ustavni sud, saglasno odredbama člana 149 Ustava, nije nadležan da ocjenjuje cjelishodnost normativnog rješenja, kao ni primjenu osporene odredbe Odluke.
+
+Na osnovu izloženog odlučeno je kao u izreci.
+
+Odluka o objavljivanju ove odluke zasnovana je na odredbi člana 151 stav 2 Ustava Crne Gore i odredbe člana 34 stav 1 Zakona o Ustavnom sudu Crne Gore.
+
+U-II br. 56/10 USTAVNI SUD CRNE GORE
+8. decembar 2010. godine PREDSJEDNIK,
+P o d g o r i c a dr Milan Marković,s.r.
+```
