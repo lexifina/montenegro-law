@@ -1,0 +1,8 @@
+# Už-III br. 47/10 (2012-02-09)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2012-02-09
+- Broj predmeta: Už-III br. 47/10
+- Postupak: Uz-III Postupak odlučivanja o ustavnoj zalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 47/10, iddok 28470)
+- Osporeni akt: Presuda Vrhovnog suda Crne Gore KZP.br. 09/09 od 2.02.2009 godine.
