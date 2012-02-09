@@ -1,0 +1,51 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2012-02-09
+date_basis: text
+filed: "2011-10-12"
+number: "Už-III br. 607/11"
+type: "Rjesenje"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 607/11, iddok 27963)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 27963
+osporeni_akt: "Rješenje IKS BR. 20/11"
+---
+
+# Už-III br. 607/11 (2012-02-09)
+
+```
+USTAVNI SUD CRNE GORE
+Už-III br. 607/11
+9. februar 2012.godine
+P o d g o r i c a
+
+Ustavni sud Crne Gore, u sastavu: predsjednik dr Milan Marković i sudije –Miodrag Iličković, Miodrag Latković, Fetija Međedović, Miraš Radović, Đole Sekulović i Desanka Lopičić na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 28 tačka 3 i člana 33 tačka 5 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08), na sjednici od 9. februara 2012. godine, donio je
+
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Predrag Perović, iz Bijelog Polja podnio je podnesak naslovljen kao žalba.
+
+2. Ustavni sud je, nakon razmatranja žalbe, utvrdio da su ispunjeni uslovi iz člana 28 tačka 3 Zakona o Ustavnom sudu Crne Gore, da se ista odbaci.
+
+Ustavom Crne Gore propisano je da Ustavni sud odlučuje o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava (član 149 stav 1 tačka 3), a Zakonom o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08), da ako je podnesak kojim se inicira ili pokreće postupak nerazumljiv, nepotpun ili sadrži nedostatke koji omogućavaju postupanje po njemu zahtijevaće se od podnosioca podneska da te nedostatke otkloni u ostavljenom roku (član 25) i da ustavna žalba mora da sadrži: ime i prezime, jedinstveni matični broj građana, prebivalište ili boravište i adresu, odnosno naziv i sjedište podnosioca ustavne žalbe, broj i datum akta protiv kojeg je ustavna žalba izjavljena i naziv organa koji ga je donio, ljudsko pravo ili sloboda zajemčena Ustavom za koje se tvrdi da je povrijedjeno, sa navodjenjem odredbe Ustava kojom se to pravo, odnosno sloboda jemči, razloge ustavne žalbe sa navodima o povredi ili uskraćivanju prava, zahtjev o kojem Ustavni sud treba da odluči i potpis podnosioca ustavne žalbe i da se uz ustavnu žalbu podnosi i ovjereni prepis osporenog pojedinačnog akta, dokaz da su iscrpljena pravna sredstva, kao i drugi dokazi od značaja za odlučivanje (član 51).
+
+3. U postupku prethodnog ispitivanja ispunjenosti procesnih pretpostavki za vođenje postupka i odlučivanje, Ustavni sud je utvrdio da ustavna žalba ne sadrži potrebne podatke i dokaze iz člana 51 Zakona o Ustavnom sudu.
+
+Kako podnesak koji je dostavljen ne sadrži sve što bi ustavna žalba morala da sadrži, u skladu sa citiranim zakonskim odredbama, a prije svega adresu podnosioca(usled čega ne postoji mogućnost tražiti preciziranje istog), ljudsko pravo ili slobodu zajemčenu Ustavom za koje se tvrdi da je povrijeđeno, a uz podnesak nije dostavljen ni ovjereni prepis osporenog pojedinačnog akta i dokaz da su iscrpljena pravna sredstva, kao i drugi dokazi od značaja za odlučivanje.
+
+Dostavljanje dopisa Ustavnog suda, kojim je podnosiocu traženo da ustavnu žalbu uredi i dopuni, u smislu odredaba člana 51 Zakona o Ustavnom sudu izvršeno je preko oglasne table Suda 17.novembra 2011.godine.
+
+S obzirom da nijesu otklonjeni nedostaci koji onemogućavaju postupanje Suda po ustavnoj žalbi, Ustavni sud je utvrdio da su ispunjeni uslovi iz odredbe člana 28 tačka 3 Zakona o Ustavnom sudu za njeno odbacivanje.
+
+Na osnovu iznijetih razloga riješeno je kao u izreci.
+
+PREDSJEDNIK
+USTAVNOG SUDA CRNE GORE,
+dr Milan Marković,s.r.
+```
