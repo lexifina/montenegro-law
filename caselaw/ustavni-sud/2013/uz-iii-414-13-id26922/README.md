@@ -1,0 +1,8 @@
+# Už-III br. 414/13 (2013-07-19)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2013-07-19
+- Broj predmeta: Už-III br. 414/13
+- Postupak: Uz-III Postupak odlučivanja o ustavnoj zalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 414/13, iddok 26922)
+- Osporeni akt: Rješenje Apelacionog suda CG, Kž.I.br.104/13 od 24.06.2013. godine
