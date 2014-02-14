@@ -1,0 +1,8 @@
+# Už-III br. 274/11 (2014-02-14)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2014-02-14
+- Broj predmeta: Už-III br. 274/11
+- Postupak: Uz-III Postupak odlučivanja o ustavnoj zalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 274/11, iddok 28556)
+- Osporeni akt: Presuda Vrhovnog suda Crne Gore Rev. I.P. br. 61/10 od 05.10.2010 godine
