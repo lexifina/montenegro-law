@@ -1,0 +1,95 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2014-04-29
+date_basis: text
+filed: "2014-04-07"
+number: "Už-III br. 225/14"
+type: "Odluka"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 225/14, iddok 24636)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 24636
+osporeni_akt: "Rješenje Apelacionog suda CG, Kvž.br.82/14 od 20.03.2014. godine"
+---
+
+# Už-III br. 225/14 (2014-04-29)
+
+```
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije – Milorad Gogić, dr Dragoljub Drašković, Mevlida Muratović, Hamdija Šarkinović, Budimir Šćepanović i Miodrag Iličković, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 32 tačka 3 i člana 56 stav 1 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08, 46/13 i 51/13), na sjednici od 29. aprila 2014. godine, donio je
+
+O D L U K U
+
+I – Usvaja se ustavna žalba i ukida rješenje Apelacionog suda Crne Gore, Kvž.br. 82/14, od 20. marta 2014. godine.
+
+Predmet se vraća Apelacionom sudu Crne Gore na ponovni postupak, koji je dužan da odmah donese odluku, u skladu sa članom 57 Zakona o Ustavnom sudu Crne Gore i članom 5 stav 3 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+II – Ova odluka objaviće se u „Službenom listu Crne Gore”.
+
+O b r a z l o ž e nj e
+
+1. Emina Milić, iz Bara, koju zastupa Snežana Jović, advokat iz Podgorice, podnijela je blagovremenu i dozvoljenu ustavnu žalbu protiv rješenja navedenog u izreci.
+
+Podnositeljka ustavne žalbe smatra da joj je osporenim rješenjem povrijeđeno pravo iz čl. 25 st. 3, čl. 37 i čl. 73 Ustava Crne Gore.
+
+U ustavnoj žalbi se, pored ostalog, navodi: da je pritvor određen i produžavan zbog osnovane sumnje da je podnositeljka izvršila krivično djelo neovlašćena proizvodnja, držanje i stavljanje u promet opojnih droga, a po pritvorskom osnovu iz člana 175 stav 1 tačka 1 i 2 Zakonika o krivičnom postupku; da je poslednjim rješenjem Višeg suda u Podgorici, Kv.br. 249/14, od 07. marta 2014. godine, pritvor produžen po pritvorskom osnovu iz člana 175 stav 1 tačka 1 ZKP-a; da je, shodno navedenom, podnositeljki ustavne žalbe povrijeđeno pravo na odbranu, odnosno da je u dosadašnjem postupku bila onemogućena da se upozna sa svim dokazima koji je terete i da istakne i predloži sve dokaze koji potvrđuju njenu nevinost; da je drugim saokrivljenim licima ukinut pritvor iz razloga što su crnogorski državljani i porodični ljudi, a da se ista ta činjenica zanemarila kada je u pitanju podnositeljka žalbe, koja je takođe crnogorski državljanin i ima dijete starosti od dvije ipo godine; da su neka lica, kojima je ukinut pritvor, povratnici u vršenju krivičnih djela; da je sud primjenjivao dvostruke aršine prilikom određivanja odnosno produžavanja pritvora u konkretnom slučaju; da je odbrana predlagala da se prisustvo podnositeljke u krivičnom postupku obezbijedi drugim mjerama, shodno zakonu. Predlaže, da Ustavni sud usvoji ustavnu žalbu, ukine konkretno rješenje i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 48 i 55 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosilaca ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+3. U sprovedenom postupku, uvidom u osporeno rješenje i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+- Rješenjem Višeg suda u Podgorici, Kv.br. 249/14, od 7. marta 2014. godine, produžen je pritvor nakon podignute optužnice VDT-a u Podgorici, Kt.br. 137/13, od 7. marta 2014. godine, pored ostalih, okrivljenoj E.M. zbog krivičnog djela neovlašćena proizvodnja, držanje i stavljanje u promet opojnih droga iz člana 300 st. 1 KZ, koji pritvor je okrivljenoj određen rješenjem sudije za istragu ovog suda, Kri.br. 218/13, od 12. septembra 2013. godine, a koji pritvor je produžavan u odnosu na okrivljenu rješenjima krivičnog vijeća ovog suda, Kv.br. 1067/13, od 09. oktobra 2013. godine i Kv.br. 1193/13, od 08. novembra 2013. godine, te rješenjima Vrhovnog suda Crne Gore, Kr.br. 70/13, od 09. decembra 2013. godine, Kr.br.1/14, od 09. januara 2014. godine i Kr.br. 8/14, od 07. februara 2014. godine, pritvor po ovom rješenju ima trajati do dalje odluke suda. Pritvor se produžava po pritvorskom osnovu iz člana 175 st. 1 tač. 1 Zakonika o krivičnom postupku.
+U obrazloženju rješenja se, pored ostalog, navodi: da je krivično vijeće ovog suda, u smislu člana 298 st. 2 Zakonika o krivičnom postupku, ispitalo razloge za dalje trajanje pritvora okrivljene, pa je našlo da okrivljenoj E.M. treba produžiti pritvor nakon podizanja optužnice po pritvorskom osnovu iz člana 175 stav 1 tačka 1 ZKP-a; da stoji ovaj pritvorski osnov jer iz spisa predmeta proizilazi osnovana sumnja da je okrivljena izvršila krivično djelo iz člana 300 st. 1 KZ-a, što ukazuje da u slučaju osude ista može očekivati relativno visoku kaznu zatvora a posebno imajući u vidu činjenicu da postoje okolnosti koje ukazuju da će okrivljena pobjeći ukoliko bi ostala na slobodi jer ima blisku rodbinu u inostranstvu, u konkretnom slučaju ima tetku koja živi u Beogradu a ostatak rodbine u Sarajevu; da naprijed navedene okolnosti ukazuju da bi se okrivljena, ukoliko se nađe na slobodi, mogla dati u bjekstvo, a koji razlozi opravdavaju produženje pritvora okrivljenoj po navedenom pritvorskom osnovu.
+
+- Osporenim rješenjem Apelacionog suda Crne Gore, Kvž.br. 82/14, od 20. marta 2014. godine, odbijena je žalba, pored ostalih, podnositeljke kao neosnovana.
+U obrazloženju rješenja se, navodi: da je prvostepeni sud dao jasne i detaljne razloge o odlučnim činjenicama, koji nijesu protivrječni, a koje prihvata i ovaj sud; da je pritvor osnovano produžen jer je okrivljena osnovano sumnjiva da je izvršila krivično djelo iz člana 300 stav 1 KZ-a, imajući u vidu težinu krivičnog djela, izraženu kroz visinu zaprijećene kazne za isto; da dovodeći ove činjenice u vezu sa nesumnjivim činjenicama da okrivljena ima blisku rodbinu u inostranstvu, prebivališta koja su bliže navedena u obrazloženju prvostepenog rješenja, te time razvijene socijalne i društvene veze, od kojih mogu očekivati pomoć u bjekstvu i skrivanju, odnosno da bi se okrivljena, ukoliko bi se našla na slobodi, dala u bjekstvo, odnosno napustila teritoriju Crne Gore, i time ometala vođenje krivičnog postupka, svakako čine osnovanim produženje pritvora po konkretnom pritvorskom osnovu; da je sud cijenio navode žalbe okrivljene koji se odnose na lične i porodične prilike, ali je našao da ti navodi, a imajući u vidu prethodno izloženo, odnosno činjenice vezane za osnovanost produženja pritvora, nijesu od uticaja za drugačiju odluku ovog suda.
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+„Ne mogu se ograničiti prava na: život, pravni lijek i pravnu pomoć, dostojanstvo i poštovanje ličnosti, pravično i javno suđenje i načelo zakonitosti, pretpostavku nevinosti, odbranu, naknadu štete za nezakonito ili neosnovano lišenje slobode i neosnovanu osudu, slobodu misli, savjesti i vjeroispovjesti, zaključenje braka” (član 25 stav 3).
+Svako ima pravo na ličnu slobodu. Lišavanje slobode dopušteno je samo iz razloga i u postupku koji je predviđen zakonom (član 29 st. 1 i 2).
+Lice za koje postoji osnovana sumnja da je izvršilo krivično djelo može, na osnovu odluke nadležnog suda, biti pritvoreno i zadržano u pritvoru samo ako je to neophodno radi vođenja krivičnog postupka (član 30 stav 1).
+Svakome se jemči pravo na odbranu, a posebno: da na jeziku koji razumije bude upoznat sa optužbom protiv sebe; da ima dovoljno vremena za pripremanje odbrane i da se brani lično ili putem branioca kojega sam izabere (član 37).
+
+Evropske Konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+"Svako ima pravo na slobodu i bezbjednost ličnosti. Niko ne može biti lišen slobode osim u sljedećim slučajevima i u skladu sa zakonom propisanim postupkom: (...).
+Svako ko je uhapšen ili lišen slobode shodno odredbama iz stava 1.c ovog člana biće bez odlaganja izveden pred sudiju ili drugo službeno lice zakonom određeno da obavlja sudske funkcije i imaće pravo da mu se sudi u razumnom roku ili da bude pušten na slobodu do suđenja. Puštanje na slobodu može se usloviti jemstvima da će se lice pojaviti na suđenju.
+Svako ko je lišen slobode ima pravo da pokrene postupak u kome će sud hitno ispitati zakonitost lišenja slobode i naložiti puštanje na slobodu ako je lišenje slobode nezakonito (član 5 stav 1, 3 i 4).
+
+Zakonika o krivičnom postupku ("Službeni list Crne Gore", br. 57/09 i 49/10):
+
+„Mjere koje se mogu preduzeti prema okrivljenom za obezbjeđenje njegovog prisustva i za nesmetano vođenje krivičnog postupka su: poziv, dovođenje, mjere nadzora, jemstvo i pritvor. Nadležni sud će se pridržavati uslova određenih za primjenu pojedinih mjera, vodeći računa da se ne primjenjuje teža mjera, ako se ista svrha može postići blažom mjerom. Mjere iz stava 1 ovog člana ukinuće se po službenoj dužnosti kad prestanu razlozi zbog kojih su preduzete ili po žalbi, odnosno zamijeniće se drugom blažom mjerom kad za to nastupe uslovi (član 163 st. 1, 2 i 3).
+Ako postoje okolnosti koje ukazuju da bi okrivljeni mogao pobjeći, sakriti se, otići u nepoznato mjesto ili u drugu državu ili ometati vođenje krivičnog postupka, sud može, po službenoj dužnosti, po predlogu tužioca ili oštećenog, obrazloženim rješenjem okrivljenom izreći jednu ili više mjera nadzora. Mjere nadzora su: zabrana napuštanja stana, zabrana napuštanja boravišta, zabrana posjećivanja određenog mjesta ili područja, obaveza povremenog javljanja određenom državnom organu, zabrana pristupa ili sastajanja sa određenim licima, privremeno oduzimanje putne isprave i privremeno oduzimanje vozačke dozvole (član 166 stav 1 i 2).
+Pritvor se može odrediti samo u slučajevima propisanim ovim zakonikom i samo ako se ista svrha ne može ostvariti drugom mjerom, a neophodan je radi nesmetanog vođenja postupka. Dužnost je svih organa koji učestvuju u krivičnom postupku i organa koji im pružaju pravnu pomoć da postupaju sa posebnom hitnošću ako se okrivljeni nalazi u pritvoru. U toku cijelog postupka pritvor će se ukinuti čim prestanu razlozi na osnovu kojih je bio određen (član 174).
+Kad postoji osnovana sumnja da je određeno lice učinilo krivično djelo, pritvor protiv tog lica može se odrediti, ako se krije ili ako se ne može utvrditi njegov identitet ili ako postoje druge okolnosti koje ukazuju na opasnost od bjekstva (član 175 stav 1 tačka 1).
+Ako se optuženi nalazi u pritvoru, drugostepeni sud će ispitati da li još postoje razlozi za pritvor i donijeće rješenje o produženju ili ukidanju pritvora.Protiv ovog rješenja nije dozvoljena žalba (član 407 stav 4)”.
+
+5. Povredu navedenih ustavnih prava, podnositeljka, u suštini, obrazlaže da osporeno rješenje ne sadrži dovoljno obrazložene razloge za ocjenu opravdanosti određivanja, odnosno produženja pritvora, tj. da osporeno rješenje ne sadrže obrazloženje u vezi sa pitanjem o postojanju okolnosti koje ukazuju na opasnost od bjekstva, procjenjujući ih prema načelima i garancijama sadržanim u Ustavu Crne Gore i Zakoniku o krivičnom postupku, te da sudovi, prilikom produženja pritvora, nijesu cijenili mogućnost određivanja neke od mjera nadzora predviđenih Zakonikom o krivičnom postupku.
+
+6. Ustavnom žalbom rješenje Apelacionog suda Crne Gore, Kvž.br. 82/14, od 20. marta 2014. godine, se ne osporava sa aspekta povrede prava iz čl. 29 i 30 Ustava Crne Gore, ali se posredno navodi kako rješenja kojima je podnositeljki produžen pritvor sadrže nedovoljno obrazložene razloge povodom okolnosti relevantnih za postojanje pritvorskog osnova, iz člana 175 stav 1 tačka 1 ZKP-a, čime se pledira na povredu ustavnog i konvencijskog prava na ličnu slobodu. U konkretnom slučaju u pitanju je pritvor nakon podizanja optužnice.
+
+7. Ustav Crne Gore i Zakonik o krivičnom postupku predviđaju da se lice za koje postoji osnovana sumnja da je izvršilo krivično djelo, na osnovu odluke nadležnog suda, može pritvoriti i zadržati u pritvoru, kada je to neophodno radi vođenja krivičnog postupka. U tom smislu, Zakonik o krivičnom postupku, u skladu sa Evropskom konvencijom, propisuje da se pritvor može odrediti kada, pored osnovane sumnje da je izvršeno krivično djelo, postoje okolnosti koje ukazuju da se krije ili ako se ne može utvrditi njegov identitet ili ako postoje druge okolnosti koje ukazuju na opasnost od bjekstva lica kome se krivično djelo stavlja na teret.
+
+Ustavni sud posebno podsjeća na činjenicu da, sa aspekta zaštite ljudskih prava i sloboda, pritvor predstavlja posebno osjetljivu mjeru oduzimanja lične slobode čovjeka. Ustavna i zakonska obaveza nadležnog suda je da u zakonito provedenom postupku utvrdi i ocijeni sve okolnosti slučaja, te u okviru mjerodavnog zakona donese odluku u kojoj će cjelovito i valjano izložiti sve relevantne razloge za pravne osnove na kojima zasniva svoju odluku. Iz ovoga proizilazi zaključak, da je u rješenju kojem se produžava pritvor, nadležni sud dužan navesti i potpuno obrazložiti relevantne i dovoljne razloge na osnovu kojih se dalje produženje pritvora može ocijeniti opravdanim i nužnim.
+
+Sud je dužan pažljivo ispitati opravdanost produženja pritvora s obzirom na okolnosti svakog konkretnog slučaja, odnosno u svakom konkretnom slučaju utvrditi i navesti dalje postojanje zakonske osnove za pritvor, te detaljno obrazložiti razloge, zbog kojih smatra da legalni i legitimni ciljevi pritvora i dalje postoje. Evropski sud za ljudska prava je u tom smislu, u presudi W. v. protiv Švajcarske, od 26. novembra 1992. godine, izrazio pravno stanovište prema kojem opravdanost produženja pritvora zavisi od okolnosti konkretnog slučaja koje okolnosti moraju da budu takve da upućuju na postojanje opšteg (javnog) interesa koji je tako važan i značajan da, uprkos pretpostavci nevinosti, preteže nad principom poštovanja slobode pojedinaca.
+
+Prema daljem stavu Evropskog suda, domaći sudovi moraju iscrpno obrazložiti zašto je pritvor nužna mjera u datom slučaju i kako se osnov za određivanje mjere pritvora na koji se pozivaju, odnosi na datu osobu (Letellier v France, presuda Evropskog suda od 26. juna 1991. godine). Rutinsko citiranje zakonskih odredaba, koje se odnose na pritvor nije dovoljno, a da se ne obrazloži i primijeni zakon na konkretne činjenice u datom predmetu (Svipsta v Latvia, presuda Evropskog suda od 9. marta 2006.godine). Evropski sud je često utvrdio povredu prava iz člana 5 stav 3 Evropske konvencije u postupcima koji su se pred njim vodili, kada nijesu bili navedeni relevantni i dovoljni razlozi, da bi se opravdalo određivanje i produženje pritvora (Mansur v Turkey, presuda Evropskog suda od 8. juna 1995.godine).
+
+Sudska praksa Evropskog suda insistira na činjenici da se konkretne okolnosti u prilog određivanja mjere pritvora mogu promijeniti, te da zbog toga početni razlozi za određivanje pritvora vremenom gube na značaju ili mogu u potpunosti nestati. Zbog toga je potrebno redovno preispitivati postojanje osnova za pritvor (I.A. v France, presuda Evropskog suda od 23. septembra 1998.godine). S tim u vezi, član 5 stav 4 Evropske Konvencije, kojim se stipuliše pravo na osporavanje zakonitosti pritvora, takođe zahtijeva jasno obrazloženje razloga za pritvor, kako bi se omogućio pravedan postupak po pravnim ljekovima.
+
+8. Odlučujući o pritvoru u konkretnom slučaju, redovni sudovi su svoju odluku prvenstveno bazirali na činjenicama da postoji osnovana sumnja o izvršenju krivičnog djela neovlašćena proizvodnja, držanje i stavljanje u promet opojnih droga iz člana 300 st. 1 KZ-a, što ukazuje da u slučaju osude podnositeljka može očekivati relativno visoku kaznu zatvora, te da postoje okolnosti koje ukazuju da će okrivljena pobjeći ukoliko bi ostala na slobodi i ocijenili da je ispunjen drugi uslov za primjenu odredbe člana 175 stav 1 tačka 1 ZKP-a. Navedenom odredbom Zakona propisan je određeni pravni standard koji zahtijeva pravilnu procjenu okolnosti koje mogu upućivati na opasnost od bjekstva. Ocjena je Ustavnog suda da je Apelacioni sud Crne Gore propustio da postupi u skladu sa navedenim standardom, u konkretnom postupku ispitivanja osnovanosti produženja pritvora. Naime, nije dovoljno samo rutinsko pozivanje na razloge iz prethodinih rješenja o produženju pritvora podnositeljki ustavne žalbe kroz navode „da okrivljena ima tetku po ocu koja živi u Beogradu i ostatak rodbine po očevoj strani u Sarajevu” i „naprijed navedene okolnosti ukazuju da bi se okrivljena, ukoliko bi se našla na slobodi, mogla dati u bjekstvo, a koji razlozi opravdavaju produženje pritvora okrivljenoj”, već se prilikom svakog novog produženja pritvora, mora utvrditi postojanje konkretnih okolnosti, koje nesumnjivo ukazuju da postoje zakonski razlozi i osnov za dalje zadržavanje lica u pritvoru. Obaveza je sudova, dakle, da prilikom određivanja, odnosno produženja pritvora na osnovu navedenog pritvorskog osnova, detaljno obrazlože postojanje tih okolnosti, pri čemu su u obavezi da te okolnosti procjenjuju kroz primjenu načela srazmjernosti propisanog odredbom člana 163 ZKP-a. Ovo naročito zbog toga što se opasnost od bjekstva sa protekom vremena smanjuje (presuda Evropskog suda za ljudska prava Yagci i Sargin protiv Turske, od 8. juna 1995. godine, serija A, broj 3/9-A). Protekom vremena razlozi za držanje nekog u pritvoru slabe jer se pritvor uračunava u kaznu (Neumeister protiv Austrije, serija A, 17, od 7. maja 1974. stav 10.).
+
+Činjenica, da su razlozi za produženje pritvora prema podnositeljki ustavne žalbe, po pritvorskom osnovu iz člana 175 stav 1 tačka 1 ZKP-a obrazloženi na isti način u ranijim rješenjima o određivanju i produženju pritvora i u osporenom rješenju samo po sebi nije dovoljno da zadovolji standarde, iz člana 5 stav 1 i 3 Evropske konvencije.
+
+9. S obzirom na to da je utvrđena povreda prava na ličnu slobodu u dijelu koji se odnosi na opravdonost produženja pritvora po osnovu iz člana 29 stav 1 i 2, člana 30 stav 1 i člana 5 stav 3 i 4 Evropske konvencije, Ustavni sud nije ispitivao navode podnosioca o povredi ostalih ustavnih prava na koja se ukazuje ustavnom žalbom (Ustavni sud, Odluka Už-III br. 617/11, od 12. januara 2012. godine, tačka 14).
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+Odluka o objavljivanju ove odluke zasnovana je na odredbi člana 151 stav 2 Ustava Crne Gore i odredbi člana 34 stav 2 Zakona o Ustavnom sudu Crne Gore.
+Už-III br. 225/14 USTAVNI SUD CRNE GORE
+29. april 2014. godine PREDSJEDNICA,
+P o d g o r i c a Desanka Lopičić,s.r.
+```
