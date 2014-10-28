@@ -1,0 +1,103 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2014-10-28
+date_basis: text
+filed: "2011-12-05"
+number: "Už-III br. 662/11"
+type: "Odluka"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 662/11, iddok 28052)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 28052
+osporeni_akt: "P resuda Vrhovnog suda Crne Gore Rev. br. 762/11 od 13.09.2011 godine."
+---
+
+# Už-III br. 662/11 (2014-10-28)
+
+```
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije - Milorad Gogić, dr Dragoljub Drašković, Miodrag Iličković, Budimir Šćepanović i Mevlida Muratović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore i člana 32 tačka 10 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br.64/08, 46/13 i 51/13), na sjednici od 28. oktobra 2014.godine, donio je,
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Stanica Bugarin, iz Mojkovca, koju zastupa Ljubiša Božović, advokat iz Bijelog Polja, podnijela je blagovremenu i dozvoljenu ustavnu žalbu protiv presuda Vrhovnog suda Crne Gore, Rev.br. 762/11, od 13. septembra 2011. godine, Višeg suda u Bijelom Polju, Gž.br.1045/11, od 18. maja 2010. godine i Osnovnog suda u Bijelom Polju, P.br. 723/08, od 30. marta 2011. godine, zbog povrede prava iz čl. 8, 17, 19 i 32 Ustava Crne Gore.
+.
+U žalbi i dopuni žalbe, u suštini ističe: da u postupku po žalbi i reviziji nijesu dati odgovori u vezi sa pitanjem čuvanja i navodnog uništenja knjige injekcionih terapija, na koji način su se svrstali na stranu tuženog i diskriminisali tužilju; da tuženi nije radio po zakonu, jer svi pregledi, terapije i intervencije nijesu unošeni u zdrastvene kartone tužilje, a da je knjiga injekcionih terapija iz februara 1990.godine sakrivena ili uništena; da je prvostepeni sud sve dokaze cijenio jednostrano i pristrasno u korist tuženog kao državnog organa, dok je iskaze svjedoka koji su potvrdili navode tužbe selektivno interpretirao, izostavljajući bilo sta, što je bilo u korist, tužilje; da je tužilji uskraćeno pravo na raspravljanje, jer je odbijen njen predlog za usaglašavanje nalaza i mišljenja Komisije vještaka dr Čukić-Milić sa nalazom i mišljenjem SMO Medicinskog fakulteta u Podgorici; da je Viši sud u Bijelom Polju bio nepropisno sastavljen, jer su sudile sudije Jelovac Marina i Gačević Radinka, koje su uporedo radile i u Osnovnom sudu u Pljevljima; da Vrhovni sud u postupku po reviziji nije dao razloge, zasnivajući svoju presudu na pogrešno utvrđenom činjeničnom stanju. Predložila je da se usvoji ustavna žalba, ukinu osporene presude i predmet vrati prvostepenom sudu na ponovni postupak i odluku.
+
+2. Za potrebe ustavnosudskog postupka pribavljeni su spisi predmeta Osnovnog suda u Bijelom Polju, P.br. 723/08.
+
+3. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 48 i 55 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnositeljki ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+4. Uvidom u spise predmeta, osporene presude i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio sledeće činjenice i okolnosti o dznačaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+* Predmet spora u postupku koji je prethodio ustavnosudskom je tužbeni zahtjev tužilje(podnositeljke ustavne žalbe) podnesen protiv tuženog (JU Dom zdravlja “Boško Dedajić” Mojkovac), radi naknade materjalne i nematerijalne štete, koju je tužilja pretrpjela usled nestručnog i nesavjesnog rada radnice tuženog Vučinić Milene.
+
+- Presudom Osnovnog suda u Bijelom Polju P.br. 723/08, od 30. marta 2011. godine, odbijen je kao neosnovan, tužbeni zahtjev tužilje, kojim je tražila da se obaveže tuženi da joj na ime naknade nematerijalne štete isplati i to: za pretrpljene duševne bolove zbog umanjenja opšte životne aktivnosti iznos od 10.000 €, za pretrpljene fizičke bolove iznos od 10.000 €, za pretrpljeni strah iznos od 5.000 €, za pretpljene duševne bolove zbog naruženosti 5.000 €, sa pripadajućom zakonskom kamatom, počev od presuđenja pa do isplate, kao i da tužilji na ime materijalne štete zbog izgubljene zarade za period počev od 25. februara 1990. godine do 30. oktobra 2006. godine, isplati iznos od 5.000 €, sa pripadajućom kamatom, počev od dana vještačenja pa do konačne isplate.
+
+- Viši sud u Bijelom Polju, u vijeću sastavljenom od sudije Ćulafić Jadranke, kao predsjednika vijeća i Jelovac Marine i Gačević Radenke, kao članova vijeća, donio je presudu Gž.br. 1045/11, od 18. maja 2011. godine, kojom je žalba tužilje odbijena kao neosnovana i potvrđena prvostepena presuda.
+U obrazloženju se, pored ostalog navodi: da se odluka prvostepenog suda zasniva na pravilno i potpuno utvrđenom činjeničnom stanju i pravilnoj primjeni materijalnog prava; da je u prvostepenom postupku na osnovu medicinske dokumentacije na ime tužilje i nalaza vještaka medicinske struke utvrđeno da je tužilja do 2006.godine, kada je u njenom tijelu otkrivena injekciona igla, liječena u više medicinskih ustanova i to u Bijelom Polju,Mojkovcu, Beogradu i Beranama, a da se iz medicinske dokumentacije nije moglo utvrditi gdje je primjena sporna injekcija; da je vještak medicinske struke SMO Medicinskog fakulteta u Podgorici,u svom nalazu i mišljenju naveo da se na osnovu medicinske dokumentacije u spisima predmeta ne može opredijeliti vrijeme i mjesto zaostajanja injekcione igle u tijelu tužilje, pa je kod uvako utvrđenog činjeničnog stanja, prvostepeni sud pravilno postupio kada je odbio tužbeni zahtjev tužilje, jer ista nije dokazala da je injekciona igla ostala u njenom tijelu, nakon što joj je u februaru mjesecu 1990.godine petu injekciju zbog mastitisa, dala radnica tuženog Vučinić Milena; da je dokaznom postupku, prvostepeni sud saslušao više svjedoka, koje je cijenio, ali da na osnovu njih nije mogao utvrditi odlučnu činjenicu kada je i gdje tužilja primila spornu injekciju,niti da je injekciju primila kod tuženog; da je prvostepeni sud pravilno postupio kada je odbio predlog tužilje da se usaglasi nalaz i mišljenje vještaka SMO prof.dr Miloša Cimbaljevića sa nalazom i mišljenjem vještaka prof.dr Čukić Dragane i Milić Stanka i kada je u potpunosti prihvatio nalaz i mišljenje sudskog vještaka SMO Medicinskog fakulteta u Podgorici, koji je stručan, potpun i jasan i u skladu sa činjenicama utvrđenim u prvostepenom postupku; da vještak SMO, koji je vještačio u ovom predmetu sastavljen od 4 stručnjaka različite specijalnosti i predstavlja najveću instancu iz medicinske struke u državi, kojemu je vještačenje povjereno nakon što su u prvostepenom postupku suprotne nalaze dali vještaci dr.Milivoje Stijović i prof.dr.Dragana Čukić, pa je vještačenje SMO Medicinskog fakulteta određeno kao super vještačenje, tako da se nalaz ovog vještačenje ne može usaglašavati sa nalazima vještaka, radi kojih je bilo određeno super vještačenje; da je u konkretnom slučaju, saglasno odredbi čl. 217 st. 1 ZPP-a i čl. 219 st. 2 ZPP-a na tužilji bio teret dokazivanja da je spornu injekciju primila u domu zdravlja ”Boško Dedejić” u Mojkovcu, pa kako ovu činjenicu ista nije dokazala, prvostepeni sud je pravilno postupio kada je odbio njen tužbeni zahtjev.
+
+- Presudom Vrhovnog suda Crne Gore, Rev.br. 762/11, od 13. septembra 2011. godine, revizija tužilje odbijena je kao neosnovana.
+U obrazloženju presude, se pored ostalog, navodi: da su nalazi i mišljenja dr Milivoja Stijovića i vještaka Dragane Čukić i dr Stanka Milića potvrdili da tužilja nije kod tuženog liječena od upale dojke i da je kod tuženog tim povodom primila injekcije, radi čega nije bilo protivrječnosti između tih nalaza, a time ni potrebe da se određuje super vještačenje od strane Medicinskog fakulteta u Podgorici, ali kako je i Medicinski fakultet u svom nalazu potvrdio naprijed navedene nalaze, to između istih nema protivrječnosti, pa su nižestepeni sudovi pravilno na njima zasnovali svoje odluke; da se iz medicinske dokumentacije i ostalih sprovedenih dokaza nije moglo utvrditi da je tužilja nakon porođaja dobila upalu dojki i da je tim povodom primala injekcije kod tuženog, te da je zbog nestručnog davanja injekcije, igla ostala u tijelu tužilje, koja je hiruškim zahvatom odstranjena 2006. godine, zbog čega nije bilo uslova za odgovornost tuženog za nastalu štetu.
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+„Zabranjena je svaka neposredna ili posredna diskriminacija, po bilo kom osnovu. Neće se smatrati diskriminacijom propisi i uvođenje posebnih mjera koji su usmjereni na stvaranje uslova za ostvarivanje nacionalne, rodne i ukupne ravnopravnosti i zaštite lica koja su po bilo kom osnovu u nejednakom položaju. Posebne mjere se mogu primjenjivati samo dok se ne ostvare ciljevi zbog kojih su preduzete (član 8),
+Prava i slobode ostvaruju se na osnovu Ustava i potvrđenih međunarodnih sporazuma. Svi su pred zakonom jednaki, bez obzira na bilo kakvu posebnost ili lično svojstvo (član 17),
+Svako ima pravo na jednaku zaštitu svojih prava i sloboda (član 19),
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom (član 32)“.
+
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+„Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona (član 6 stav 1),
+Uživanje prava i sloboda predviđenih u ovoj Konvenciji obezbjeđuje se bez diskriminacije po bilo kom osnovu, kao što su pol, rasa, boja kože, jezik. Vjeroispovijest, političko i drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status (član 14)“.
+
+Zakona o parničnom postupku („Službeni list Republike Crne Gore“, br. 22/04 i 76/06):
+
+“Koje će činjenice uzeti kao dokazane odlučuje sud po svom uvjerenju, na osnovu savjesne i brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno, kao i na osnovu rezultata cjelokupnog postupka(član 9),
+Svaka stranka je dužna da iznese činjenice i predloži dokaze na kojima temelji svoj zahtjev ili kojim pobija navode i dokaze protivne stranke. Dokazivanje obuhvata sve činjenice koje su važne za donošenje odluke.Sud rješava koji će se dokazi izvesti radi utvrđivanja odlučnih činjenica(član217),
+Ako sud na osnovu izvedenih dokaza (član 9) ne može sa sigurnošću da utvrdi neku činjenicu, o postojanju činjenice zaključiće primjenom pravila o teretu dokazivanja.Stranka koja tvrdi da ima neko pravo snosi teret dokazivanja činjenice koja je bitna za njegov nastanak ili ostvarivanje, ako zakonom nije drukčije određeno.(član 219 stav 1 i 2),
+Ako se podaci vještaka u njihovom nalazu bitno razilaze ili ako je njihov nalaz nejasan, nepotpun ili u protivrječnosti sam sa sobom ili sa izviđenim okolnostima, a ti se nedostaci ne mogu otkloniti ponovnim saslušanjem vještaka, obnoviće se vještačenje sa istim ili drugim vještacima.Ako u mišljenju više vještaka ima protivrječnosti ili nedostataka ili se pojavi osnovana sumnja u pravilnost datog mišljenja, a ti se nedostaci ili sumnja ne mogu otkloniti ponovnim saslušanjem vještaka, zatražiće se mišljenje drugih vještaka(član 256 stav 2 i 3).”
+
+Zakon o zbirkama podataka u oblasti zdrastva (“Službeni list Crne Gore”, br. 80/08):
+
+“Medicinska dokumentacija se čuva 15 godina od poslednjeg unosa podataka, osim stomatološkog kartona koji se čuva trajno i zdravstvenog kartona i istorije bolesti koji se čuvaju i nakon smrti pacijenta(član 50 stav 1)”.
+
+Zakona o Sudskom savjetu (»Službeni list Crne Gore«, br. 13/08):
+»Sudski savjet može sudiju, uz njegov pristanak, na vrijeme do jedne godine uputiti u drugi sud istog ili nižeg stepena, ako zbog izuzeća ili spriječenosti sudije tog suda da obavlja sudijsku funkciju ili iz drugih opravdanih razloga bude dovedeno u pitanje redovno vršenje poslova u sudu u koji se sudija upućuje (član 42 stav 2).
+Sudski savjet donosi odluku o privremenom upućivanju sudije u drugi sud na zahtjev predsjednika suda u koji se sudija upućuje. Prije donošenja odluke o privremenom upućivanju sudije u drugi sud, Sudski savjet obavlja konsultacije sa predsjednikom suda koji je podnio zahtjev, sudijom koji se privremeno upućuje i predsjednikom suda u kojem sudija vrši sudijsku funkciju (član 43)«.
+
+5. Ocjenjujući razloge i navode iznijete u ustavnoj žalbi sa stanovišta odredbe člana 8 stav 1 Ustava i člana 14 Evropske konvencije, Ustavni sud ukazuje da diskriminacija postoji ako rezultira različitim tretmanom pojedinaca u sličnim situacijama i ako taj tretman nema objektivnog ili razumnog opravdanja. Ocjena je Ustavnog suda da su nadležni sudovi određeno i potpuno obrazložili kojim su se razlozima vodili pri donošenju osporenih presuda, pri čemu u sprovedenom postupku nijesu utvrđene činjenice ili okolnosti koje bi na bilo koji način upućivale na to da je podnositeljka u postupku koji je prethodio ustavnosudskom postupku, bila diskriminisana po bilo kom ličnom svojstvu.
+
+6. Podnositeljka se, po ocjeni Ustavnog suda, paušalno pozvala na povredu prava iz člana 17 i 19 Ustava, kojima je jamči jednakost svih pred zakonom i jednaka zaštita prava, a u ustavnoj žalbi ničim nije obrazložila u čemu se sastoji povreda ovih prava. Formalno pozivanje na povredu određenih ustavnih prava bez navođenja tačnih i pravno utemeljenih navoda koji predstavljaju ustavnopravne razloge i ukazuju na povredu označenih prava, čini ustavnu žalbu u tom dijelu neosnovanom.
+
+7. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije, Ustavni sud je utvrdio da je podnositeljki žalbe, u postupku koji je prethodio ustavnosudskom, bilo obezbijeđeno pravično suđenje, jer su osporene presude donijeli sudovi ustanovljeni Ustavom i zakonom, koji su postupali u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+
+Ustavni sud konzistentno ukazuje da prema praksi Evropskog suda, nije zadatak Suda da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i primjene materijalnog prava (Evropski sud, Pronina protiv Ukrajine – aplikacija br. 63566/00, od 18. juna 2006. godine i Garzičić protiv Crne Gore, presuda od 21. septembra 2010. godine, br.17931/07), niti da supstituiše domaće sudove u procjeni činjenica i dokaza, već je uopšteno zadatak tih sudova da ocijene činjenice i dokaze koje su izveli. Takođe, Ustavni sud nije nadležan da kao sud »četvrte instance« ponovo razmotri iste žalbene navode koji su u cjelosti razmotreni u postupcima pred nižestepenim sudovima. Zadatak Ustavnog suda je da ispita da li je postupak u cjelini bio pravičan na način na koji to zahtijeva član 6 stav 1 Evropske konvencije, te da li odluke redovnih sudova krše ustavna prava.
+
+U skladu sa praksom Ustavnog suda i Evropskog suda za ljudska prava (mutatis mutandis Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988.godine, serija A, broj 146, stav 68), pitanje da li je ispoštovan princip pravičnog suđenja, ocjenjuje se na osnovu postupka kao cjeline.
+
+Slobodna ocjena dokaza je ovlašćenje suda, propisano odredbama člana 9 Zakona o parničnom postupku, prema kojem sud po svom uvjerenju, a na osnovu brižljive ocjene svakog dokaza zasebno i svih dokaza zajedno, kao i na osnovu rezultata cjelokupnog postupka, odlučuje koje će činjenice uzeti kao dokazane. Domaći sudovi imaju određenu diskrecionu ocjenu u vezi sa tim koje će argumente i dokaze prihvatiti u određenom predmetu, ali istovremeno imaju obavezu da obrazlože svoju odluku tako što će navesti jasne i razumljive razloge na kojima su tu odluku zasnovali (Evropski sud, Suominen protiv Finske broj 37801, presuda od 1.jula 2003).
+
+U postupku koji je prethodio ustavnosudskom uvidom u obrazloženje osporenih presuda, Ustavni sud je utvrdio da je Osnovni sud u Bijelom Polju u potpunosti opisao proces pojedinačne ocjene dokaza i njihovog dovođenja u međusobnu vezu i na osnovu svih dokaza izveo zaključak da nijesu ispunjeni uslovi za odgovornost tuženog, obzirom da tužilja, kao strana na kojoj u smislu člana 219 stav 2 Zakona o parničnom postupku leži teret dokazivanja nije dokazala da je injekciona igla ostala u njenom tijelu, nakon što joj je petu injekciju zbog mastitisa, dala radnica tuženog. Ova činjenica se nije mogla pouzdano utvrditi ni iz iskaza saslušanih svjedoka i medicinske dokumentacije u spisima predmeta.
+
+Ustavni sud zapaža da je prvostepeni sud za svaki dokaz koji je prihvatio, kao i onaj koji nije prihvatio, dao logično i uvjerljivo obrazloženje, koje nije proizvoljno ili neprihvatljivo samo po sebi, niti ima elemenata koji bi ukazivali da je dokazni postupak zloupotrijebljen na štetu podnositeljke ustavne žalbe. Dato obrazloženje stavova prvostepenog suda u pogledu utvrđenog činjeničnog stanja i primijenjenog materijalnog prava, prihvatili su i instanciono viši sudovi, koji su cijenili sve navode iz žalbe i revizije od odlučnog značaja i za svoja stanovišta dali detaljne i jasne razloge, koja, u okolnostima konkretnog predmeta, Ustavni sud ne smatra “očigledno proizvoljnim”. U vezi sa navodima žalbe da nijesu dati valjani razlozi u odnosu na odbijanje predloga podnositeljke za usaglašavanjem nalaza i mišljenja Komisije vještaka Čukić-Milić sa nalazom i mišljenjem SMO Medicinskog fakulteta u Podgorici, Ustavni sud naglašava da je van njegove nadležnosti da procjenjuje kvalitet zaključaka redovnih sudova u pogledu procjene dokaza, osim ukoliko je ta ocijena očigledno proizvoljna. Isto tako, Ustavni sud se neće miješati u način na koji su redovni sudovi usvojili dokaze kao dokaznu građu, ni u to kojim dokazima strana u postupku redovni sudovi poklanjaju povjerenje na osnovu slobodne sudijske procjene. To je isključivo uloga redovnih sudova, čak i kada su izjave svjedoka na javnoj raspravi i pod zakletvom suprotne jedna drugoj (vidi Evropski sud, Doorson protiv Holandije, presuda od 6. marta 1996. godine, objavljena u Izvještajima broj 1996-II, stav 78).
+
+Pravni stavovi nižestepenih sudova, po ocjeni Ustavnog suda, zasnovani su na mjerodavnim odredbama propisa, koji su važili u vrijeme donošenja osporenih presuda, pri čemu Sud nije pronašao bilo šta što bi ukazivalo da su materijalno-pravni propisi proizvoljno ili nepravično primijenjeni na štetu podnositeljke ustavne žalbe.
+
+Ustavni sud je ocijenio da je navod podnositeljke ustavne žalbe o pristrasnosti suda, u konkretnom slučaju neosnovan. Naime, nepristrasnost suda podrazumijeva da sud i njegov sastav jamče dovoljno sigurnosti kojom isključuju svaku opravdanu sumnju u nepristrasnost suda. Povreda ovog prava u smislu člana 6 stav 1 Evropske konvencije, ispituje se sa aspekta subjektivne i objektivne nepristrasnosti suda, a podnositeljka je u ustavnoj žalbi osporila sudijsku nepristrasnost prema objektivnom principu. Prema objektivnom testu za postojanje nepristrasnosti, treba utvrditi da lije sam sud i njegov sastav nudio dovoljno jemstva kako bi se isključila svaka legitimna sumnja u pogledu njegove nepristrasnosti. U svakom pojedinačnom predmetu treba odlučiti je li odnos o kojemu se radi takve naravi i stepena da ukazuje na nedostatak nepristrasnosti kod suda. Sledstveno navedenom, a u odnosu na navode žalbe da je prilikom odlučivanja u konkretnom predmetu vijeće drugostepenog suda bilo sastavljeno od sudija prvostepenog suda, Ustavni sud ukazuje da je odredbama člana 42 i 43 Zakona o sudskom savjetu propisano da sudije mogu biti privremeno upućene u sud nižeg stepena. Stoga, podnositeljki ustavne žalbe nije povrijeđeno pravo na zakonom ustanovljeni, nezavisni i nepristrasni sud, u kontekstu člana 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+Iz tih razloga, Ustavni sud ocjenjuje da je postupak, koji je prethodio ustavnosudskom postupku, sagledavajući ga kao jedinstvenu cjelinu, vođen na način kojim je podnositeljki ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje.
+
+Na osnovu izinijetih razloga, odlučeno je kao u izreci.
+
+Už-III br. 662/11 PREDSJEDNICA
+28. oktobar 2014. godine USTAVNOG SUDA CRNE GORE,
+P o d g o r i c a Desanka Lopičić,s.r.
+```
