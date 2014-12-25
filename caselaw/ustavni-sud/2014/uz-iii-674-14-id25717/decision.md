@@ -1,0 +1,48 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2014-12-25
+date_basis: text
+filed: "2014-11-24"
+number: "Už-III br. 674/14"
+type: "Rjesenje"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 674/14, iddok 25717)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 25717
+osporeni_akt: "Presuda Vrhovnog suda CG, Uvp.br.244/14 od 19.09.2014. godine"
+---
+
+# Už-III br. 674/14 (2014-12-25)
+
+```
+USTAVNI SUD CRNE GORE
+Už-III br. 674/14
+25. decembar 2014. godine
+P o d g o r i c a
+
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije – Milorad Gogić, dr Dragoljub Drašković, Miodrag Iličković, Hamdija Šarkinović, Budimir Šćepanović i Mevlida Muratović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 28 tačka 6 i člana 33 tačka 5 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08, 46/13 i 51/13), na sjednici od 25. decembra 2014. godine, donio je
+
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Špiro Nogulović, iz Herceg Novog, podnio je ustavnu žalbu protiv presuda Vrhovnog suda Crne Gore, Uvp.br. 244/14, od 19. septembra 2014. godine, Upravnog suda Crne Gore, U.br. 2991/13, od 10. juna 2014. godine i rješenja Ministarstva rada i socijalnog staranja Podgorica, br.0402-07-02-248/12, od 23. oktobra 2013. godine, zbog povrede prava iz čl.17, čl.19 i čl. 64 st. 1 Ustava Crne Gore.
+
+2. Uvidom u osporene presude i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio da osporenom presudom Vrhovnog suda postupak nije okončan. Naime, osporenom presudom Vrhovnog suda, odbijen je kao neosnovan zahtjev za vanredno preispitivanje sudske odluke - presude Upravnog suda, U.br. 2991/13, od 10. juna 2014. godine, kojom je odbijena tužba tužioca (podnosioca ustavne žalbe) podnijeta protiv rješenja tuženog Ministarstva rada i socijalnog staranja Podgorica, br. 0402-07-02-248/12, od 23. oktobra 2013. godine, kojim je poništeno rješenje Fonda PIO Područno odjeljenje Herceg Novi, br. S-2052-07-02-248/11, od 16. maja 2013. godine i predmet vraćen na ponovni postupak i odluku.
+
+3. Ustavni sud, je razmatrajući ustavnu žalbu, utvrdio da su ispunjeni uslovi iz člana 28 tačka 6 i člana 33 tačka 5 Zakona o Ustavnom sudu Crne Gore, da se ustavna žalba odbaci.
+
+4. Prema odredbi člana 149 stav 1 tačka 3 Ustava Crne Gore, Ustavni sud odlučuje o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava, a Zakonom o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 64/08, 46/13 i 51/13) je propisano da se ustavna žalba može podnijeti protiv pojedinačnog akta državnog organa, organa državne uprave, organa lokalne samouprave ili pravnog lica koje vrši javna ovlašćenja, zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava i da iscrpljivanje svih djelotvornih pravnih sredstava, u smislu stava 1 ovog člana, podrazumijeva da je podnosilac ustavne žalbe u postupku iskoristio sva pravna sredstva na koja je imao pravo u skladu sa zakonom (član 48).
+
+5. Prema navedenim odredbama, ustavna žalba se može podnijeti samo protiv presude, odnosno odluke kojom je postupak u određenom predmetu završen. Prema stanju u spisima predmeta, konkretni postupak je u toku. Dakle, osporenom odlukom Vrhovnog suda, kojim je odbijen kao neosnovan zahtjev za vanredno preispitivanje sudske odluke presude Upravnog suda, U.br. 2991/13, od 10. juna 2014. godine, postupak nije okončan, jer će u ponovnom postupku tužilac biti u mogućnosti da svojim učešćem u prvostepenom postupku iznosi činjeničnu i pravnu argumentaciju i štiti svoja prava i interese, što znači da je ustavna žalba preuranjena.
+
+6. Kako je Ustavni sud, u postupku prethodnog ispitivanja ispunjenosti procesnih pretpostavki za vođenje postupka i odlučivanje po ustavnoj žalbi, utvrdio da konkretni postupak nije završen, to saglasno odredbama člana 48 Zakona o Ustavnom sudu Crne Gore, nema procesnih pretpostavki za odlučivanje Suda.
+
+Na osnovu iznijetih razloga riješeno je kao u izreci.
+
+PREDSJEDNICA,
+Desanka Lopičić,s.r.
+```
