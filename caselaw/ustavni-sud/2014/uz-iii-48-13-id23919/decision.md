@@ -1,0 +1,86 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2014-12-25
+date_basis: text
+filed: "2013-01-21"
+number: "Už-III br. 48/13"
+type: "Odluka"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 48/13, iddok 23919)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 23919
+osporeni_akt: "Presuda Vrhovnog suda CG, Rev.br. 986/12 od 5.12.2012. godine"
+---
+
+# Už-III br. 48/13 (2014-12-25)
+
+```
+Ustavni sud Crne Gore, u sastavu: predsjednica Desanka Lopičić i sudije Milorad Gogić, dr Dragoljub Drašković, Miodrag Iličković, Hamdija Šarkinović, Budimir Šćepanović i Mevlida Muratović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore i člana 32 tačka 10 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br.64/08, 46/13, 51/13), na sjednici od 25. decembra 2014. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Boban Zuvić, iz Podgorice, kojeg zastupa Danko Svrkota, advokat iz Podgorice, podnio je dozvoljenu i blagovremenu ustavnu žalbu protiv presuda Osnovnog suda u Podgorici, P.br. 4560/11, od 30. jula 2012. godine, Višeg suda u Podgorici, Gž.br. 3937/12-11, od 1. oktobra 2012. godine i Vrhovnog suda Crne Gore, Rev.br. 986/12, od 5. decembra 2012. godine, zbog povrede prava iz čl. 19, čl. 20, čl. 32, čl. 58, čl. 64 st. 1 Ustava Crne Gore, čl. 6 i 13 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda i člana 1 Protokola br. 1 uz Konvenciju.
+
+U ustavnoj žalbi se, u bitnom, navodi: da je podnosilac, kao profesionalno vojno lice na službi u Vojsci Jugoslavije, do kraja 2000.godine, primao platu po odredbama čl. 71 i 75 Zakona o Vojsci Jugolavije i odredbama Uredbe o platama i drugim novčanim primanjima profesionalnih vojnika i civilnih lica u Vojsci Jugoslavije; da je u periodu od početka 2001. godine do 23. aprila 2004. godine, podnosiocu isplaćivana plata u manjim iznosima od iznosa predviđenih navedenim propisima, usljed čega je trpio štetu koja se sastojala u razlici između isplaćene plate i one koja je trebala biti isplaćena; da je naredba o postavljenju pojedinačni akt kojim se utvrđuju plate profesioanlnih vojnika, a iz kojeg se, u konkretnom slučaju, ne može utvrditi iznos plata profesionalnih vojnika, niti se protiv tog akta mogao pokrenuti bilo kakav pravni postupak; da je u konkretnom postupku, usljed postupanja nižestepenih sudova došlo do pogrešno utvrđenog činjeničnog stanja i pogrešne primjene materijalnog prava. Predložio je da se ustavna žalba usvoji, osporene presude ukinu i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 48 i 55 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+3. Uvidom u dostavljene pojedinačne akte i drugu dokumentaciju, Ustavni sud je utvrdio sledeće činjenice i okolnosti od značaja za odlučivanje o ovom ustavnosudskom predmetu:
+
+- Predmet sudskog postupka, koji je prethodio ustavnosudskom, bio je tužbeni zahtjev tužioca (podnosioca ustavne žalbe) da mu tužena (država Crna Gora – Ministarstvo odbrane) na ime naknade štete zbog manje isplaćenih plata u spornom periodu, isplati traženi iznos.
+
+-Presudom Osnovnog suda u Podgorici, P.br. 4560/11, od 30. jula 2012. godine, odbijen je, kao neosnovan, tužbeni zahtjevi tužioca (podnosioca ustavne žalbe), kojim je traženo da se obaveže tužena da mu na ime naknade štete zbog manje isplaćenih plata, za period od 1. januara 2001. godine do 23. aprila 2004. godine, isplati iznos od 15.000,00 €.
+
+-Presudom Višeg suda u Podgorici, Gž.br. 3937/12-11, od 1. oktobra 2012. godine, žalba tužioca je odbijena, kao neosnovana i potvrđena prvostepena presuda.
+
+-Presudom Vrhovnog suda Crne Gore, Rev.br. 986/12, od 5. decembra 2012. godine, revizija je odbijena, kao neosnovana.
+
+-Nižestepeni sudovi su osporenim presudama utvrdili: da je podnosiocu plata isplaćivana u skladu sa čl. 52 i 53 Uredbe o platama i drugim novčanim primanjima profesionalnih vojnika i civilnih lica u Vojsci Srbije i Crne Gore, po koeficijentu koji je utvrdio ministar odbrane, a u okviru ukupnog iznosa novčanih sredstava koja su utvrđena Saveznim budžetom; da je odredbom člana 75 Zakona o Vojsci Jugoslavije propisan samo način utvrđivanja ukupnog iznosa sredstava za plate profesionalnih vojnika, iz čega proizilazi da se u konkretnom slučaju ne može neposredno primijeniti navedena odredba zakona; da se plate profesionalnih vojnika utvrđuju pojedinačnim upravnim aktom, čija se zakonitost i pravilnost obračuna može osporavati u upravnom postupku, odnosno upravnom sporu, koji podnosilac nije vodio, zbog čega isplata u skladu sa pravosnažnim pojedinačnim aktom ne predstavlja nepravilan i nezakonit rad državnog organa, da bi država, kao pravno lice, bila odgovorna za naknadu štete u smislu člana 172 Zakona o obligacionim odnosima.
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+»Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom. «
+
+Evropske Konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+»Član 6 stav 1
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj tužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona...«
+
+Zakona o Vojsci Jugoslavije(»Službeni list SRJ«, br. 43/94,44/99, 74/99, 3/02 i »Službenom listu SCG«, br. 7/05 i 44/05), koji je važio u vrijeme nastanka spornih odnosa:
+
+»Član 75 stav 1
+»Ukupan iznos sredstava za plate profesionalnih vojnika utvrđuje se prema zvaničnom podatku i neto-zaradi koja služi kao osnov za utvrđivanje zarada zaposlenih u republici članici na čijoj teritoriji je sedište Saveznog ministarstva za odbranu, objavljenom u službenom glasilu te republike, s tim da prosečna plata po činu i položajna plata profesionalnih oficira i oficira po ugovoru ne može biti manja od tri niti veća od pet neto-zarada iz ovog stava. Prosečna plata po činu i položajna plata profesionalnih podoficira i podoficira po ugovoru iznose od 65% do 70% a prosečna plata vojnika po ugovoru, po činu i dužnosti - od 55% do 60% od prosečne plate po činu i položajne plate svih profesionalnih oficira.
+Član 137
+Ako su ukupna sredstva za plate iz stava 1. ovog člana veća od sredstava koja bi se utvrdila primenom propisa koji se odnose na utvrđivanje sredstava za isplatu zarada zaposlenih u republici članici na čijoj teritoriji se nalazi sedište Saveznog ministarstva za odbranu, Savezna vlada može umanjiti do 20% iznose sredstava za plate utvrđene prema odredbama stava 1. ovog člana.«
+
+Uredbe o platama i drugim novčanim primanjima profesionalnih vojnika i civilnih lica u Vojsci Srbije i Crne Gore (»Službeni list SRJ«, br. 35/94,42/94,9/96, 1/00, 2/00,54/02 i »Službeni list SCG« , br. 35/04,42/05») koja je važila u vrijeme nastanka spornih odnosa:
+
+»Član 52
+Savezna vlada, u smislu čl. 75 i 137 Zakona, određuje koeficijent za utvrđivanje ukupnog iznosa sredstava za plate profesionalnih vojnika i civilnih lica u Vojsci. Ministar odbrane, u okviru ukupnih iznosa novčanih sredstava iz stava 1 ovog člana, donosi odluku o vrednosti boda, odnosno vrednosti koeficijenta za obračunavanje plata i drugih novčanih primanja profesionalnih vojnika i civilnih lica u Vojsci.«
+
+Zakona o obligacionim odnosima (»Službeni list SFRJ«, br. 29/78, 39/85, 57/89 i »Službeni list SRJ«, br. 31/93), koji je važio u vrijeme nastanka spornih odnosa:
+
+»Član 172
+Pravno lice odgovara za štetu koju njegov organ prouzrokuje trećem licu u vršenju ili u vezi sa vršenjem svojih funkcija. Ako za određeni slučaj nije što drugo u zakonu određeno, pravno lice ima pravo na naknadu od lica koje je štetu skrivilo namerno ili krajnjom nepažnjom. To pravo zastareva u roku od šest meseci od dana isplaćene naknade štete.«
+
+5. Ustavni sud je, polazeći od razloga navedenih u žalbi i sadržine prava koja se štite Ustavom i Konvencijom analizirao osporene akte sa aspekta čl. 32 Ustava i čl. 6 Evropske konvencije.
+
+6. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe čl. 32 Ustava i čl. 6 st.1 Evropske konvencije, Ustavni sud je ocijenio da je podnosiocu ustavne žalbe u postupku, koji je prethodio ustavnosudskom, bilo obezbijeđeno pravično suđenje. Osporene odluke donijeli su sudovi ustanovljeni Ustavom i zakonom, koji su postupali u granicama svojih nadležnosti i u propisanom sastavu, a postupak je proveden u skladu sa zakonskim odredbama.
+
+U postupku koji je prethodio ustavnosudskom, sudovi su na osnovu odredaba relevantnih propisa, utvrdili da nijesu ispunjeni uslovi za građansku odgovornost tužene - države, jer ne postoji nepravilan i nezakonit rad u smislu člana 172 Zakona o obligacionim odnosima, pa je tužbeni zahtjev odbijen kao neosnovan. Ustavni sud je utvrdio da se pravni stavovi navedeni u osporenim presudama zasnivaju na primjeni relevantnog materijalnog prava i na ustavnopravno prihvatljivom tumačenju tog prava.
+
+Stoga, Ustavni sud ocjenjuje da je postupak, koji je prethodio ustavnosudskom, sagledavajući ga kao jedinstvenu cjelinu, vođen na način kojim je podnosiocu ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje, iz člana 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+Už-III br. 48/13 PREDSJEDNICA
+25. decembar 2014. godine USTAVNOG SUDA CRNE GORE,
+P o d g o r i c a Desanka Lopičić,s.r.
+```
