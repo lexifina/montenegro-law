@@ -1,0 +1,121 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2015-02-20
+date_basis: text
+filed: "2011-08-23"
+number: "Už-III br. 547/11"
+type: "Odluka"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 547/11, iddok 27850)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 27850
+osporeni_akt: "Presuda Višeg suda Podgorica Kž.br.903/11 od 9.06.2011. godine"
+---
+
+# Už-III br. 547/11 (2015-02-20)
+
+```
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije – Milorad Gogić, dr Dragoljub Drašković, Miodrag Iličković, Mevlida Muratović, Hamdija Šarkinović i Budimir Šćepanović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 32 tačka 10 i člana 33 tačka 3 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br.64/08, 46/13 i 51/13), na sjednici od 20. februara 2015. godine, donio je,
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Zoran Šabanović, iz Herceg Novog, podnio je blagovremenu i dozvoljenu ustavnu žalbu protiv presude Višeg suda u Podgorici, Kž.br. 903/11, od 9. juna 2011. godine, zbog povrede prava iz čl. 32 i 34 Ustava Crne Gore.
+
+U žalbi, u suštini navodi: da pobijanom presudom nije odgovoreno ni na jedan žalbeni razlog; da je osuđen zbog navodne zloupotrebe službenog položaja iako nije službeno lice i nema nikakva ovlašćenja; da je kao otežavajuća okolnost uzeta ranija presuda koju je ukinuo sud u Strazburu;da je postupao po odlukama SO Herceg Novi i Upravnog odbora J.P.“Vodovod i kanalizacija“Herceg Novi; da je kažnjen po najnepovoljnijem zakonu; da nije kažnjen ni po zakonu koji je važio u vrijeme kada mu se stavlja na teret izvršenje navodnog krivičnog djela, a ni po sada važećem KZ CG; da optužnica brani ništavi građanskopravni ugovor koji nema zakonski ni pravni osnov; da presuda ima tehnički aspekt, poziv na izvještaj Građevinskog fakulteta koji potrvrđuje odbranu okrivljenog; da se dio optužnice odnosi na period nakon završetka istrage bez ijednog dokaza; da postoji prigovor na hemijsku ispravnost predmetne vode,zbog deterdženta i teških metala koji se ne mogu ukloniti hlorisanjem. Predložio je da se usvoji ustavna žalba, ukine osporena presuda i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, saglasno odredbi člana 149 stav 1 tačka 3 Ustava Crne Gore i odredbama čl. 48 i 55 Zakona o Ustavnom sudu Crne Gore, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo. Za Ustavni sud su relevantne samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+3. U sprovedenom postupku, uvidom u spise predmeta i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+- Presudom Osnovnog suda u Herceg Novom, K.br. 78/10, od 2. marta 2011. godine okrivljeni Š.Z.(podnosilac ustavne žalbe) oglašen je krivim zbog krivičnog djela produženo krivično djelo zloupotreba službenog položaja iz člana 416 stav 2 u vezi stava 5 u vezi stava 1, a u vezi člana 49 KZ CG, pa mu je na osnovu citiranog zakonskog propisa i primjenom čl. 42, 52, 53 st.1 i 54 st.1 i 4 KZ izrečena uslovna osuda kojom mu se utvrđuje kazna zatvora u trajanju od šest mjeseci i istovremeno određuje da se kazna neće izvršiti ako za vrijeme od (4) četiri godine ne izvrši novo krivično djelo.
+
+Radnje optuženog su opisane na način: što je od kraja decembra 2001. do 03.juna 2002.godine u Herceg Novom, kao službeno lice, direktor JP „Vodovod i kanalizacija“ Herceg Novi, u namjeri da drugom nanese štetu, prekoračenjem granica svog službenog ovlašćenja, suprotno čl.39 Statuta javnog preduzeća „Vodovod i kanalizacija“H.Novi i bez opravdanog razloga, odbio da u sistem vodosnadbijevanja H.Novog uključi vode iz izvorišta „Lovac“ u „Mojdežu, a što je bila obaveza JP „VIK“, shodno čl.4 Ugovora o isporuci vode sa izvorišta Lovac u Mojdežu, zaključenog dana 29. juna 1999. godine između JP Vodovod i kanalizacija i „Igalopromet“ DOO Igalo, zbog čega je voda sa izvorišta „Lovac“, umjesto da bude uključena u vodosistem grada, prolijevana, čime je za „Igalopromet“ nastupila znatna imovinska šteta u iznosu od preko 1.500 €, jer se količina vode nije evidentirala niti plaćala, a istovremeno je pričinjena i šteta građanima H.Novog i to u vrijeme restrikcija vodosnadbjevanja grada, u periodu od 21. maja do početka juna 2002. godine, kada nije bilo dotoka vode iz sistema Plat, a lokalna izvorišta su bila nedovoljna, kada su vode „Lovca“ prolijevane, a da su korišćene mogle su obezbijediti kvalitetno snadbijevanje vodom i preko 10 hiljada stanovnika, da bi ponovo nakon što je izvorište „Lovac“ dana 8. maja 2003. godine bilo uključeno u sistem vodosnadbijevanja grada samoinicijativno, bez odluke nadležnog organa, dana 15. avgusta 2003. godine do 28. oktobra 2003. godine, isključio vode izvorišta „Lovac“, na koji način je ponovo nanio znatnu štetu preduzeću „Igalopromet“ DOO Herceg Novi.
+
+-Povodom žalbe branioca optuženog, a samo u pogledu pravne ocjene djela Viši sud u Podgorici je pobijanom presudom preinačio prvostepenu presudu, tako što se u radnjama optuženog, sadrže elementi bića krivičnog djela zloupotreba službenog položaja u produženom trajanju, iz čl. 416 st. 2 u vezi st. 1 u vezi čl. 49 KZ („Službeni list Republike Crne Gore“, br. 70/03), za koje djelo se optuženom primjenom čl. 36, 42, 52, 53 i 54 KZ, izriče uslovna osuda na način što mu se prethodno utvrđuje kazna zatvora, u trajanju od šest mjeseci, i istovremeno određuje da se ta kazna neće izvršiti ukoliko optuženi u roku od 4 godine ne izvrši novo krivično djelo. U ostalom dijelu prvostepena presuda ostaje neizmijenjena.
+U obrazloženju presude, se pored ostalog navodi: da se iz spisa predmeta utvrđuje da je oštećeni dobio pravo koncesije na izvorištu „Lovac“ u Mojdežu, od strane nadležnog Ministarstva u zakonito provedenom postupku, tako da stvar ocjene krivičnog suda nije postupak dobijanja koncesije i pravni osnov iste, kako se navodi u izjavljenoj žalbi; da su se o hemijskoj i bakteriološkoj ispravnosti vode sa ovog izvorišta izjašnjavali vještak-specijalista toksihološke hemije, specijalista-šef odsjeka za vode iz Instituta za javno zdravlje Podgorica, koji su između ostalog naveli da je uobičajeno kod sirove vode da ista nije uvijek bakteriološki ispravna, ali da se uz obavezu hlorisanja, ista mogla koristiti za piće i snadbijevanje građana; da o tome da li se voda na predmetnom izvorištu mogla hlorisati i na koji način.automatski ili ručno, izjasnio se vještak J.B., a tim vještaka se izjašnjavao o činjenici kako je moglo doći do usmjeravanja voda iz „Potkopa“ u „Lovac“, a koje nalaze i mišljenja i ovaj sud prihvata kao jasne, objektivne i date u skladu sa pravilima struke; da je prvostepeni sud , oglašavajući optuženog za kriv.djelo zloupotreba službenog položaja u produženom trajanju iz čl. 416 st. 5 u vezi st. 2 i 1 u vezi čl. 49 KZ, povrijedio zakon na štetu optuženog; da je zastupnik javne tužbe na glavnom pretresu od 28. februara 2011. godine, precizirao optužnicu, na način što je umjesto „odgovornog lica u javnom preduzeću“, trebalo da stoji „kao službeno lice direktor JP Vodovod i kanalizacija“, a prvostepeni sud je optuženog oglasio krivim za st.5 predmetnog krivičnog djela, iako izmijenjenom optužnicom, optuženi više nije imao svojstvo odgovornog lica; da su u vrijeme izvršenja krivičnog djela važile odredbe čl. 216 st. 4 KZ RCG; da se od vremena izvršenja krivičnog djela do donošenja odluke u drugostepenom postupku, krivični zakon mijenjao nekoliko puta, te činjenični opis izreke presude, kao i jasnu odredbu da sud nije vezan za predloge tužioca u pogledu pravne ocjene djela, sud je mišljenja da su se u radnjama optuženog stekli svi bitni elementi kriv.djela zloupotreba službenog položaja u produženom trajanju iz čl. 416 st. 2 u vezi st. 1 u vezi čl. 49 KZ („Službeni list Republike Crne Gore“, br. 70/03), a kao zakona koji je najblaži za optuženog,saglasno odredbi člana 133 st. 3 KZ, gdje se znatna šteta smatra svaka ona koja prelazi iznos od 1.500,00 €, a koja se šteta smatra znatnom, utvrđuje se stavom Vrhovnog suda Crne Gore; da optuženi u smislu čl. 142 st. 3 naznačenog zakona, ima svojstvo službenog lica, pa su neosnovani navodi žalbe; da je sud sa razloga što je preinačio prvostepenu presudu u pogledu pravne ocjene djela, morao odlučiti i o krivičnoj sankciji, iako je krivična sankcija, ista sa sankcijom koju je izrekao prvostepeni sud; da je sud mišljenja da je izrečena krivična sankcija primjerena predmetnom krivičnom djelu i optuženom ,kao izvršiocu i predstavlja onu mjeru sa kojom će se u svemu postići cilj i svrha izricanja uslovne osude, predviđena odredbama čl. 52 KZ.
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+“Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom .“
+Član 34
+Krivična i druga kažnjiva djela utvrđuju se i kazne za njih izriču po zakonu koji je važio u vrijeme izvršenja djela, osim ako je novi zakon blaži za učinioca ”.
+
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+„ Član 6 tačka 1
+Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona” .
+
+Član 7 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+“Niko se ne može smatrati krivim za krivično djelo izvršeno činjenjem ili nečinjenjem koje, u vrijeme kada je izvršeno, nije predstavljalo krivično djelo po unutrašnjem ili međunarodnom pravu. Isto tako, ne može se izreći strožija kazna od one koja je bila propisana u vrijeme kada je krivično djelo izvršeno.
+Ovaj član ne utiče na suđenje i kažnjavanje nekog lica za činjenje ili nečinjenje koje se u vrijeme izvršenja smatralo krivičnim djelom prema opštim pravnim načelima koja priznaju civilizovani narodi”.
+
+Krivičnog zakonika („Službeni list Republike Crne Gore“, br. 42/93,14/94, 27/94 i 30/02,56/03): koji je važio u vrijeme izvršenja krivičnih djela:
+
+“Član 216 stav 1 i 4
+Službeno lice koje iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračenjem granica svog službenog ovlašćenja ili nevršenjem svoje službene dužnosti, pribavi sebi ili drugom korist, drugom nanese štetu ili teže povrijedi prava drugog, kazniće se zatvorom od šest mjeseci do pet godina. Odgovorno lice u preduzeću, ustanovi ili drugoj organizaciji koje učini djelo iz st. 1 do 3 ovog člana, kazniće se kaznom propisanom za to djelo.
+Član 224 stav 1 i 2
+Službeno lice koje kršenjem zakona ili drugih propisa ili opštih akata, propuštanjem dužnosti da vrši nadzor ili na drugi način očigledno nesavjesno postupa u vršenju službe, iako je bilo svjesno ili je bilo dužno i moglo biti svjesno da usljed toga može nastupiti povreda prava drugog ili imovinska šteta, pa takva povreda prava odnosno veća imovinska šteta i nastupe, kazniće se zatvorom do tri godine. Ako je usljed djela iz stava 1.ovog člana došlo do teške povrede prava drugog ili je nastupila imovinska šteta velikog obima, učinilac će se kazniti zatvorom od šest mjeseci do pet godina.
+
+Krivičnog zakonika („Službeni list Republike Crne Gore“, br. 70/03):
+
+“Član 133 st. 1 i 3
+Na učinioca krivičnog djela primjenjuje se zakon koji je važio u vrijeme izvršenja djela. Ako je poslije izvršenja djela izmijenjen Zakon, jednom ili više puta, primijenit će se zakon koji je najblaži za učinioca (član 133 stav 1 i 3),
+“Član 416 stav 1, 2 i 5
+Službeno lice koje u namjeri da sebi ili drugom pribavi korist ili drugom nanese štetu, iskoristi svoj službeni položaj ili ovlašćenje, prekorači granice svog službenog ovlašćenja ili ne izvrši službenu dužnost,kazniće se zatvorom do tri godine. Ako je usljed djela iz stava 1 ovog člana došlo do teže povrede prava drugog ili je pribavljena protivpravna imovinska korist ili je nastupila znatna šteta, učinilac će se kazniti zatvorom od šest mjeseci do pet godina.Odgovorno lice u privrednom društvu, ustanovi ili drugom subjektu koje učini djelo iz st. 1 do 4 ovog člana kazniće se kaznom propisanom za to djelo.
+
+Zakona o izmjenama i dopunama Krivičnog zakonika („Službeni list Republike Crne Gore“, br. 47/06, od 25. jula 2006. godine):
+
+"Član 416 mijenja se i glasi: Službeno lice koje iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračenjem granice svog službenog ovlašćenja ili nevršenjem svoje službene dužnosti pribavi sebi ili drugom kakvu korist, drugom nanese kakvu štetu ili teže povrijedi prava drugog, kazniće se zatvorom od šest mjeseci do pet godina. (član 71 stav 1),
+U članu 417 u stavu 1 riječ”moralo, zamjenjuju se riječju “moglo”(član 72)”.
+
+5. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije, Ustavni sud je ocijenio da je podnosiocu ustavne žalbe u krivičnom postupku, bilo obezbijeđeno pravično suđenje.
+U suštini, tvrdnje podnosioca o povredi prava na pravično suđenje odnose se na prigovore koji se tiču obrazloženja osporene presude, da se nije odgovorilo na žalbene navode u vezi s pitanjima prihvatljivosti dokaza na kojim su zasnovane osporene presude, brižljive i savjesne ocjene dokaza, te utvrđenog činjeničnog stanja.
+
+U odnosu na žalbene navode podnosioca, koji se tiču obrazloženja osporene presude Ustavni sud podsjeća da, prema ustaljenoj praksi Evropskog suda za ljudska prava i Ustavnog suda, član 6. stav 1. Evropske konvencije obavezuje sudove,između ostalog, da obrazlože svoje presude. Ova obaveza, međutim, ne može biti shvaćena kao obaveza da se u presudi iznesu svi detalji i daju odgovori na sva postavljena pitanja i iznesene argumente. Kada je u pitanju odluka višeg suda dovoljno je da obrazloženje odluke sadrži slaganje s utvrđenjem nižestepenog ili sudećeg suda tako što će viši sud u obrazloženje svoje odluke inkorporirati ili uputiti na razloge i obrazloženja nižestepenog suda ili na drugi način ukazati da se slaže s njima (vidi Evropski sud, Garcia Ruiz protiv Španije, 1999-I, 31 EHRR 589 GC). Najzad, kada se radi o odluci višeg suda suštinski zahtjev je da viši sud ukaže da je razmotrio pitanja istaknuta u žalbi koja su bila od suštinskog značaja; da je, u slučaju neslaganja s odlukom nižestepenog suda,neslaganja zasnovao na njenoj procjeni (vidi Evropski sud, Helle protiv Finske, 1997-VIII, 26 EHRR 159) i da žalbu nije odbio prije nego što ju je prethodno razmotrio (vidi Evropski sud, Lindner i Hammermayer protiv Rumunije, HUDOC (2002). Isto tako, konačne odluke žalbenih sudova ne moraju imati iscrpna obrazloženja (Evropska komisija za ljudska prava, Odluka 8769/07 od 16.jula 1981, OI 25), već obrazloženja koja se tiču relevantnih žalbenih navoda, koje takvima sud ocijeni.
+
+Ustavni sud ukazuje da prema praksi Evropskog suda, zadatak tog suda nije da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i materijalnog prava (Evropski sud, Pronina protiv Ukrajine – aplikacija br.63566/00, od 18. juna 2006. godine), niti da supstituiše redovne sudove u procjeni činjenica i dokaza, već je zadatak upravo redovnih sudova da ocijene činjenice i dokaze koje su izveli (vidi, Evropski sud,Thomas protiv Ujedinjenog Kraljevstva, presuda od 10.maja 2005.godine, br.19354/ 02). Zadatak Ustavnog suda je da ispita da li je postupak u cjelini bio pravičan u skladu sa zahtjevima iz člana 6 Evropske konvencije, te da li odluke redovnih sudova krše ustavna prava.
+
+U konkretnom slučaju,u postupku koji je prethodio ustavnosudskom ishod konkretnog krivičnog postupka redovni sudovi su bazirali na pojedinačnoj i skupnoj ocjeni izvedenih personalnih i materijalnih dokaza na osnovu kojih su utvrdili činjenice odlučne za primjenu materijalnog prava i odluku o krivičnoj sankciji. Prvostepeni sud je izveo dokaze i da je za sve dokaze koje je prihvatio kao i za one koje nije, dao jasno i razumljivo obrazloženje, kao i da je u potpunosti opisan postupak pojedinačne ocjene dokaza njihovog dovođenja u međusobnu vezu i izvođenje zaključaka da je podnosilac učinio krivično djelo koje mu je stavljeno na teret i da je krivično odgovoran za njegovo izvršenje. Osporenom presudom preinačena je prvostepena presuda samo u pogledu pravne ocjene djela, za koje je podnosilac osuđen.
+
+Obrazloženje osporene presude, ne ostavlja utisak proizvoljnosti u odlučivanju, već sadrži jasne i konzistentne razloge kako u pogledu činjeničnog utvrđenja tako i u odnosu na primjenu materijalnog prava. Sudovi su dali detaljno obrazloženje svojih stavova u pogledu činjeničnog stanja koje je utvrdio prvostepeni sud i razloge o odlučnim činjenicama za pravilno presuđenje u žalbenom postupku.
+
+Ustavni sud stoga ocjenjuje da je postupak, koji je prethodio ustavnosudskom postupku, sagledavajući ga kao jedinstvenu cjelinu, bio vođen na način kojim je podnosiocu ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje iz člana 32 Ustava i člana 6 stav 1 Evropske Konvencije.
+
+6. Ocjenjujući razloge ustavne žalbe, sa aspekta odredbi čl.34 Ustava, Ustavni sud je ocijenio da osporenom presudom podnosiocu žalbe nije povrijeđeno ustavno načelo primjene blažeg zakona.
+
+Ustavni sud ukazuje da odredba čl.34 Ustava, u potpunosti korespondiraju sa principom kažnjavanja samo na osnovu zakona iz člana 7 Evropske konvencije. Opseg člana 7 Evropske Konvencije u suštini je određen konceptom krivičnog djela i konceptom „teža kazna“. Prvi stav člana 7 Konvencije sadrži dva osnovna principa koji su suštinski elementi vladavine prava : (1) krivična presuda može biti zasnovana samo na normi koja je postojala u vrijeme kada se desio inkriminisani čin ili nečinjenje (nullum crimen sine lege) (2) ne može se nametnuti teža kazna od one koja je bila primjenjiva u vrijeme kada je krivično djelo počinjeno (nulla poena sine lege).
+
+Član 7 Evropske konvencije se mora tumačiti i primjenjivati na način kojim se osigurava uspješna zaštita protiv arbitrarnog gonjenja, osude i kazne. Ustavni sud prihvata tumačenje člana 7 Evropske konvencije, na način kako ga je tumačio Evropski sud u svojoj praksi (vidi G.protiv Francuske,presuda od 27.septembra 1995.godine) i ukazuje na neophodnost da se zahtijeva kvalitet, pristupačnost i predvidivost zakona koji se primjenjuju i nezaobilazni element sudskog tumačenja, sa ciljem razjašnjenja eventualno spornih odredaba.
+
+Prema praksi Evropskog suda, član 7 stav 1 Evropske konvencije ne garantuje samo princip zabrane retroaktivne primjene strožijeg krivičnog zakona, već implicitno princip retroaktivne primjene blažeg krivičnog zakona. Taj princip je sadržan u pravilu da, kada postoji razlika između krivičnog zakona koji je važio u vrijeme izvršenja djela i krivičnih zakona koji su doneseni i koji su stupili na snagu nakon toga, sudovi moraju primijeniti zakon, čije su odredbe najpovoljnije za optuženog (Evropski sud za ljudska prava, Scoppola protiv Italije, broj 2, presuda od 17. septembra 2009. godine, tačka 109). Najzad prema stavu Evropskog suda, države slobodno odlučuju o vlastitim politikama kažnjavanja, ali se pri tome i dalje moraju pridržavati člana 7 Evropske Konvencije (vidi, Maktouf i Damjanović protiv BIH, presuda od 18.jula 2013).
+
+Krivičnim zakonikom je, u članu 133 st. 1 i 3 propisano da se na učinioca krivičnog djela primjenjuje zakon koji je važio u vrijeme izvršenja krivičnog djela i da će se, ako je poslije izvršenja krivičnog djela izmijenjen zakon, jednom ili više puta, primijenit zakon koji je najblaži za učinioca.
+
+Sagledavajući konkretan postupak kao cjelinu, Ustavni sud je utvrdio da se pravna kvalifikacija krivičnih djela utvrđena prvostepenom presudom izmijenila presudom višestepenog suda u odnosu na iste činjenice u postupku i da nije sporno utvrđenje o vremenskom periodu u kojem su krivična djela izvršena, odnosno da se u konkretnom slučaju radi o dva istovrsna krivična djela zloupotrebe službenog položaja, koja su izvršena u vremenskoj povezanosti u periodu od kraja decembra 2001. godine do oktobra 2003. godine. U tom periodu, na snazi je bio Krivični zakonik („Službeni list Republike Crne Gore“, br. 42/93, 27/94 i 30/02), koji je važio sve do 2. aprila 2004. godine, nakon čega je stupio na snagu Krivični zakonik („Službeni list Republike Crne Gore“, br. 70/03), čije su odredbe čl. 416 i 417 mijenjane Zakonom o izmjenama i dopunama Krivičnog zakonika („Službeni list Republike Crne Gore“, br. 47/06).
+
+Koji je zakon blaži za učinioca utvrđuje se primjenom, između ostalih, načela konkretnosti, jer se do odgovora na to pitanje ne može doći apstraknim upoređivanjem zakona, ne vodeći računa o tome da li činjenično stanje konkretnog slučaja odobrava upotrebu mogućnosti koje daje kasniji zakon. Zabrana retroaktivnosti, iz člana 7 Konvencije, odnosi se na činjenične supstrate i teže kazne. Iz ovoga proizilazi zaključak, da se, kod retroaktivne primjene Krivičnog zakona, prvo mora sumirati činjenično stanje koje postoji u konkretnom slučaju i pod ranije važeću i pod novu normu (uključujući i međuzakone), pa tek onda odlučiti koju od njih primijeniti.
+
+Sudovi su u postupku, koji je prethodio ustavosudskom postupku, utvrdili da je podnosilac žalbe, pored ostalog, iskorišćavanjem službenog položaja time teže povrijedio prava oštećenih, na način kako je to bliže opisano u izreci prvostepene presude.
+
+Odredbom člana 216 stav 1 Krivičnog zakonika („Službeni list Republike Crne Gore“, br. 42/93, 27/94 i 30/02) propisano je da službeno lice koje iskorišćavanjem svog službenog položaja ili ovlašćenja, prekoračenjem granica svog službenog ovlašćenja ili nevršenjem svoje službene dužnosti, pribavi sebi ili drugom korist, drugom nanese štetu ili teže povrijedi prava drugog, kazniće se zatvorom od šest mjeseci do pet godina.
+
+Krivični zakonik („Službeni list Republike Crne Gore“, br. 70/03), u odredbi člana 416 stav 1 propisuje da službeno lice koje u namjeri da sebi ili drugom pribavi korist ili drugom nanese štetu, iskoristi svoj službeni položaj ili ovlašćenje, prekorači granice svog službenog ovlašćenja ili ne izvrši službenu dužnost, kazniće se zatvorom do tri godine, dok je odredbom stava 2 istog člana, propisano da ako je usljed djela iz stava 1 ovog člana došlo do teže povrede prava drugog ili je pribavljena protivpravna imovinska korist ili je nastupila znatna šteta, učinilac će se kazniti zatvorom od šest mjeseci do pet godina.
+
+U postupku koji je prethodio ustavnosudskom dovodeći u vezu citirane zakonske odredbe sa okolnostima konkretnog slučaja, Viši sud je ocijenio da je prvostepeni sud, oglašavajući optuženog za kriv.djelo zloupotreba službenog položaja u produženom trajanju iz čl. 416 st. 5 u vezi st. 2 i 1 u vezi čl. 49 KZ, povrijedio zakon na štetu optuženog. Konstatujući da su u vrijeme izvršenja krivičnog djela važile odredbe čl. 216 st. 4 KZ RCG, da se od vremena izvršenja krivičnog djela do donošenja odluke u drugostepenom postupku, krivični zakon mijenjao nekoliko puta, te činjenični opis izreke presude, kao i jasnu odredbu da sud nije vezan za predloge tužioca u pogledu pravne ocjene djela, sud je mišljenja da su se u radnjama optuženog stekli svi bitni elementi kriv.djela zloupotreba službenog položaja u produženom trajanju iz čl.416 st.2 u vezi st.1 u vezi čl.49 KZ („Službeni list Republike Crne Gore“, br. 70/03), a kao zakona koji je najblaži za optuženog,saglasno odredbi člana 133 st.3 KZ, gdje se znatna šteta smatra svaka ona koja prelazi iznos od 1.500,00 €. Sud je mišljenja da je izrečena krivična sankcija primjerena predmetnom krivičnom djelu i optuženom,kao izvršiocu i predstavlja onu mjeru sa kojom će se u svemu postići cilj i svrha izricanja uslovne osude, predviđena odredbama čl. 52 KZ.
+
+Ustavni sud smatra da je takvo postupanje Višeg suda bilo u skladu sa zahtjevima iz člana 34 Ustava i člana 7 Evropske Konvencije.
+
+Na osnovu iznijetih razloga odlučeno je kao u izreci.
+
+Už-III br. 547/11 PREDSJEDNICA,
+20. februar 2015. godine Desanka Lopičić,s.r.
+P o d g o r i c a
+```
