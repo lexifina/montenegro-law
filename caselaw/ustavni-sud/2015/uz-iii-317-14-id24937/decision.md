@@ -1,0 +1,52 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2015-03-17
+date_basis: text
+filed: "2014-05-13"
+number: "Už-III br. 317/14"
+type: "Rjesenje"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 317/14, iddok 24937)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 24937
+osporeni_akt: "Presuda Vrhovnog suda CG, Rev.br. 79/14 od 19.02.2014. godine"
+---
+
+# Už-III br. 317/14 (2015-03-17)
+
+```
+USTAVNI SUD CRNE GORE
+Už-III br. 317/14
+17. mart 2015. godine
+P o d g o r i c a
+
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije – Milorad Gogić, Mevlida Muratović, Hamdija Šarkinović, Budimir Šćepanović i Miodrag Iličković, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 28 tačka 5 i člana 33 tačka 5 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br.64/08, 46/13 i 51/13), na sjednici od 17. marta 2015. godine, donio je
+
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Radmila Dajević, iz Bijelog Polja, koju zastupa Luka Brajković, advokat iz Bijelog Polja, podnijela je ustavnu žalbu protiv presude Vrhovnog suda Crne Gore, Rev.br. 79/14, od 19. februara 2014. godine, Višeg suda u Bijelom Polju, Gž.br. 2391/13, od 17. decembra 2013. godine i Osnovnog suda u Bijelom Polju, P.br. 275/13-06, od 30. septembra 2013. godine, zbog povrede prava iz čl. 17, 32, 58 i 59 Ustava Crne Gore.
+
+U ustavnoj žalbi se, u bitnom, ponavljaju navodi, iz žalbi, istaknuti u postupku pred redovim sudovima i ističe da su, redovni sudovi, nepravilno i protivrječno, sadržini dokaznih sredstava, donijeli osporene presude, pozivajući se na nalaz i mišljenje vještaka geodetske struke koji se nije mogao izjasniti da li je sporna parcela bila predmet eksproprijacije. Podnositeljka ustavne žalbe je predložila da Ustavni sud utvrdi postojanje navedenih povreda ljudskih prava i a da osporene presude ukine.
+
+2. Ustavni sud je, razmatrajući ustavnu žalbu, utvrdio da su ispunjeni uslovi iz člana 28 tačka 5 Zakona o Ustavnom sudu Crne Gore, da se ustavna žalba odbaci.
+
+3. Ustavom Crne Gore propisano je da Ustavni sud odlučuje o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava (član 149 stav 1 tačka 3), a članom 28 tačka 5 Zakona o Ustavnom sudu Crne Gore da će Ustavni sud odbaciti predlog, inicijativu, ustavnu žalbu, žalbu, odnosno drugi podnesak kojim se pokreće postupak, kad utvrdi da je podnesak kojim se pokreće postupak očigledno neosnovan ili zasnovan na zloupotrebi prava.
+
+4. Ustavni sud ukazuje da, prema svojoj nadležnosti i praksi Evropskog suda za ljudska prava, podnosilac žalbe mora navesti povredu svojih prava koje štiti Ustav Crne Gore i te povrede moraju djelovati vjerovatno. Ustavna žalba je očigledno neosnovana ukoliko joj nedostaju prima facie činjenice i dokazi koji sa dovoljnom jasnoćom pokazuju da su ukazane povrede ljudskih prava i sloboda moguće (vidi, Evropski sud, Vanek protiv Slovačke, presuda od 31.maja 2005.godine, br.53363/99), te ako činjenice u odnosu na koje se podnosi ustavna žalba očigledno ne predstavljaju kršenje prava koje podnosilac žalbe navodi, tj. ako podnosilac žalbe nema “opravdan zahtjev“ (vidi, Evropski sud, Mezotur Tiszazugi Vizgazdalkodasi protiv Mađarske, presuda od 26.jula 2005.godine, br.5503/02).
+
+5. Podnositeljka u ustavnoj žalbi, u suštini, ponavlja navode iz redovnog postupka, posebno osporavajući činjenično stanje utvrđeno u predmetnom parničnom postupku, sugerišući zaključke suprotne od onih za koje su se sudovi opredijelili.
+
+Prema praksi Evropskog suda, zadatak tog suda nije da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i materijalnog prava (Pronina protiv Rusije, Odluka o dopustivosti, od 30. juna 2005. godine, aplikacija br. 65167/01). Takođe, Ustavni sud nije nadležan da supstituiše redovne sudove u procjeni činjenica i dokaza, već je zadatak upravo redovnih sudova da ocijene činjenice i dokaze koje su izveli (vidi, Evropski sud, Thomas protiv Ujedinjenog Kraljevstva, presuda od 10. maja 2005. godine, br.19354/02 i Garzičić protiv Crne Gore, presuda od 21. septembra 2010. godine, broj 17931/07). Zadatak Ustavnog suda je da ispita da li je postupak u cjelini bio pravičan u skladu sa zahtjevima iz člana 6 Evropske konvencije, te da li odluke redovnih sudova krše ustavna prava. Prema tome, izvan nadležnosti Ustavnog suda je da procjenjuje kvalitet zaključaka redovnih sudova u pogledu ocjene dokaza, jer Ustavni sud u okviru svojih nadležnosti ne može svojom procjenom činjenica da zamijeni procjenu činjenica redovnih sudova, jer je u skladu sa procesnim pravilima na tim sudovima da cijene dokaze koje izvedu i na osnovu tih dokaza utvrde činjenice koje su relevantne za ishod postupka.
+
+6. Polazeći od razloga, kojima je podnositeljka obrazložila predmetnu ustavnu žalbu, Ustavni sud zaključuje da u konkretnom slučaju ne postoje činjenice i dokazi koji bi ukazivali da su joj osporenim presudama povrijeđena ustavna prava, zbog čega je predmetna ustavna žalba očigledno (prima facie) neosnovana.
+
+Na osnovu iznijetih razloga, riješeno je kao u izreci.
+
+PREDSJEDNICA,
+Desanka Lopičić,s.r.
+```
