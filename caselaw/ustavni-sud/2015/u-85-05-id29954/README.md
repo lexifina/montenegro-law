@@ -1,0 +1,8 @@
+# U br. 85 /05 (2015-09-13)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2015-09-13
+- Broj predmeta: U br. 85 /05
+- Postupak: U-PRAKSA
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U br. 85 /05, iddok 29954)
+- Osporeni akt: Odluka o izmjeni Odluke o javnom radio-difuznom servisu »Radio Budva«
