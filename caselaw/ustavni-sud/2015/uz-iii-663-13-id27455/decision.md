@@ -1,0 +1,89 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2015-11-18
+date_basis: text
+filed: "2013-11-27"
+number: "Už-III br. 663/13"
+type: "Odluka"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 663/13, iddok 27455)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 27455
+osporeni_akt: "Presuda Višeg suda u Podgorici, Gž.br. 567/13 od 18.10.2013. godine"
+---
+
+# Už-III br. 663/13 (2015-11-18)
+
+```
+Ustavni sud Crne Gore u sastavu: predsjednica Desanka Lopičić i sudije - Milorad Gogić, dr Dragoljub Drašković, Miodrag Iličković, Hamdija Šarkinović, Budimir Šćepanović i Mevlida Muratović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore i člana 48 tačka 10 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15), na sjednici od 18. novembra 2015. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Duško Mišković, iz Nikšića, kojeg zastupa Mirjana Bakoč, advokat iz Nikšića, podnio je blagovremenu i dozvoljenu ustavnu žalbu protiv presude Višeg suda u Podgorici, Gž.br. 567/13, od 18. oktobra 2013. godine, zbog povrede prava iz člana 32 Ustava Crne Gore i člana 6 stav 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+U ustavnoj žalbi se navodi: da je zaključak drugostepenog suda neprihvatljiv jer podnosilac nakon završenog odgovarajućeg stepena školske spreme, u tom momentu nije zasnovao radni odnos, već je bio službenik Ministarstva unutrašnjih poslova punih dvadeset godina, te uslovljen da u određenom vremenskom roku pruži dokaze o navedenom pitanju; da je takođe pogrešan stav u osporenoj odluci da je dodatno obrazovanje i usavršavanje tuženi preduzeo u interesu tužioca, a ne zbog poštovanja Pravilnika o unutrašnjoj organizaciji i sistematizaciji donijete od strane tuženog, upravo zbog promjene organizacije rada i nove sistematizacije radnih mjesta; da je Viši sud u Podgorici, u predmetu Gž.br. 808/12-11, od 23. maja 2012. godine, u istoj pravnoj stvari, postupao drugačije; da sudovi svoje odluke pogrešno temelje na Pravnom mišljenju Vrhovnog suda Crne Gore, od 07. oktobra 2013. godine; da je drugostepeni sud nije cijenio odredbe člana 38 Zakona o radu i člana 14 Zakona o državnim službenicima i namještenicima, što je dovelo do nedoslednosti u postupanju, kad je u pitanju isti pravni osnov. Predložio je da se ukine osporena presuda i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+3. Uvidom u osporene akte i drugu dokumentaciju, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+* Predmet postupka koji je prethodio ustavnosudskom predstavlja tužbeni zahtjev tužioca (podnosioca ustavne žalbe), kojim je tražio da se obaveže tužena (Država Crna Gora-Ministarstvo unutrašnjih poslova) da mu naknadi troškove za obrazovanje i stručno usavršavanje u iznosu od 827,00 €.
+
+- Odlučujući o tako postavljenom tužbenom zahtjevu presudom prvostepenog suda je usvojen tužbeni zahtjev tužioca (podnosioca).
+
+-Drugostepeni sud je osporenom presudom usvojio žalbu tuženog i preinačio presudu prvostepenog suda na način što je tužbeni zahtjev tužioca (podnosioca) odbijen kao neosnovan.
+
+U obrazloženju presude se, u suštini, navodi: da je na utvrđeno činjenično stanje prvostepeni sud pogrešno primijenio materijalno pravo; da shodno odredbama člana 38 Zakona o radu i čl. 14 i čl. 96 Zakona o državnim službenicima i namještenicima, državni organ snosi isključivo troškove usavršavanja državnog službenika, odnosno namještenika koji su u skladu sa programom stručnog usavršavanja organa za upravljanje kadrovima, čija se sadržina odnosi na sticanje zvanja i sposobnosti u okviru istog stepena stručne spreme, a ne na školovanje radi sticanja odgovarajuće stručne spreme, pa predmetni troškovi nijesu u skladu sa citiranim zakonskim odredbama; da je školovanje službenika, radi sticanja odgovarajućeg stepena stručne spreme kao opšteg uslova za obavljanje radnog mjesta na koje je raspoređen u interesu službenika koje je dužan sam da finansira, pa državni organ nije u obavezi da isplati troškove nastale tim povodom; da na navedeno ukazuje i pravno mišljenje građanskog odjeljenja Vrhovnog suda, Su.VI br.18/13, od 07. oktobra 2013. godine.
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+»Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom«.
+
+Evropske Konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+»Član 6 stav 1
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj tužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona. Presuda se izriče javno, ali se štampa i javnost mogu isključiti s cijelog ili dijela suđenja u interesu morala, javnog reda ili nacionalne bezbijednosti u demokratskom društvu, kada to zahtijevaju interesi maloljetnika ili zaštita privatnog života stranaka, ili u mjeri koja je, po mišljenju suda, nužno potrebna u posebnim okolnostima kada bi javnost mogla da naškodi interesima pravde«.
+
+Zakona o radu ( „Službeni list Crne Gore“, br. 49/08, 88/09):
+
+»Član 38
+Poslodavac je dužan da omogući zaposlenom obrazovanje, stručno usavršavanje i usavršavanje kada to zahtijeva potreba procesa rada, uvođenje novog načina organizacije rada, a posebno kada dođe do usvajanja i primjene novih metoda u organizaciji i tehnologiji rada. Zaposleni je dužan da se, u skladu sa svojim sposobnostima i potrebama procesa rada, stručno osposobljava i usavršava za rad. Troškovi obrazovanja, stručnog osposobljavanja i usavršavanja obezbjeđuju se iz sredstava poslodavca i drugih izvora, u skladu sa zakonom i kolektivnim ugovorom.«
+
+Zakona o državnim službenicima i namještenicima (»Službeni list Crne Gore«, br. 50/08, 86/09 i 49/10):
+
+»Član 14
+Državni službenik, odnosno namještenik ima pravo i obavezu da se stručno usavršava. Starješina državnog organa stara se o obezbjeđenju uslova za stručno usavršavanje državnog službenika, odnosno namještenika.«
+Član 96
+Državni službenik, odnosno namještenik stručno se usavršava u skladu sa programom stručnog usavršavanja. Organ za upravljanje kadrovima utvrđuje program stručnog usavršavanja.Programom iz stava 2 ovog člana određuje se naročito sadržina usavršavanja i visina sredstava potrebnih za realizaciju programa. Troškove stručnog usavršavanja državnog službenika, odnosno namještenika snosi državni organ.«
+
+5. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije, Ustavni sud je ocijenio da je podnosiocu žalbe u sudskom postupku bilo obezbijeđeno pravično suđenje. Osporenu presudu donio je sud ustanovljen Ustavom i zakonom, koji je postupio u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+
+Povredu prava na pravično i javno suđenje podnosilac obrazlaže pogrešnom primjenom materijalnog prava i nejednakim postupanjem redovnih sudova u istoj pravnoj situaciji.
+
+Ustavni sud ukazuje da prema praksi Evropskog suda, zadatak Ustavnog suda nije da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i primjene materijalnog prava (Evropski sud, Pronina protiv Ukrajine – aplikacija br. 63566/00, od 18. juna 2006.godine), niti da supstituiše domaće sudove u procjeni činjenica i dokaza, već je zadatak tih sudova da ocijene činjenice i dokaze koje su izveli. Takođe, Ustavni sud nije nadležan da kao sud »treće instance« ponovo razmotri iste žalbene navode koji su u cjelosti razmotreni u postupcima pred redovnim sudovima, jer se Ustavni sud bavi isključivo pitanjem eventualne povrede ustavnih prava u postupku pred redovnim sudovima.
+
+Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 68). Nedostatak u jednoj fazi postupka može se ispraviti u drugoj, narednoj fazi. Princip pravičnog suđenja, takođe zahtijeva da se sud pozove na određenu pravnu normu, jer pravna osnova presude ne smije da bude proizvoljna tj.van konkretnog predmeta.
+
+U postupku koji je prethodio ustavnosudskom drugostepeni sud je zaključio da, shodno odredbama čl. 38 Zakona o radu i čl. 14 i čl. 96 Zakona o državnim službenicima i namještenicima, podnosiocu ne pripada naknada troškova za školovanje, jer je u pitanju školovanje u interesu službenika odnosno namještenika koje je dužan sam da finansira. Obrazloženje osporene presude, po ocjeni Ustavnog suda ne ostavlja utisak proizvoljnosti u odlučivanju, jer sadrži jasne i konzistentne razloge, kako u pogledu činjeničnog utvrđenja, tako i u odnosu na primjenu mjerodavnog materijalnog prava.
+
+Ustavni sud ocjenjuje da pravni stav u osporenoj presudi nije posljedica proizvoljnog tumačenja i arbitrarne primjene materijalnog prava u odnosu na podnosioca ustavne žalbe.
+
+Podnosilac se u ustavnoj žalbi pozvao na činjenicu da je praksa Višeg suda u Podgorici u presudi, Gž.br. 808/12-11, od 23. maja 2012. godine, drugačija od one koja je u konkretnom predmetu, u istoj pravnoj situaciji.
+
+Ustavni sud ukazuje da, u odnosu na konkretne navode podnosioca, treba imati u vidu praksu Evropskog suda za ljudska prava, koji je u presudi Tomić i ostali protiv Crne Gore (17.april 2012.godine) zauzeo jasan stav da se kriterijumi za ocjenu da li suprotne odluke domaćih sudova predstavljaju povredu uslova pravičnog suđenja iz člana 6 stav 1 Konvencije sastoje od utvrđivanja da li u praksi Vrhovnog suda postoje duboke i dugotrajne razlike i da li domaće pravo predviđa mehanizam za prevazilaženje ovih nedosljednosti (tačka 54 obrazloženja). Nadalje se u odluci navodi, da uloga Suda nije da ispituje kako nacionalni sudovi tumače domaće pravo. Shodno tome, nije u principu njegova funkcija da upoređuje različite odluke domaćih sudova, čak i kada se radi o očigledno sličnim postupcima, jer sud mora da poštuje nezavisnost tih sudova (v. Nejdet Sahin i Perihan Sahin protiv Turske, br.13279/05, 49-50, od 20.oktobra 2011.godine). Međutim, duboke i dugotrajne razlike u praksi najvišeg domaćeg suda mogu same po sebi biti suprotne principu pravne sigurnosti, principu koji je inpliciran u Konvenciji i koji predstavlja jedan od osnovnih elemenata vladavine prava (v. Beia protiv Rumunije br. 30658/05). Sud smatra da je Vrhovni sud obezbijedio koenzistentnost relevantne sudske prakse i da nema dubokih i dugotrajnih razliku u njegovoj sudskoj praksi u konkretnom predmetu, a shodno tome da nije bilo povrede čl. 6 st. 1 Konvencije.
+
+Polazeći od relevantnih odredbi Ustava i prakse Evropskog suda, u konkretnom slučaju nije povrijeđeno pravo na jednaku zaštitu podnosioca ustavne žalbe, jer je Vrhovni sud na sjednici Građanskog odjeljenja od 07. oktobra 2013. godine donio mišljenje da se sticanje odgovarajućeg stepena školske spreme kao opšteg uslova za obavljanje poslova radnog mjesta na koje je službenik, odnosno namještenik, raspoređen ne smatra obrazovanjem, stručnim osposobljavanjem i usavršavanjem, u smislu odredbe člana 38 Zakona o radu, odnosno stručnim usavaršavanjem u smislu odredbe čl. 14 i čl. 96 Zakona o državnim službenicima i namještenicima, te ne postoji obaveza državnog organa da službeniku i namješteniku isplati troškove nastale povodom školovanja u cilju sticanja odgovarajuće stručne spreme. Prema tome, ne može se govoriti o nedosljednostima u okviru prakse Vrhovnog suda da bi se moglo zaključiti da postoji kolizija odluka koja bi se mogla podvesti pod povredu načela pravne sigurnosti.Postojanje različite pravne procjene između Višeg suda, koja nije bila predmet ocjene po reviziji i kasnijeg Pravnog mišljenja Vrhovnog suda ne predstavlja kršenje principa jednakosti pred zakonom. Ovo i zbog činjenice da je Pravno mišljenje Vrhovnog suda donijeto 07. oktobra 2013. godine, a presuda Višeg suda u Podgorici, Gž.br. 808/12-11, na koju se podnosilac poziva, 23. maja 2012. godine, te da je Vrhovni sud, kao najviši sud, odgovoran da obezbijedi jedinstvenu primjenu zakona, pa se ne može očekivati da u svojoj praksi bude dosljedan praksi sudova nižeg stepena.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+Už-III br. 663/13 PREDSJEDNICA,
+18. novembar 2015. godine Desanka Lopičić,s.r.
+P o d g o r i c a
+```
