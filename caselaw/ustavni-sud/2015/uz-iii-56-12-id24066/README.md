@@ -1,0 +1,8 @@
+# Už-III br. 56/12 (2015-12-28)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2015-12-28
+- Broj predmeta: Už-III br. 56/12
+- Postupak: Uz-III Postupak odlučivanja o ustavnoj zalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 56/12, iddok 24066)
+- Osporeni akt: Presuda Vrhovnog sudaCG, Rev. br. 8/11 od 29.12.2011.godine
