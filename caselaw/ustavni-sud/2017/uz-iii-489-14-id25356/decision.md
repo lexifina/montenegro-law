@@ -1,0 +1,105 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2017-02-14
+date_basis: session
+filed: "2014-07-25"
+number: "Už-III br. 489/14"
+type: "Konačna odluka/rješenje sa redakcije"
+procedure: "Uz-III Postupak odlučivanja o ustavnoj zalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 489/14, iddok 25356)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 25356
+osporeni_akt: "Presuda Apelacionog suda CG, Kž.br. 7/14 od 29.04.2014. godine"
+---
+
+# Už-III br. 489/14 (2017-02-14)
+
+```
+Ustavni sud Crne Gore, u vijeću sastavljenom od sudija Budimira Šćepanovića, kao predsjednika vijeća, Milorada Gogića i Miodraga Iličkovića, kao članova vijeća, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava Crne Gore i člana 48. tačka 10. Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15), na sjednici vijeća od 14. februara 2017. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. Snježana Pervan, iz Kotora, koju zastupaju Vladimir Vuleković i Dragan Perovanović, advokati iz Kotora, podnijela je blagovremenu i dozvoljenu ustavnu žalbu protiv presude Apelacionog suda Crne Gore, KžS br. 7/14, od 29. aprila 2014. godine, zbog povrede prava iz čl. 32. i 35. Ustava Crne Gore, kao i člana 6. Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+U žalbi je, u suštini navedeno: da je u konkretnom slučaju primjena materijalnog i procesnog prava bila proizvoljna i podnositeljka ukazuje na očiglednu arbitrarnost i nepravičnost u postupanju Višeg i Apelacionog suda na njenu štetu; da su brojne nejasnoće, posebno u dokaznom postupku, na koje je sve vrijeme ukazivala odbrana podnosioca, koje se odnose na flagrantno kršenje zakona pribavljanjem ključnog dokaza protiv podnosioca na nedozvoljen način koji prvostepeni sud prihvata kao i marginalizovanjem od strane Apelacionog suda koji tvrdi da je navodno iz drugih dokaza jasno da je krivica imenovane dokazana, iako to ne može biti tačno, jer se ni pozivanjem na transkripte telefonskih razgovora između Snježane Pervan i njenog "pomagača" ne otklanja sumnja i ne dolazi do jasnog i neupitnog zaključka; da je sud donoseći odluku samo na osnovu indicija, pretpostavki i očekivanja, a bez direktnog uzročno - posljedičnog osnova zaključivanja i preusđenja kršio princip in dubio pro reo, što je jedan od sadržaja ustavno zagarantovane prezumpcije nevinosti; da je Viši sud kao prvostepeni u ponovljenom postupku donio presudu Ks.br. 10/12, od 23. oktobra 2013. godine, kojom se optužena Snježana Pervan oglašava krivom za izvršenje krivičnog djela primanje mita iz člana 423 stav 4 u vezi stav 2 Krivičnog zakonika i osuđuje na kaznu zatvora u trajanju od pet mjeseci; da je u pogledu krivičnog djela koje je predmet optužbe, primijenjen zakon koji se ne može primjeniti, a činjenično stanje nije tačno i potpuno utvrđeno, dok je izrečena kazna zatvora nije pravilno odmjerena s obzirom na okolnosti koje utiču da bude manja; da Viši sud odluku o krivici podnosioca bazira na iskazima svjedoka S.K., zapisniku o prepoznavanju lica, od 23. jula 2009. godine i snimljenom telefonskom razgovoru između A.O. i S.K obavljenom 4. maja 2009. godine, od 21:20:40 do 21:24:02 h; . Predloženo je da se usvoji ustavna žalba, ukine osporena presuda i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+3. Uvidom u osporenu presudu i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+- Presudom Višeg suda u Podgorici, Ks br. 10/12, od 23. oktobra 2013. godine, u osuđujućem dijelu (...) optužena S.P. (podnositeljka ustavne žalbe) oglašena je krivom za radnje opisane u stavu I 2a ireke presude zbog krivičnog djela primanje mita iz člana 423 stav 4 u vezi stava 2 Krivičnog zakonika, pa je na osnovu citiranih zakonskih propisa, te primjenom čl. 2, 4, 5, 15, 32, 36, 42 i 51 Krivičnog zakonika, te čl. 229 i 374 Zakonika o krivičnom postupku osuđena na kaznu zatvora u trajanju od 5 (pet) mjeseci u koju kaznu joj je uračunato vrijeme provedeno u pritvoru počev od 23. jula 2009. godine do 11. decembra 2009. godine. Istom presudom optuženi su obavezani da plate troškove sudskog paušala u iznosu od po 200 eura u roku od 15 dana od dana pravosnažnosti presude. Prvostepeni sud je na osnovu čl. 75 i čl. 423 st. 7 Krivičnog zakonika od (...) optužene S.P.(podnositeljke ustavne žalbe) oduzeo novčani iznos od 100,00 €. Oštećeni M.Č., D.Č. i G.Č. su radi ostvarivanja imovinsko pravnog zahtijeva upućeni na redovnu građansku parnicu.
+
+Radnje optužene (podnositeljke ustavne žalbe) su opisane na način: da je nesumnjivo da je optužena Pervan, postupajući u svojstvu samostalnog savjetnika Uprave za nekretnine PJ Kotor, donijela predmetno rješenje o brisanju hipoteke, preduzela radnju koju je u okviru svog službenog ovlašćenja morala izvršiti, da budući da je nakon preduzimanja ove radnje, tj. poslije donošenja predmetnog rješenja od stranke, svjedoka K. u prostorijama katastra primila poklon u novcu, u iznosu od 100,00 € i to nakon što joj je optužena O. jasno stavila do znanja, kako to slijedi iz sadržine citiranog razgovora, da će biti ispoštovana, nema sumnje nema sumnje da je navedeni poklon primila upravo u vezi sa navedenom službenom radnjom, tj. donijetim rješenjem o brisanju hipoteke, pa se primljeni novac van svake sumnje ima smatrati mitom; da budući da službeno lice ne smije ni zahtijevati niti primiti poklon, bez obzira da li u vezi sa tim preduzima službenu radnju koju u okviru svog službenog ovlašćenja mora izvršiti, to za postojanje predmetnog krivičnog djela nije od značaja vrijednost primljenog mita niti se poklon u novcu može smatrati socijalno adekvatnim ponašanjem, tj. ponašanjem koje je društveno prihvatljivo i u skladu sa društvenim normama i običajima; da kako je nesumnjivo utvrđeno da je optužena Pervan primila navedeni iznos u novcu nakon što je donijela predmetno rješenje to je sud u skladu sa provedenim dokazima, a kako nije vezan pravnom kvalifikacijom datoj u optužnici, radnje optužene Pervan pravno kvalifikovao kao krivično djelo primanje mita iz čana 423 stav 4 u vezi stava 2 Krivičnog zakonika; da je kod takvog činjeničnog stanja nesumnjivo utvrđeno da je optužena Pervan postupala umišljajno, svjesna da prima poklon - novac kao i svjesna da to čini u vezi sa izvršenom službenom radnjom koju je morala izvršiti donošenje rješenja o brisanju hipoteke, što je i htjela, čime su u radnjama optužene ostvarena sva bitna objektivna i subjektivna obilježja bića krivičnog djela za koje je sud oglasio krivom.
+
+- Apelacioni sud Crne Gore je osporenom presudom odbio kao neosnovane žalbe Vrhovnog državnog tužilaštva - Odjeljenje za suzbijanje organizovanog kriminala, korupcije, terorizma i ratnih zločina, branilaca optuženih V.J., S.P. (podnositeljke ustavne žalbe) i potvrdio prvostepenu presudu.
+U obrazloženju presude je, pored ostalog navedeno: da u konkretnom slučaju iz zapisnika o prepoznavanju lica koji je sačinjen od Uprave policije Ispostava Kotor 23. jula 2009. godine, proizilazi da je prepoznavanje lica izvršeno po odredbama člana 103. stav 2. Zakonika o krivičnom postupku ("Službeni list RCG br.71/03 i 47/06); da ono što je karakteristično za primjenu ove odredbe jeste da se u predkrivičnom postupku ovo prepoznavanje obavlja u prisustvu državnog tužioca, a što je bilo u konkretnom slučaju i da ovo prepoznavanje obavlja policija što je u konkretnom izvršeno; da ono što je suština jeste da rezultat prepoznavanja nije dokaz za presudu imajući u vidu koncepciju navedene norme Zakonika o krivičnom postupku; da je prvostepeni sud pravilno izveo zaključke u vezi radnji koje je preduzela optužena A.O. i koje predstavljaju umišljajne radnje pomaganja u izvršenju krivičnog djela optužene S.P. (podnositeljke ustavne žalbe).
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+“Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom.
+Član 35
+Svako se smatra nevinim dok se njegova krivica ne utvrdi pravosnažnom odlukom suda. Okrivljeni nije obavezan da dokazuje svoju nevinost.Sumnju u pogledu krivice sud je obavezan da tumači u korist okrivljenog."
+
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+„Član 6 st. 1 i 2
+Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona (…).
+Svako ko je optužen za krivično djelo smatraće se nevinim sve dok se ne dokaže njegova krivica na osnovu zakona."
+
+Zakonika o krivičnom postupku ("Službeni listu Republike Crne Gore", br. 71/03, 7/04 i 47/06):
+
+Član 3 stav 3
+“Sumnju o postojanju činjenice koja čini obilježje krivičnog djela ili od koje zavisi primjena neke odredbe krivičnog zakonodavstva sud rješava na način koji je povoljniji za okrivljenog.
+Član 103
+(1) Ako je potrebno da se utvrdi da li svjedok prepoznaje određeno lice ili predmet koje je opisao, pokazaće mu se to lice, zajedno sa drugim njemu nepoznatim licima čije su osnovne osobine slične onima kakve je opisao, odnosno taj predmet, zajedno sa predmetima iste ili slične vrste, nakon čega će se zatražiti da izjavi da li lice ili predmet može da prepozna sa sigurnošću ili sa određenim stepenom vjerovatnoće i da, u slučaju potvrdnog odgovora, na prepoznato lice ili predmet ukaže.
+(2) U pretkrivičnom i prethodnom krivičnom postupku prepoznavanje lica obaviće se tako da lice koje je predmet prepoznavanja ne može da vidi svjedoka, niti svjedok može da vidi to lice prije nego što se pristupi prepoznavanju.
+(3) U pretkrivičnom postupku prepoznavanje lica se obavlja u prisustvu državnog tužioca.
+Član 237 stav 1
+(1) Ako postoje osnovi sumnje da je neko lice samo ili u saučesništvu sa drugim izvršilo, vrši ili se priprema za vršenje krivičnih djela iz člana 238 ovog zakonika, a na drugi način se ne mogu prikupiti dokazi ili bi njihovo prikupljanje zahtijevalo nesrazmjerni rizik ili ugrožavanje života ljudi, protiv tih lica se mogu odrediti posebne mjere”.
+
+5. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32. Ustava i člana 6. stav 1 Evropske konvencije, Ustavni sud je ocijenio da je podnositeljki ustavne žalbe u krivičnom postupku, bilo obezbijeđeno pravično suđenje.
+
+U suštini, tvrdnje podnositeljke o povredi prava na pravično suđenje odnose se na prigovore koji se tiču arbitrernosti u postupanju u vezi s nedozvoljenim dokazima na kojim je zasnovana osporena presuda, zaključcima na osnovu indicija i pretpostavki, te utvrđenog činjeničnog stanja.
+
+Pravo na pravično suđenje predstavlja kompleksno pravo koje sadrži niz prava koja treba da obezbijede određene procesne garancije stranaka u postupcima u kojima sudovi odlučuju o njihovim pravima i obavezama i zaštite stranke od proizvoljne i arbitrarne primjene prava od strane sudova. Elementi ovog prava, između ostalih, su i pravo na odbranu, jednakost strana u sudskom postupku, pretpostavka nevinosti i princip in dubio pro reo.
+
+Ustavni sud ukazuje da prema praksi Evropskog suda, zadatak tog suda nije da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i materijalnog prava (Evropski sud, Pronina protiv Ukrajine – aplikacija br.63566/00, od 18. juna 2006. godine), niti da supstituiše redovne sudove u procjeni činjenica i dokaza, već je zadatak upravo redovnih sudova da ocijene činjenice i dokaze koje su izveli (vidi, Evropski sud, Thomas protiv Ujedinjenog Kraljevstva, presuda od 10. maja 2005. godine, br.19354/ 02). Zadatak Ustavnog suda je da ispita da li je postupak u cjelini bio pravičan u skladu sa zahtjevima iz člana 6. Evropske konvencije, te da li odluke redovnih sudova krše ustavna prava.
+
+U konkretnom slučaju, krivica podnositeljke ustavne žalbe utvrđena je u krivičnom postupku pred Višim sudom u Podgorici, koji je na osnovu opsežnog dokaznog postupka utvrdio da su se u radnjama podnositeljke, stekla sva bitna obilježja krivičnog djela primanje mita iz člana 423. stav 2. Krivičnog zakonika.
+
+Cijeneći navode žalbe podnositeljke, za ukazati je da član 6. stav 1. Evropske Konvencije ne daje stranci neograničeno pravo na izvođenje predloženih dokaza pred sudom. Sud koji vodi postupak treba da ocijeni da li bi izvođenje predloženih dokaznih radnji bilo relevantno za odlučivanje u konkretnom slučaju, pazeći da ne naruši cilj i smisao prava na pravično suđenje. Dakle, pitanje koje će činjenice i dokazi biti prihvaćeni kao relevantni spada u diskreciono ovlašćenje redovnih sudova. Slobodna ocjena dokaza je zakonom propisano ovlašćenje suda uz obavezu da tu ocjenu valjano obrazloži.
+
+U postupku koji je prethodio ustavnosudskom ishod konkretnog krivičnog postupka sudovi su bazirali na pojedinačnoj i skupnoj ocjeni izvedenih personalnih i materijalnih dokaza na osnovu kojih su utvrdili činjenice odlučne za primjenu materijalnog prava i odluku o krivičnoj sankciji. Prvostepeni sud je izveo dokaze i da je za sve dokaze koje je prihvatio kao i za one koje nije, dao jasno i razumljivo obrazloženje, kao i da je u potpunosti opisan postupak pojedinačne ocjene dokaza njihovog dovođenja u međusobnu vezu i izvođenje zaključaka da je podnositeljka učinila krivično djelo koje joj je stavljeno na teret i da je krivično odgovorna za njegovo izvršenje. Razloge koje je dao prvostepeni sud u svojoj presudi, kako u pogledu postojanja krivičnog djela, tako i u pogledu krivice podnositeljke, sa razlogom je prihvatio drugostepeni sud i u tom pravcu obrazložio svoju presudu. Zaključak prvostepenog suda da je optužena - podnositeljka ustavne žalbe izvršila inkriminisane radnje primanja mita u novčanom iznosu od 100 € koji novac joj je dao svjedok K. nakon što je donijela predmetno rješenje o brisanju hipoteke, u čemu joj je na opisan način u izreci presude umišljajno pomogla optužena O., potvrdio je Apelacioni sud ocijenivši da su podnositeljkini žalbeni navodi neosnovani, jer je izreka presude u cjelosti u saglasnosti s provedenim dokazima i utvrđenim činjeničnim stanjem. Apelacioni sud je, između ostalog, obrazložio i svoje stanovište zbog čega nije prihvatio odbranu optužene.
+
+U krivičnom postupku koji je prethodio ustavnosudskom, Ustavni sud nije pronašao bilo šta što bi ukazivalo da su materijalnopravni ili procesnopravni propisi proizvoljno ili nepravično primijenjeni, niti ima elemenata koji bi ukazivali da je dokazni postupak zloupotrijebljen na štetu podnositeljke ustavne žalbe. Obrazloženje osporene presude, ne ostavlja utisak proizvoljnosti u odlučivanju, već sadrži jasne i konzistentne razloge kako u pogledu činjeničnog utvrđenja tako i u odnosu na primjenu materijalnog prava. Sudovi su dali detaljno obrazloženje svojih stavova u pogledu činjeničnog stanja koje je utvrdio prvostepeni sud i razloge o odlučnim činjenicama za pravilno presuđenje u žalbenom postupku.
+
+Polazeći od iznijetog, Sud je utvrdio da se osporena odluka zasniva na postupku koji je sproveden saglasno odredbama zakona kojima se uređuje krivični postupak i na ustavnopravno prihvatljivom tumačenju prava.
+
+Ustavni sud stoga ocjenjuje da je postupak, koji je prethodio ustavnosudskom postupku, sagledavajući ga kao jedinstvenu cjelinu, bio vođen na način kojim je podnositeljki ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje iz člana 32. Ustava i člana 6. stav 1. Evropske Konvencije.
+
+6. Ustavni sud ocjenjuje neosnovanim pozivanje podnositeljke ustavne žalbe na povredu pretpostavke nevinosti zajemčene članom 35. Ustava Crne Gore, kroz iznošenje navoda da osporena presuda ne zadovoljava principe savjesne i brižljive ocjene dokaza i primjene načela „in dubio pro reo“.
+
+Prema praksi Evropskog suda za ljudska prava, pretpostavka nevinosti je prekšena ako sudska odluka koja se odnosi na podnositeljku žalbe odražava stav da je kriva, a da prije toga njena krivica nije dokazana u skladu sa zakonom, a naročito ako nije imala priliku da iskoristi svoje pravo na odbranu. Pretpostavka nevinosti u slučaju krivične optužbe primjenjuje se na cijeli postupak, a ne samo na razmatranje merituma optužbe (presuda u predmetu Minelli protiv Švajcarske, od 25. marta 1983, Serija A Br. 62, stav 30, presuda Sekanina protiv Austrije, od 25. avgusta 1993, Serija A Br.266-A i presuda Allenet de Ribemont protiv Francuske, od 10. februara 1995, Serija A br.308).
+
+Ustavni sud ukazuje da prvostepeni sud u konkretnom postupku nije unaprijed iznio stav da je podnositeljka ustavne žalbe počinilac krivičnog djela nesavjesno pružanje ljekarske pomoći niti se unaprijed iznosi stav da je kriva, zbog čega su neosnovani navodi žalbe, kojima se ukazuje na povredu pretpostavke nevinosti, zajamčene članom 35. Ustava Crne Gore i članom 6. stav 2. Evropske konvencije.
+
+Pravilo in dubio pro reo je pravno sredstvo za utvrđivanje postojanja, odnosno nepostojanja činjenica u krivičnom postupku, pravilo koje je zaživjelo zbog svog praktičnog značaja, pa je kao takvo postalo sastavni dio zakonskih propisa, kojima je uređeno postupanje sudova u krivičnim stvarima. Zakonom je propisana dužnost sudova da to pravilo primijene uvijek kada postoji sumnja u pogledu činjenica koje se utvrđuju u krivičnom postupku, na način da se ta sumnja ima tumačiti u korist optuženog, odnosno da sudovi u krivičnom postupku odlučuju presudom, na način koji je povoljniji za okrivljenog, ako se i nakon savjesne ocjene dokaza, pojedinačno i u međusobnoj vezi, ne mogu otkloniti sumnje o postojanju, odnosno nepostojanju nekih činjenice koje čine objektivna i subjektivna obilježja određenog krivičnog djela, ili od kojih zavisi primjena neke druge odredbe krivičnog zakonodavstva. U činjenice od kojih zavisi primjena neke druge odredbe krivičnog zakonodavstva spadaju one koje predstavljaju procesne pretpostavke za vođenje krivičnog postupka (npr. postojanje optužnice ovlašćenog tužioca), one koje predstavljaju zakonski osnov koji isključuje protivpravnost (npr. nužna odbrana, krajnja nužda), odnosno osnov koji isključuje postojanje krivične odgovornosti (npr. neuračunljivost, stvarna zabluda), kao i one od kojih zavisi odluka o kazni (olakšavajuće i otežavajuće okolnosti, osnovi za ublažavanje i pooštravanje kazne, za oslobođenje od kazne, za izricanje uslovne osude i td.). Sve navedene činjenice se utvrđuju u krivičnom postupku, i u odnosu na njih, u slučaju sumnje, mora biti primijenjeno pravilo in dubio pro reo.
+
+Član 6. stav 2. Evropske konvencije propisuje da će svako ko je optužen za krivično djelo biti smatran nevinim, dok se njegova krivica ne dokaže u skladu sa zakonom. Evropski sud je zaključio da princip pretpostavke nevinosti “zahtijeva, inter alia, u vršenju svoje obaveze, da članovi vijeća suda ne treba da počinju od unaprijed stvorene ideje da je okrivljeno lice izvršilo djelo za koje se tereti; teret dokaza je na optužbi, a svaka sumnja treba da ide u prilog okrivljenog“ (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 77).
+
+Jedan od osnovnih principa Zakonika o krivičnom postupku je zahtjev da sud i drugi organi istinito i potpuno utvrde kako činjenice koje terete osumnjičenog, odnosno optuženog, tako i one koje idu u njegovu korist. Princip in dubio pro reo može biti doveden u pitanje ukoliko izostane cjelovita analiza svih provedenih dokaza u obrazloženju sudske odluke, koja ostavlja sumnju u pogledu krivice podnositeljke.
+
+U konkretnom slučaju, Ustavni sud smatra da razlozi koje je naveo prvostepeni sud, a koji su ga opredijelili za donošenje osporene presude, što je potvrdio i Apelacioni sud pobijanom presudom, ne dovode u sumnju odluku suda o krivičnoj odgovornosti podnositeljke žalbe, niti se iz bilo čega može utvrditi da su sudovi postupali sa predubjeđenjem o krivici podnositeljke, odnosno da je u bilo kojoj fazi postupka podnosiiteljka tretirana na način koji bi vodio kršenju pretpostavke nevinosti, ili da je neka činjenica ostala nerazjašnjena u smislu principa in dubio pro reo. Stoga su neosnovani navodi podnositeljke o povredi prava iz člana 35. Ustava, odnosno člana 6. stav 2. Evropske konvencije.
+
+Na osnovu iznijetih razloga odlučeno je kao u izreci.
+
+Už III br. 489/14 Predsjednik Vijeća,
+14. oktobar 2017. godine Budimir Šćepanović,s.r.
+P o d g o r i c a
+```
