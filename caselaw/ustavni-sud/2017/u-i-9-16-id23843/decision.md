@@ -1,0 +1,97 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2017-02-24
+date_basis: session
+filed: "2016-03-28"
+number: "U-I br.9/16"
+type: "Konačna odluka/rješenje sa redakcije"
+procedure: "U-I Postupak za ocjenu saglasnosti zakona sa Ustavom i potvrdjenim i objavljenim međunarodnim ugovorima"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-I br.9/16, iddok 23843)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 23843
+---
+
+# U-I br.9/16 (2017-02-24)
+
+```
+USTAVNI SUD CRNE GORE
+U-I br. 9/16
+24. februar 2017. godine
+P o d g o r i c a
+
+Ustavni sud Crne Gore u sastavu: predsjednik Dragoljub Drašković i sudije – Milorad Gogić, Miodrag Iličković, Desanka Lopičić, Mevlida Muratović, Hamdija Šarkinović i Budimir Šćepanović, na osnovu odredaba člana 149. stav 1. tačka 1. Ustava Crne Gore, člana 37. tačka 4. i člana 49. tačka 3. Zakona o Ustavnom sudu Crne Gore (’’Službeni list Crne Gore’’, br. 11/15.), na sjednici od 24. februara 2017. godine, donio je
+
+R J E Š E NJ E
+
+ODBACUJE SE predlog za ocjenu ustavnosti odredaba člana 125. st. 2. i 3. Zakona o javnim nabavkama (’’Službeni list Crne Gore’’, br. 42/11., 57/14. i 28/15.).
+
+O b r a z l o ž e nj e
+
+1. Pet poslanika u Skupštini Crne Gore (Neven Gošović, Velizar Kaluđerović, Mladen Bojović, Dritan Abazović i Obrad Gojković) podnijeli su predlog za ocjenu ustavnosti odredaba člana 125. st. 2. i 3. Zakona, označenog u izreci, navodeći da nijesu u saglasnosti s odredbama člana 16. stav 1., člana 17. stav 2., čl. 19. i 20., člana 142. stav 2. i člana 145. Ustava i člana 6. Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda; da se Ustavom ustavno pravo na žalbu ne može uslovljavati niti ograničavati neprimjereno visokim iznosom naknade za izjavljivanje žalbe Državnoj komisiji od 1% vrijednosti javne nabavke, a najviše do 8.000,00 € (dokaz o uplati se obavezno prilaže uz žalbu); da se ustavnom obavezom plaćanja poreza i doprinosa ne može ograničavati pravo na pravično suđenje, iz člana 6. Evropske konvencije, na način što se u odredbi koja propisuje sadržaj žalbe utvrđuje da podnosilac uz žalbu prilaže i dokaz o uplati naknade za vođenje postupka i da se na taj način učesnici u postupku javne nabavke dovode u nejednak položaj, finansijski iscrpljuju i odvraćaju od prijavljivanja nepravilnosti, što je suprotno evropskim standardima.
+
+2. Vlada Crne Gore nije dostavila mišljenje o navodima sadržanim u inicijativi.
+
+3. Osporenim odredbama Zakona propisano je:
+
+“Član 125. st. 2. i 3.
+Uz žalbu se prilaže dokaz o uplati naknade za vođenje postupka .
+Naknadu iz stava 2. ovog člana plaća podnosilac žalbe u visini od 1% procijenjene vrijednosti javne nabavke, s tim da visina naknade ne smije biti veća od 8.000 EUR-a.”
+
+4. Ustavni sud je, nakon razmatranja inicijative, utvrdio da su se stekli uslovi za njeno odbacivanje.
+
+5. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+„Član 149. stav 1. tačka 1.
+Ustavni sud odlučuje:
+1) o saglasnosti zakona sa Ustavom i potvrđenim i objavljenim međunarodnim ugovorima.“
+
+Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, broj 11/15.):
+
+„Član 37. tačka 4.
+Ustavni sud će odbaciti predlog, inicijativu, ustavnu žalbu, žalbu, odnosno drugi podnesak kojim se pokreće postupak kad:
+4) utvrdi da je već odlučivao o istoj stvari.
+Član 49. tačka 3.
+Ustavni sud rješenjem:
+3) odbacuje predlog, inicijativu, ustavnu žalbu, žalbu i drugi podnesak u slučajevima iz člana 37. ovog zakona.“
+
+6. Iz citirane odredbe Ustava proizilazi da je Ustavni sud nadležan da odlučuje o saglasnosti drugih propisa i opštih akata s Ustavom i zakonom, a iz odredaba člana 37. tačka 4. i člana 49. tačka 3. Zakona da će Ustavni sud rješenjem odbaciti predlog, inicijativu, ustavnu žalbu, žalbu, odnosno drugi podnesak, kojim se pokreće postupak, kad utvrdi da je već odlučivao o istoj stvari.
+
+7. Ustavni sud je, provjerom ustavnosudske prakse, utvrdio da je na sjednici od 13. maja 2016. godine, u predmetu U-I br. 8/13, već ocjenjivao ustavnost i usaglašenost sa potvrđenim međunarodnim ugovorima odredaba člana 125. st. 2. i 3. Zakona o javnim nabavkama i donio Rješenje o ne prihvatanju inicijative za pokretanje postupka za ocjenjivanje njihove ustavnosti.
+
+7.1. Mjerodavni djelovi obrazloženja navedenog rješenja glase:
+
+„6. Iz navedenih odredaba Ustava proizilazi da se zakonom, u skladu s Ustavom, uređuje način ostvarivanja ljudskih prava i sloboda, kada je to neophodno za njihovo ostvarivanje, i druga pitanja od interesa za Crnu Goru. Ovlašćenje za uređivanje tih pitanja, saglasno odredbi člana 16. tačka 5. Ustava, podrazumijeva donošenje zakona kojim se na generalan i apstraktan način određuju prava i obaveze u pogledu pravnih pitanja, koja se u smislu Ustava smatraju pitanjima od interesa za Crnu Goru. Ono je usmjereno na donošenje objektivnih pravnih normi zakonske snage koje, po pravilu, pro futuro, od stupanja na snagu zakona, određuju sadržaj prava i njegove granice. Pri uređivanju tih pitanja, zakonodavac je dužan uvažiti granice koje pred njega postavlja Ustav, a posebno one koje proizilaze iz načela vladavine prava i one kojima se štite određena ustavna dobra i vrijednosti. U konkretnom slučaju to su zabrana diskriminacije, jednakost pred zakonom, bez obzira na bilo kakvu posebnost ili lično svojstvo, pravo na jednaku zaštitu svojih prava i sloboda, pravo na pravni lijek kada se odlučuje o njegovom pravu ili na zakonom zasnovanom intetresu iz odredaba člana 8. stav 1., člana 17. stav 2., člana 19., člana 20. i člana 13. Evropske konvencije.
+7. Polazeći od navedenih ustavnih ovlašćenja zakonodavac je donio Zakon o javnim nabavkama, kojim su uređeni uslovi, način i postupak nabavke roba, usluga i ustupanja izvođenja radova (javne nabavke), a u okviru toga i zaštitu prava u postupcima javnih nabavki. Odredbom člana 20. Zakona propisano je da se zaštita prava učesnika u postupku javne nabavke i javnog interesa, u svim fazama postupka javne nabavke, obezbjeđuje na način i pod uslovima utvrđenim ovim zakonom. Osporenom odredbom člana 122. stav 1. Zakona propisano je da se postupak zaštite prava pokreće žalbom koja se izjavljuje Državnoj komisiji za kontrolu postupaka javnih nabavki, a osporenim odredbama člana 125. st. 2. i 3. Zakona da se uz žalbu prilaže dokaz o uplati naknade za vođenje postupka, da naknadu iz stava 2. tog člana plaća podnosilac žalbe u visini od 1% procijenjene vrijednosti javne nabavke, s tim da visina naknade ne smije biti veća od 8.000 €.
+7.1. Ustavni sud je ocijenio da zakonodavac osporenim odredbama člana 122. stav 1. i člana 125. st. 2. i 3. Zakona nije prekoračio svoja ovlašćenja, niti je povrijedio ustavne principe, iz odredaba člana 8. stav 1., člana 17. stav 2., čl. 19. i 20. Ustava i člana 13. Evropske konvencije, o zabrani diskriminacije, jednakosti pred zakonom, bez obzira na bilo kakvu posebnost ili lično svojstvo, pravu na jednaku zaštitu svojih prava i sloboda i pravu na pravni lijek kada se odlučuje o njegovom pravu ili na zakonom zasnovanom interesu.
+(…).
+7.5. Po nalaženju Ustavnog suda, osporene odredbe člana 122. stav 1. i člana 125. st. 2. i 3. Zakona ne mogu se dovesti u pitanje ni u odnosu na ustavno načelo jednakosti pred zakonom s aspekta bilo kojeg ličnog svojstva adresata Zakona, jer se primjenjuju na svako lice (podnosioca žalbe u postupku javnih nabavki), koje dođe u pravnu situaciju da na njega budu primijenjene i za ta lica je predviđen jedinstven pravni režim. Iz načela jednakosti pred zakonom za zakonodavca, zavisno od predmeta uređenja, proizlaze različite obaveze koje idu od jednostavne zabrane proizvoljnog postupanja do strogog vezanja načelom srazmjernosti. Ustav ne sprječava zakonodavca da prava i obaveze pojedinih istovrsnih ili sličnih grupa uređuje različito, ako se time ispravljaju postojeće nejednakosti između tih grupa ili za to postoje drugi opravdani razlozi. Pitanje jednakosti pred zakonom, s ustavnopravnog aspekta, po ocjeni Ustavnog suda, moglo bi biti relevantno samo u slučaju kad bi zakonodavac bez ustavnopravno prihvatljivih razloga propisao razlike u ostvarivanju prava na pravnu zaštitu, odnosno plaćanja naknade unutar jedne iste grupe lica, što u konkretnom predmetu nije slučaj. Obaveza izjavljivanja žalbe Državnoj komisiji za kontrolu postupaka javnih nabavki, prilaganja dokaza o uplati naknade za vođenje postupka uz žalbu i visina naknade (…), propisana osporenim odredama člana 122. stav 1. i člana 125. st. 2. i 3. Zakona, po ocjeni Ustavnog suda, zavisno od procijenjene vrijednosti javne nabavke, odnosi se jednako na sva lica, podnosioce žalbi po čijoj žalbi se pokreće postupak zaštite prava u postupku javnih nabavki.
+7.5.1. Iz navedenih razloga, Ustavni sud je ocijenio da zakonodavac osporenim odredbama člana 122. stav 1. i člana 125. st. 2. i 3. Zakona nije povrijedio ni ustavni princip iz odredbe člana 19. Ustava, koji podrazumijeva obavezu donosioca opšteg akta da u granicama svoje nadležnosti, prilikom uređivanja određenih pravnih odnosa, kojima odlučuje o pravima i obavezama nekog lica, svim subjektima obezbijedi jednaku zaštitu njihovih prava, odnosno da pod istim uslovima, kao i ostali može izjaviti pravno sredstvo protiv tog akta.
+7.6. Obezbjeđivanje djelotvornog pravnog lijeka, iz odredbe člana 20. Ustava, jedno je od osnovnih procesnih jemstava u svim pravnim postupcima, koje se zbog svog značaja garantuje Ustavom kao osnovno pravo. Pravo na pravni lijek podrazumijeva pravo lica da izjavljivanjem žalbe ili drugog propisanog pravnog sredstva, pod jednakim uslovima, traži od nadležnog organa da preispita odluku kojom je odlučeno o njihovim pravima, obavezama ili na zakonu zasnovanom interesu, odnosno da povodom izjavljenog pravnog sredstva donese odluku, što ne znači i jamstvo da izjavljeno pravno sredstvo bude i usvojeno. Svrha pravila koja uređuju formalne i procesne pretpostavke za podnošenje nekog pravnog sredstva je osiguravanje i pravilno sprovođenje odgovarajućih postupaka, pri čemu stranke u postupku, po ocjeni Ustavnog suda, mogu očekivati da će se propisana pravila primijeniti i u njihovom slučaju. Propisana pravila, međutim, ne smiju biti tako postavljena da je za stranku pravno sredstvo koje joj je na raspolaganju nedostupno, kao što ni način primjene tih pravila ne smije dovesti do toga da stranka bude neosnovano lišena pravnog sredstva koje joj je na raspolaganju.
+7.6.1. Odredba člana 13. Evropske konvencije zauzima posebno mjesto, ne samo u okviru Konvencije već u cjelokupnom sistemu evropske zaštite ljudskih prava, jer obavezuje državu ugovornicu da štiti ljudska prava u okviru sopstvenog pravnog sistema. Evropska konvencija, međutim, odredbom člana 13. ne jemči pravno sredstvo u nacionalnim pravnim sistemima koje bi omogućilo preispitivanje usklađenosti nacionalnih propisa s odredbama Konvencije pred nadležnim domaćim tijelima. Evropski sud je, u tom smislu u brojnim predmetima izrazio stav o djelotvornosti i ograničenjima prava na pravni lijek iz odredbe člana 13. Evropske konvencije:
+7.6.1.1. U predmetu Kudła protiv Poljske Evropski sud je utvrdio načelni pravni stav o djelotvornosti prava na pravni lijek, u smislu člana 13. Konvencije:
+"157. Kao što je Sud utvrdio mnogo puta, član 13. Konvencije jemči da na nacionalnom nivou postoji raspoloživo pravno sredstvo koje će dovesti do primjene konvencijskih prava i sloboda u kojem god obliku se oni mogu osigurati u domaćem pravnom poretku. Dejstvo člana 13., prema tome, je to što on zahtijeva odredbu kojom će se uvesti domaće pravno sredstvo koje će se baviti supstancijom 'tužbi o kojima se može raspravljati' na osnovu Konvencije ('arguable complaint' under the Convention) i koje će osigurati davanje primjerenog zadovoljenja (…).
+Okvir obaveza država ugovornica na osnovu člana 13. varira zavisno od prirode prigovora podnosioca; ipak, pravno sredstvo koje se zahtijeva po članu 13. Konvencije mora biti 'djelotvorno' i u praksi i u pravu ('effective' in practice as well as in law), (...).
+'Djelotvornost' 'pravnog sredstva' u smislu člana 13. ne zavisi od izvjesnosti povoljnog ishoda sudskog postupka za podnosioca. Ni 'vlast' na koju se aludira u toj odredbi ne mora nužno biti sudska vlast; ali ako ona to nije, njena su ovlašćenja i jamstva koja pruža relevantni za određivanje je li pravno sredstvo pred njom djelotvorno."
+7.6.1.2. U predmetu Lukenda protiv Republike Slovenije Evropski sud je je izrazio stav da ukupni zbir svih pravnih ljekova koji su zajemčeni na osnovu unutrašnjeg prava može ispunjavati zahtjev ,,delotvornosti‘‘:
+“67. Sud priznaje argument Države da čak i kada jedan pravni lijek, zasebno uzevši, ne ispunjava u potpunosti zahtjeve ,,djelotvornosti‘‘, ukupni zbir svih pravnih ljekova koji su zajemčeni na osnovu unutrašnjeg prava može ispunjavati taj zahtjev. Zato je neophodno da se u svakom predmetu utvrdi da li su pravni ljekovi koji su stajali na raspolaganju strankama u sporu ,,djelotvorni‘‘ u tom smislu da ili sprečavaju navodno kršenje ili dalji nastavak tog kršenja, ili pak u tom smislu što obezbeđuju odgovarajuće pravno zadovoljenje i ispravku svakog kršenja koje se već dogodilo (vidi već navedeni predmet Kudla, st. 158).
+7.6.1.3. U novijem predmetu Ališić i drugi protiv Bosne i Hercegovine, Hrvatske, Srbije, Slovenije i Makedonije Evropski sud za ljudska prava je ponovio načelni pravni stav o djelotvornosti prava na pravni lijek iz člana 13. Konvencije i zaključio da, iako pojedinačno pravno sredstvo samo po sebi ne zadovoljava zahtjeve člana 13. u cjelini, s brojem raspoloživih pravnih sredstava u domaćem pravu može se postići djelotvornost:
+»131. (…). Stoga je dejstvo člana 13. to da zahtijeva postojanje domaćeg pravnog sredstva koje se bavi suštinom navodne povrede Konvencije i koje omogućava primjereno zadovoljenje. Premda obim obaveza država ugovornica na osnovu člana 13. varira zavisno od prirode prigovora podnosioca zahtjeva, pravno sredstvo prema članu 13. mora biti djelotvorno i u praksi i u pravu.
+»Djelotvornost« »pravnog sredstva« u smislu člana 13. ne zavisi od izvjesnosti povoljnog ishoda za podnosioca zahtjeva. Ni »tijelo« na koje upućuje odredba [člana 13.] ne mora nužno biti sudsko tijelo, međutim ako ono to nije, ovlašćenja i jemstva tog tijela mjerodavni su za utvrđenje je li određeno pravno sredstvo djelotvorno. Štaviše, čak i ako pojedinačno pravno sredstvo samo po sebi ne zadovoljava zahtjeve člana 13. u cjelini, s brojem raspoloživih pravnih sredstava u domaćem pravu može se postići djelotvornost (vidi premet Kudła protiv Poljske [VV], br. 30210/96, § 157., ESLJP 2000-XI).«
+7.7. Iz navedene prakse Evropskog suda prozilazi da je smisao odredbe člana 13. Konvencije da na nacionalnom nivou utvrđuje obavezu države ugovornice da u okviru sopstvenog pravnog sistema obezbijedi postojanje raspoloživog pravnog sredstva koje će dovesti do primjene konvencijskih prava i sloboda u kojem god obliku se oni mogu osigurati, u slučaju povrede prava i sloboda predviđenih Konvencijom, prije nego što pokrenu mehanizam međunarodne zaštite ljudski prava i sloboda. Zakonodavac, prema shvatanju Evropskog suda, procesnim odredbama može ograničiti pravo na pravni lijek, pri čemu država uživa određenu slobodu procjene (margin of appreciation). Propust valjane primjene takvih odredaba značit će uvijek povredu prava na pristup pravnom lijeku, posebno kada predstavlja proizvoljno tumačenje relevantnog (procesnog) prava (predmet Prince Hans-Adam of Lichtenstein protiv Njemačke) ili kada podnosiocu pravnog lijeka nameće nesrazmjerno ograničenje njegovog prava. Primjenjivana ograničenja, međutim, ne smiju spriječiti niti umanjiti pristup pravnom lijeku koji pripada podnosiocu, na takav način ili do takve mjere da bi sama suština toga prava bila dovedena u pitanje.
+7.7.1. Ustavni sud je osporena zakonska rješenja razmotrio i u smislu zahtjeva koji proizilazi iz odredbe člana 24. stav 1. Ustava, kojom je propisano da se zajemčena ljudska prava i slobode mogu ograničiti samo zakonom, u obimu koji dopušta Ustav, u mjeri koja je neophodna da bi se u otvorenom i slobodnom demokratskom društvu zadovoljila svrha zbog koje je ograničenje dozvoljeno. Primjenjujući navedene načelne pravne stavove na konkretan slučaj, Ustavni sud je ocijenio da su za propisivanje osporenom odredbom člana 125. stav 3. Zakona obaveze plaćanja naknade za pokretanje žalbenog postupka u postupku javne nabavke u visini (od 1% procijenjene vrijednosti javne nabavke, s tim da visina naknade ne smije biti veća od 8.000 EUR-a), postojali racionalni i objektivno opravdani razlozi (naknada troškova žalbenog postupka) i da ona nije nesrazmjerno ograničila adresate u njihovom pravu na izjavljivanje žalbe. Naime, iz odredbe člana 123. stav 3. Zakona, kojom je propisano da pravo na žalbu ima ponuđač i zainteresovano lice, odnosno lice koje ima ili je imalo pravni interes za dobijanje određenog ugovora o javnoj nabavcii ili koje je pretrpjelo ili bi mogla pretrpjeti štetu od navodnog kršenja subjektivnih prava, po ocjeni Ustavnog suda, proizilazi da to lice ima i finansijsku sposobnost da plati naknadu za pokretanje žalbenog postupka u odnosu na procijenjenu vrijednosti javne nabavke u kojoj je učestvovao kao ponuđač. Osim toga, naknada za pokretanje žalbenog postupka, u slučaju osnovanosti žalbe, saglasno odredbi člana 125. stav 5. Zakona, vraća se podnosiocu žalbe ukoliko je po žalbi odlučeno u njegovu korist. Ustavnopravno pitanje, pri tome, ne može biti pitanje kriterijuma za određivanje visine osporene naknade za pokretanje žalbenog postupka, kao ni njena visina, osim izuzetno, ako bi ona ugrožavala suštinu prava, što u konkretnom predmetu ustavnosudske ocjene nije slučaj.
+7.7.2. Polazeći od navedenih ustavnih i konvencijskih principa, Ustavni sud je ocijenio, da zakonodavac osporenim odredbama člana 122. stav 1. i člana 125. st. 2. i 3. Zakona nije prekoračio svoja ovlašćenja za uređivanja postupka pravne zaštite u postupku pred Državnom komisijom za kontrolu postupaka javnih nabavki. Ustavni sud je, takođe, ocjenio da se, u konkretnom slučaju, ne radi o ograničenju prava i sloboda koja nijesu u skladu s odredbom člana 24. stav 1. Ustava, i da je osporeno normativnio rješenjie u funkciji zaštite interesa i prava na žalbu subjekata u postupku javnih nabavki. Zakonodavac, po ocjeni Ustavnog suda, nije prekoračio ni svoje diskreciono ovlašćenje u pogledu izbora pravnog sredstva, odnosno da propisano sredstvo pravne zaštite prava u postupku javnih nabavki ispunjava svrhu prava na pravni lijek, iz odredaba člana 20. Ustava i člana 13. Evropske konvencije i ne umanjuje djelotvornost pravnog lijeka na način da bi sama suština toga prava bila dovedena u pitanje.”
+
+8. Polazeći od činjenice da je Ustavni sud već odlučivao o ustavnosti osporene odredbe člana 56. stav 1. Zakona, da se radi o istom pravnom aktu, istim normativnim okolnostima i istim razlozima osporavanja, Ustavni sud je ocijenio da nema razloga za promjenu zauzetog stava i da su se stekli uslovi, iz člana 37. tačka 4. Zakona o Ustavnom sudu, da se inicijativa odbaci.
+
+9. Na osnovu iznijetih razloga, riješeno je kao u izreci.
+
+PREDSJEDNIK,
+Dr Dragoljub Drašković,s.r.
+
+Presuda, Velikog vijeća, od 26. oktobra 2000. godine, zahtjev br. 30210/96.
+Presuda, od 6. januara 2006. godine, zahtjev br. 23032/02.
+Presuda, od 16. jula 2014. godine, zahtjev br. 60642/08.
+```
