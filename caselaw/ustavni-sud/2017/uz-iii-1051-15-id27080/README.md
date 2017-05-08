@@ -1,0 +1,8 @@
+# Už-III br. 1051/15 (2017-05-08)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2017-05-08
+- Broj predmeta: Už-III br. 1051/15
+- Postupak: Uz-III Postupak odlučivanja o ustavnoj zalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet Už-III br. 1051/15, iddok 27080)
+- Osporeni akt: Rješenje Vijeća Privrednog suda, Ip.br.1543/15 od 25.09.2015. godine
