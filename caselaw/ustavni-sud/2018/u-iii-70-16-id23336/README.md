@@ -1,0 +1,7 @@
+# U-III br.70/16 (2018-01-30)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2018-01-30
+- Broj predmeta: U-III br.70/16
+- Postupak: U-III Postupak odlučivanja o ustavnoj žalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.70/16, iddok 23336)
