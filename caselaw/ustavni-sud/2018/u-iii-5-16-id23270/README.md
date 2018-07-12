@@ -1,0 +1,7 @@
+# U-III br.5/16 (2018-07-12)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2018-07-12
+- Broj predmeta: U-III br.5/16
+- Postupak: U-III Postupak odlučivanja o ustavnoj žalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.5/16, iddok 23270)
