@@ -1,0 +1,49 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2019-10-02
+date_basis: session
+filed: "2019-06-24"
+number: "U-III br.1390/19"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.1390/19, iddok 37243)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 37243
+osporeni_akt: "Rješenje Osnovnog suda u Nikšića Ip.br. 166/19 od 28.5.2019. godine"
+---
+
+# U-III br.1390/19 (2019-10-02)
+
+```
+USTAVNI SUD CRNE GORE
+U-III br.1390/19
+9. jul 2019. godine
+P o d g o r i c a
+
+Vijeće za rješavanje pretpostavki za meritorno odlučivanje o ustavnim žalbama Ustavnog suda Crne Gore, u sastavu: sudija Dragoljub Drašković, predsjednik Vijeća i sudije Miodrag Iličković i Hamdija Šarkinović, članovi Vijeća, na osnovu odredaba člana 149stav 1 tačka 3 Ustava Crne Gore, člana 37 tačka 6 i člana 49 tačka 3 Zakona o Ustavnom sudu Crne Gore („Službeni list CG”, broj 11/15), na sjednici Vijeća od 9. jula2019. godine, donijelo je
+
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. M.S., iz N., podnio je ustavnu žalbu protiv presuda Višeg suda u Bijelom Polju, Kž.br.37/19, od 25. januara 2019. godine, zbog povrede pravaiz odredbe čl.20, 32 i 58 Ustava Crne Gore i člana 6 stav 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+1.1U ustavnoj žalbi, podnosilac navodi, da je tražio izdavanje privremenemjere kako bi u parničnom postupku mogao da dokazuje pravo svojine i traži i spriječi eventualna uzurpiranja vršenja njegovog prava. U prilog tome je dostavio dokaz koji je osnov svojinskog tužebnog zahtjeva koji sud nije cijenio na pravi način. Sud je cijenio kao nerelevantan dokaz i na taj način prejudicirao odluke. Na navedeni način je podnosiocu povrijeđeno pravo na pravično suđenje i pravo na djelotvoran pravni lijek, kao i pravo na svojinu. Konačno je predloženo usvajanje ustavne žalbe i ukidanje osporenog rješenja.
+
+2. Odredbom člana 149 stav 1 tačka 3 Ustava Crne Gore propisano je da Ustavni sud odlučuje o ustavnoj žalbi, zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava dok je odredbom člana 37 tačka 5Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, broj 11/15.) propisano da će Ustavni sud odbaciti predlog, inicijativu, ustavnu žalbu, žalbu, odnosno drugi podnesak kojim se pokreće postupak kad utvrdi da je podnesak kojim se pokreće postupak očigledno neosnovan ili zasnovan na zloupotrebi prava.
+
+2.1. Navedenom zakonskom odredbom utvrđen je procesni uslov za odbacivanje ustavne žalbe i postupanje Ustavnog suda, koji je u konkretnom ustavnosudskom predmetu ispunjen.
+
+3. Ustavni sud ukazuje da, prema svojoj nadležnosti i praksi Evropskog suda za ljudska prava, podnosilac žalbe mora navesti povrede prava koje štiti Ustav Crne Gore i te povrede moraju djelovati vjerovatno. Ustavna žalba je očigledno neosnovana ukoliko joj nedostaju činjenice i dokazi koji sa dovoljnom jasnoćom pokazuju da su ukazane povrede ljudskih prava i sloboda moguće (vidi, Evropski sud, Vanek protiv Slovačke, presuda od 31.maja 2005.godine, br.53363/99), te ako činjenice u odnosu na koje se podnosi ustavna žalba očigledno ne predstavljaju kršenje prava koje podnosilac žalbe navodi (vidi, Evropski sud, Mezotur Tiszazugi Vizgazdalkodasi protiv Mađarske, presuda od 26.jula 2005.godine, br.5503/02).
+
+3.1. Ustavni sud podsjeća daredovni sudovi tumače i primjenjuju mjerodavno pravo, jer se ti sudovi bave „punim“ ispitivanjem činjeničnih i pravnih pitanja konkretnog slučaja, a Ustavni sud ima poziciju nadzornog organa, čija se nadležnost svodi na kontrolu da li je postupak donošenja osporenih akata zadovoljio ustavna i konvencijska mjerila. U tom smislu, zadatak Ustavnog suda je da ispita da li je u tom postupku od strane redovnih sudova došlo do povrede ili uskraćivanja Ustavom garantovanih prava. Pri tome, Ustavni sud nije nadležan da kao sud »treće ili četvrte instance« ponovo razmotri iste žalbene navode koji su u cjelosti razmotreni na ranijim instancama.
+
+3.2. U konkretnom slučaju, Ustavni sud je utvrdio da se razlozi ustavne žalbe, u suštini, iscrpljuju u ponavljanju razloga, kojima se već bavio Osnovni sud u Nikšiću, dajući u osporenoj presudi dovoljne, relevantne i ustavno-pravno prihvatljive razloge, a podnosilac za svoje tvrdnje o povredi navedenih ustavnih prava, nije ponudio bilo koji drugi argument ili dokaz, različit od onih, koje su već isticani u postupku pred nižestepenim sudom, pa je, po ocjeni Ustavnog suda, predmetna ustavna žalba očigledno neosnovana.
+
+4. Na osnovu iznijetih razloga, Ustavni sud je ocijenio da su se stekli uslovi, propisani odredbom člana 37 tačka 5 Zakona o Ustavnom sudu, za odbacivanje ustavne žalbe, pa je riješeno kao u izreci.
+PREDSJEDNIK,
+dr Dragoljub Drašković,s.r.
+```
