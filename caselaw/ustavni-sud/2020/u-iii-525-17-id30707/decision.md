@@ -1,0 +1,125 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2020-05-20
+date_basis: session
+filed: "2017-07-11"
+number: "U-III br.525/17"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.525/17, iddok 30707)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 30707
+---
+
+# U-III br.525/17 (2020-05-20)
+
+```
+Prvo vijeće za meritorno odlučivanje o ustavnim žalbama Ustavnog suda Crne Gore, u sastavu: sudija Mevlida Muratović, predsjednica vijeća i sudije Miodrag Iličković i Budimir Šćepanović, članovi vijeća, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava Crne Gore člana 48. tačka 3. i člana 76. stav 1. Zakona o Ustavnom sudu Crne Gore (,,Službeni list Crne Gore’’, br. 11/15), na sjednici vijeća od 20. maja 2020. godine, donijelo je
+O D L U K U
+
+USVAJA SE ustavna žalba.
+
+UKIDA SE presuda Vrhovnog suda Crne Gore, Rev.br.139/17, od 11. aprila 2017.godine i predmet vraća Vrhovnom sudu Crne Gore na ponovni postupak.
+
+O b r a z l o ž e nj e
+
+1. A., A. i mldb. R. F., svi iz R., koje zastupa R.S., advokat, iz R., podnijeli su blagovremenu i dozvoljenu ustavnu žalbu protiv presude navedene u izreci, zbog povrede prava iz člana 32. Ustava Crne Gore i člana 6. stav 1.Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+1.1. U ustavnoj žalbi je, u suštini, navedeno: da je podnosiocima povrijeđeno pravo na pravično suđenje, jer su se sudovi bavili sporednim pitanjem u ovoj pravnoj stvari, odnosno da li je tužena imala odobrenje za pružanje stacionarno zdravstvene zaštite iz oblasti ginekologije sa akušerstvom sa pripadajućim ambulantama; da su sudovi zanemarili ključno pitanje koje se odnosi na to da li je tužena preduzela sve neophodno potrebne stručno-medicinske aktivnosti prilikom porođaja A. F., kako bi porođaj protekao normalno i bez komplikacija, a sa razloga što ni jedan medicinski parametar nije ukazivao da kod imenovane mogu nastupiti komplikacije koje su se kasnije desile, prevashodno usljed propusta tužene, što je i dovelo do teških posljedica po zdravlje mldb. R. F.; da se osnovni uzrok nastalih poremećaja prilikom porođaja i neposredno nakon istog kod novorođene mldb. R. F. ogleda u nestručno obavljenom porođaju od strane ljekara tužene i organizaciono-tehničkim propustima kod tužene, usljed nepostojanja odgovarajuće porođajne sale, nepostojanja obučene usko specijalizovane ekipe za prihvat životno ugroženog novorđenčeta, neispravnosti CTG aparata i neadekvanom postupanju medicinskog osoblja prilikom reanimacije novorođenčeta; da postojanje organizaciono-tehničkih propusta na strani tužene proizilazi iz nalaza i mišljenja vještaka medicinske struke dr.N. R., od 21. septembra 2015. godine i dopunskog nalaza istog vještaka, od 21. oktobra 2015. godine, kao i nalaza i mišljenja S.-m. o. M. f. u N. S., od 20. februara 2014. godine. U konačnom je predloženo da se usvoji ustavna žalba, ukine osporena odluka i predmet vrati na ponovni postupak i odlučivanje.
+
+2.1. Za potrebe ustavno-sudskog postupka pribavljen je spis predmeta Osnovnog suda u Rožajama, P.br.458/16.
+
+3. Ustavni sud, saglasno odredbi člana 149. stav 1. tačka 3. Ustava Crne Gore, odlučuje o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajemčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava. Prema odredbi člana 68. stav 1. Zakona o Ustavnom sudu Crne Gore ustavnu žalbu može podnijeti svako fizičko i pravno lice ..(…), ako smatraju da im je povrijeđeno ljudsko pravo ili sloboda zajemčeno Ustavom, pojedinačnim aktom, radnjom ili nepostupanjem državnog organa, organa državne uprave, organa lokalne samouprave, odnosno lokalne uprave, pravnog lica ili drugog subjekta koji vrši javna ovlašćenja. U stavu 2. istog člana, propisano je da se ustavna žalba može podnijeti nakon iscrpljivanja djelotvornih pravnih sredstava, koja podrazumijevaju da je podnosilac ustavne žalbe u postupku iskoristio sva pravna sredstva na koja je imao pravo u skladu sa zakonom, uključujući i djelotvorna i vanredna pravna sredstva i druga posebna pravna sredstva koja mogu dovesti do izmjene pojedinačnog akta u korist podnosioca ustavne žalbe, odnosno do prestanka ili ispravljanja radnje, odnosno prekida nepostupanja državnog organa (…) ili drugog subjekta koji vrši javna ovlašćenja.
+
+3.1. U toku postupka pružanja ustavnosudske zaštite, povodom ispitivanja osnovanosti žalbe, u granicama istaknutog zahtjeva, Ustavni sud utvrđuje da li je podnosiocu ustavne žalbe povrijeđeno Ustavom zajemčeno pravo ili sloboda.
+
+I ČINJENICE I OKOLNOSTI PREDMETA
+
+4. Uvidom u spise predmeta i drugu dostavljenu dokumentaciju, Ustavni sud je utvrdio slijedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+4.1. U postupku koji je prethodio ustavnosudskom podnosioci ustavne žalbe su imali svojstvo tužilaca, dok je predmet spora predstavljao zahtjev za naknadu nematerijalne štete zbog organizaciono-tehničkih propusta tužene (JZU „D. Z. R.“) nastalih prilikom porođaja podnositeljke III reda, po osnovima i u iznosima bliže određenim u izreci prvostepene presude.
+
+4.2. Odlučujući o tako postavljenom tužbenom zahtjevu, prvostepeni sud je svojom presudom isti odbio, kao neosnovan, što je svojom presudom potvrdio drugostepeni sud, a žalbu tužilaca (podnosilaca), odbio kao neosnovanu.
+
+4.3. Osporenom presudom Vrhovnog suda revizija tužilaca (podnosilaca) odbijena je, kao neosnovana.
+
+4.3.1. Sudovi su u postupku utvrdili: da je nesporno da se tužilja III reda porodila 20.maja 2011. godine, na ginekološkom odjeljenju tužene i da je djevojčica, mldb. tužilja I reda, rođena u teškom stanju, vitalno ugrožena, pa je ista reanimirana i hitno upućena u D. b. K. c. C. G.; da je nesporno da mldb. tužilja I reda od rođenja boluje od teškog oblika cerebralne paralize, koja je praćena epilepsijom, zaostajanjem u rastu i fizičkom razvoju i najtežim oblikom zaostajanja u psihičkom razvoju, da je procenat umanjenja opšte životne aktivnosti 100% trajno, te da se radi o naročito teškom invaliditetu; da je iz činjenične građe sadržane u spisima predmeta nesumnjivo utvrđeno da teško oštećenje zdravlja mldb. tužilje I reda nije posljedica nestručno obavljenog porođaja i nesavjesnog rada ljekara, niti neadekvatnog liječenja, budući da je od strane ljekara preduzeto sve što se moglo u datim okolnostima; da je utvrđeno i to da su uzrok bolesti drugi faktori van uticaja ljekara, kako to proizilazi iz nalaza i mišljenja vještaka medicinske struke, specijaliste sudske medicine dr N. R.; da u prilog prednjem stoji i pravosnažna presuda Osnovnog suda u Rožajama, K. br. 57/13, od 5. maja 2014. godine, kojom je dr. A. L., koja je vršila porodjaj tužilje III reda, kojoj je bilo stavljeno na teret izvršenje krivičnog djela teška djela protiv zdravlja ljudi iz odredbe člana 302. stav 3. u vezi sa odredbom člana 290. stav 3. u vezi sa odredbom stava 1. Krivičnog zakonika, oslobođena od optužbe; da su na osnovu tako utvrđenog činjeničnog stanja sudovi pravilno primijenili materijalno pravo kada su odbili tužbeni zahtjev, kao neosnovan, zaključujući da tužena nije odgovorna za predmetnu štetu; da nedostupnost savremene i potpune medicinske zaštite u vanbolničkom porodilištu tužene, koja se ogleda u nepotpunoj obezbijeđenosti usko specijalizovanog kadra, nedostatku prostornih kapaciteta (operacione sale) i propratne opreme koja se vezuje za salu, koje faktore vještak medicinske struke navodi kao uzroke nastalih posljedica, ne mogu predstavljati osnov odgovornosti tužene, već bi svi navedeni faktori, eventualno, mogli činiti odgovornom Državu; da prednje proizilazi polazeći od nesporne činjenice da je K. M.z., na osnovu priložene dokumentacije i neposrednog uvida izvršenog dana 30. novembra 2011. godine, utvrdila da su kod tužene ispunjeni uslovi u pogledu prostora, kadra i opreme za obavljanje zdravstvene djelatnosti u oblasti ginekologije sa akušerstvom; da nadalje, Pravilnikom o unutrašnjoj organizaciji i sistematizaciji radnih mjesta, koji je bio na snazi u vrijeme spornog događaja, nije bilo predvidjeno radno mjesto neonatologa i anesteziologa kod tužene.
+
+II RELEVANTNE USTAVNE I KONVENCIJSKE NORME
+
+Ustava Crne Gore:
+
+“Član 32.
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom«.
+
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+„Član 6. stav 1.
+Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona“.
+
+III MJERODAVNO PRAVO
+
+Zakona o obligacionim odnosima ("Službeni list Crne Gore", broj 47/08):
+“Član 148. stav 1.
+Ko drugome prouzrokuje štetu dužan je da je naknadi, ukoliko ne dokaže da je šteta nastala bez njegove krivice.
+Član 149.
+Šteta je umanjenje nečije imovine (obična šteta), sprječavanje njenog povećanja (izmakla korist) i povreda prava ličnosti (nematerijalna šteta).”
+
+Zakona o zdravstvenoj zaštiti ("Službeni list Republike Crne Gore", broj 39/04 i "Službeni list Crne Gore", 14/10, 40/11 i 47/15), koji je važio u vrijeme nastanka spornog odnosa:
+»Član 6.
+Zdravstvena zaštita se sprovodi na načelima sveobuhvatnosti, kontinuiranosti, dostupnosti i cjelovitog pristupa u primarnoj zdravstvenoj zaštiti i specijalizovanog pristupa u specijalističko - konzilijarnoj i bolničkoj zdravstvenoj zaštiti.
+Član 10. tačka 7.
+Prioritetne mjere zdravstvene zaštite su:
+…zdravstvena zaštita djece i mladih do kraja propisanog redovnog školovanja, zaštita žena u vezi sa planiranjem porodice, trudnoćom, porođajem i materinstvom
+Član 26. stav 1.
+U sprovođenju zdravstvene zaštite zdravstvena ustanova dužna je da primjenjuje samo naučno provjerene i dokazane medicinske metode i postupke u prevenciji, dijagnostikovanju, liječenju i rehabilitaciji oboljelih.
+Član 32.
+Zdravstvena djelatnost organizuje se na primarnom, sekundarnom i tercijarnom nivou zdravstvene zaštite.
+Primarna zdravstvena zaštita je osnov sistema zdravstvene zaštite i prvi nivo na kojem građanin ostvaruje zdravstvenu zaštitu ili se uključuje u proces ostvarivanja zdravstvene zaštite na drugim nivoima, osim u hitnim slučajevima.
+Član 33. tačka 5.
+Zdravstvena djelatnost koja se obavlja na primarnom nivou zdravstvene zaštite, obuhvata:… zdravstvenu zaštitu majke i djeteta i planiranje porodice
+Član 35. stav 1.
+Na sekundarnom i tercijarnom nivou zdravstvene zaštite građanima se obezbjeđuje specijalizovana i visokospecijalizovana zdravstvena zaštita, koja se ne može obezbijediti na nivou primarne zdravstvene zaštite.
+Član 37 st.1. i 2.
+Zdravstvene ustanove na svim nivoima zdravstvene zaštite uspostavljaju jedinstven sistem upućivanja građana sa jednog na druge nivoe zdravstvene zaštite.
+U slučaju da se građaninu na nivou primarne zdravstvene zaštite ne može pružiti adekvatna i pravovremena zdravstvena zaštita, zdravstvena ustanova, odnosno izabrani tim ili izabrani doktor upućuje tog građanina u odgovarajuću zdravstvenu ustanovu, odnosno odgovarajućem specijalisti na sekundarnom ili, izuzetno, na tercijarnom nivou zdravstvene zaštite, radi pregleda, liječenja i davanja odgovarajućeg mišljenja i uputstva za dalje liječenje na nivou primarne zdravstvene zaštite.
+Član 39. stav 1.
+Zdravstvene ustanove su: dom zdravlja, ambulanta, laboratorija, apoteka, bolnica, zavod, prirodno lječilište, poliklinika, klinika, klinički centar, institut i Institut za javno zdravlje.
+Član 40. stav 1.
+Dom zdravlja je referentni centar primarne zdravstvene zaštite koji pruža ili omogućava podršku izabranom timu ili izabranom doktoru iz člana 19 ovog zakona iz oblasti:
+1) imunizacije protiv glavnih zaraznih bolesti;
+2) otkrivanja i suzbijanja činilaca koji utiču na pojavu i širenje zaraznih i nezaraznih bolesti;
+3) zdravstvene zaštite žena i planiranja porodice i
+4) kućnog liječenja i patronažne zdravstvene zaštite.«
+
+V OCJENA USTAVNOG SUDA
+
+5. Povredu prava na pravično suđenje iz člana 32. Ustava i člana 6. stav 1. Evropske konvencije podnosioci zasnivaju na pogrešno utvrđenom činjeničnom stanju, kao i načinu na koji je obrazložena osporena odluka.
+
+5.1. Ocjenjujući navode ustavne žalbe u odnosu na osporenu presudu sa stanovišta prava na pravično suđenje, zajemčenog članom 32. Ustava, Ustavni sud ukazuje da nije nadležan da vrši provjeru utvrđenih činjenica i načina na koji su sudovi protumačili pozitivnopravne propise, osim ukoliko se odlukama suda krše ustavna prava. To će biti slučaj kada odluka suda ne uključuje ili pogrešno primjenjuje ustavno pravo, kad je primjena pozitivnopravnih propisa bila očigledno proizvoljna ili kada je došlo do povrede osnovnih procesnih prava, kao što su pravo na pravičan postupak, pravo na pristup sudu, pravo na djelotvoran pravni lijek i u drugim slučajevima.
+
+5.2. Međutim, Ustavni sud se prilikom razmatranja garancija iz člana 32. Ustava ne zaustavlja na formalnom ispitivanju da li su te garancije poštovane, već ide i korak dalje, tj. sagledava osporenu odluku i u svijetlu garancija koje nijesu izričito predviđene, već su nastale kroz praksu Evropskog suda za ljudska prava. Jedna od takvih garancija se odnosi na obavezu suda da obrazloži svoju odluku (vidi, Evropski sud za ljudska prava Ruiz Torija protiv Španije, оd 9. decenbra 1994. godine, § 29.). Prilikom davanja odgovora na pitanje da li obrazloženje sudske odluke zadovoljava standard prava na pravično suđenje, trebalo bi voditi računa o okolnostima konkretnog slučaja i prirodi određene odluke. Sudska odluka ne može da bude bez ikakvog obrazloženja, niti ono smije da bude lapidarnog karaktera, (Evropski sud Georgiadis protiv Grčke, од 29. маја 1997. godine, § 43; Higgins i ostali protiv Francuske оd 19. februara 1998. godine, § 43.). Obaveza obrazloženja sudske odluke, međutim, ne znači da se u odluci moraju dati detaljni odgovori na sve iznijete argumente (Evropski sud, Van der Hurk protiv Holandije, odluka од 19. aprila 1994. godine, § 61.). То naročito važi за obrazloženja odluka sudova pravnog lijeka u kojima su prihvaćeni argumenti iznijeti u odlukama nižestepenih sudova. Međutim, do povrede prava na pravično suđenje može doći ako sudovi ne utvrde i ne obrazlože ključne argumente za donošenje presude. Takođe, povreda prava na pravično suđenje postoji i ako u obrazloženju nijesu sa dovoljnom preciznošću navedeni razlozi na kojima se odluka zasniva (presuda Evropskog suda Hadjianastassiou protiv Grčke, od 16.decembra 1992.godine, § 33).
+
+5.3. Uvidom u spise predmeta, Ustavni sud je utvrdio da su u postupku koji je prethodio ustavnosudskom podnosioci tužbom kojom su pokrenuli konkretni postupak, tvrdili da mldb. podnositeljki III reda prilikom porođaja podnositeljke II reda nije pružena adekvatna stručna medicinska pomoć od strane tada tužene II reda, kao i da tuženi nije obezbijedio sve neophodne medicinske preduslove za rizične porođaje, kakav je bio konkretan, što je rezultiralo time da mldb. podnositeljka III reda prilikom porođaja i odmah po rođenju doživi teške traume i teško oštećenje zdravlja, sa trajnim posljedicama, što ukazuje da će podnosioci I i II reda, kao njeni roditelji trajno trpjeti duševne bolove zbog naročito teškog invaliditeta bliske osobe. U toku parničnog postupka je povučen tužbeni zahtjev u odnosu na tuženu II reda, koja je kritičnom prilikom postupala u svojstvu ljekara ginekologa.
+
+5.4. Odlučujući o tako postavljenom tužbenom zahtjevu, prvostepeni sud je isti odbio, jer je, po nalaženju tog suda, porođaj podnositeljke II reda obavljen u medicinskoj ustanovi – D. z. R., koji ispunjava uslove za pružanje stacionarne zdravstvene zaštite iz oblasti ginekologija sa akušerstvom sa pripadajućim ambulantama, što je nakon kritičnog događaja utvrdila K. M. z., zbog čega nije postojalo nezakonito ili nesavjesno postupanje, pa samim tim ni odgovornost tuženog za nastalu štetu. Ovakav stav prvostepenog suda prihvatili su i drugostepeni i Vrhovni sud. Obrazlažući razloge za takvo postupanje, Vrhovni sud je u osporenoj presudi, pored ostalog, izrazio stav: da je iz činjenične građe sadržane u spisima predmeta nesumnjivo utvrđeno da teško oštećenje zdravlja mldb. tužilje I reda nije posljedica nestručno obavljenog porođaja i nesavjesnog rada ljekara, niti neadekvatnog liječenja, budući da je od strane ljekara preduzeto sve što se moglo u datim okolnostima; da je utvrđeno i to da su uzrok bolesti drugi faktori van uticaja ljekara, kako to proizilazi iz nalaza i mišljenja vještaka medicinske struke, specijaliste sudske medicine dr N. R.; da u prilog prednjem stoji i pravosnažna presuda Osnovnog suda u Rožajama, K. br. 57/13, od 5.maja 2014. godine, kojom je dr. A. L., koja je vršila porodjaj tužilje III reda, kojoj je bilo stavljeno na teret izvršenje krivičnog djela teška djela protiv zdravlja ljudi iz odredbe člana 302. stav 3. u vezi sa odredbom člana 290. stav 3. u vezi sa odredbom stava 1. Krivičnog zakonika, oslobođena od optužbe; da nedostupnost savremene i potpune medicinske zaštite u vanbolničkom porodilištu tužene, koja se ogleda u nepotpunoj obezbijeđenosti usko specijalizovanog kadra, nedostatku prostornih kapaciteta (operacione sale) i propratne opreme koja se vezuje za salu, koje faktore vještak medicinske struke navodi kao uzroke nastalih posljedica, ne mogu predstavljati osnov odgovornosti tužene, već bi svi navedeni faktori, eventualno, mogli činiti odgovornom Državu; da Pravilnikom o unutrašnjoj organizaciji i sistematizaciji radnih mjesta, koji je bio na snazi u vrijeme spornog događaja, nije bilo predvidjeno radno mjesto neonatologa i anesteziologa kod tužene.
+
+5.5. Ustavni sud smatra da konstatacije u obrazloženju osporene odluke Vrhovnog suda “da je utvrđeno i to da su uzrok bolesti drugi faktori van uticaja ljekara, kako to proizilazi iz nalaza i mišljenja vještaka medicinske struke, specijaliste sudske medicine dr N. R.; da nedostupnost savremene i potpune medicinske zaštite u vanbolničkom porodilištu tužene, koja se ogleda u nepotpunoj obezbijeđenosti usko specijalizovanog kadra, nedostatku prostornih kapaciteta (operacione sale) i propratne opreme koja se vezuje za salu, koje faktore vještak medicinske struke navodi kao uzroke nastalih posljedica, ne mogu predstavljati osnov odgovornosti tužene, već bi svi navedeni faktori, eventualno, mogli činiti odgovornom Državu; da Pravilnikom o unutrašnjoj organizaciji i sistematizaciji radnih mjesta, koji je bio na snazi u vrijeme spornog događaja, nije bilo predvidjeno radno mjesto neonatologa i anesteziologa kod tužene”, upućuju na zaključak da konkretno obrazloženje osporene odluke nije u dovoljnoj mjeri argumentovano i jasno, jer se ne vidi na osnovu čega je Vrhovni sud izveo takve zaključke u ovom sporu. Ovo tim prije ako se ima u vidu da se vještak medicinske struke dr. N. R. u svom nalazu i mišljenju i dopuni nalaza i mišljenja izjasnio da u konkretnom slučaju nije postojao organizaciono-tehnički i kadrovski okvir da bi se ovaj komplikovani porođaj adekvatno medicinski zbrinuo, usljed čega je došlo do trajnog umanjenja opšte životne sposobnosti - aktivnosti novorđenčeta u procentu od 100%, jer je isto zbog nastupjelih posljedica trajno i apsolutno vezano za tuđu pomoć pri svakom obliku životne aktivnosti. Prema mišljenju vještaka nepodobne radnje tuženog sastoje se u tome što nedostaje operaciona sala za potrebe carskog reza, nedostaje kadar za sekundarnu reanimaciju ploda i da nije omogućio pouzdan transport životno ugroženog ploda. Takođe, iz navedenog nalaza i mišljenja i dopune istog proizilazi da se kadrovski propust na strani tuženog ogleda i u nepostojanju specijalizovanog kadra - pedijatra neonatologa i anesteziologa.
+
+5.6. Takođe, po ocjeni Ustavnog suda obrazloženje osporene odluke Vrhovnog suda nije adekvatno ni sa aspekta činjenice da se pravni osnov tužbenog zahtjeva podnosilaca u konačnom zasniva na odgovornosti tuženog za organizaciono-tehničke propuste prilikom porođaja podnositeljke II reda, u kojem slučaju se radi o povredi primarne obaveze da se obezbijedi odgovarajuća organizacija ustanove. Dakle, radi se o propustu u organizaciji koji čini poseban osnov odgovornosti. Građanskopravna odgovornost tuženog, kao medicinske ustanove, za štetu koju su pretrpjeli podnosioci je izvor obligacionog odnosa i tuženi za istu odgovara po opštim pravilima odgovornosti za štetu u smislu odredbe člana 148. stav 1. Zakona o obligacionim odnosima. Ovakav pravni pristup ima osobitu težinu imajući u vidu da iz spisa predmeta proizilazi da je tuženi u svom radu, kao zdravstvena ustanova na nivou primarne zdravstvene zaštite obavio veliki broj porođaja, pri čemu se posebno ukazuje na odredbu člana 26. stav 1. Zakona o zdravstvenoj zaštiti, prema kojoj je u sprovođenju zdravstvene zaštite zdravstvena ustanova dužna da primjenjuje samo naučno provjerene i dokazane medicinske metode i postupke u prevenciji, dijagnostikovanju, liječenju i rehabilitaciji oboljelih, kao i odredbu člana 37. stav 2. istog propisa kojim je predviđeno da u slučaju da se građaninu na nivou primarne zdravstvene zaštite ne može pružiti adekvatna i pravovremena zdravstvena zaštita, zdravstvena ustanova, odnosno izabrani tim ili izabrani doktor upućuje tog građanina u odgovarajuću zdravstvenu ustanovu, odnosno odgovarajućem specijalisti na sekundarnom ili, izuzetno, na tercijarnom nivou zdravstvene zaštite, radi pregleda, liječenja i davanja odgovarajućeg mišljenja i uputstva za dalje liječenje na nivou primarne zdravstvene zaštite.
+
+5.6.1. Sledstveno navedenom, Ustavni sud smatra da nije ustavnopravno prihvatljivo obzraloženje drugostepenog suda, koji je prihvatio revizioni sud, prema kojem da bi postojala građansko-pravna odgovornost za naknadu štete potrebno je postojanje ljekarske greške, nastanak štete i postojanje uzročne veze između ljekarske greške i nastanka štete, kao i da pravo na naknadu štete zbog ljekarske greške povlači samo gruba ljekarska greška koja znači zanemarivanje dijagnostičkih i terapijskih pravila koja se moraju uvijek poštovati, pa obzirom na to da strani ljekara nema krivične odgovornosti, na strani tuženog nema odgovornosti za drugog. Prednje sa razloga što je utvrđeno da kritičnom prilikom nije počinjena ljekarska greška, pri čemu se Vrhovni sud nije izjasnio na revizione navode podnosilaca o postojanju uzročne veze između organizaciono-tehničkih propusta tuženog i nastupjele posljedice, što je u konačnom i bio predmet tužbenog zahtjeva.
+
+5.7. Ustavni sud napominje da postupci pred sudovima moraju biti u skladu sa vladavinom prava koja se može poistovjetiti i sa dobrim radom pravosuđa, pa bi prava zajemčena Ustavom i međunarodnim pravnim aktima, bila iluzorna i teorijska, a ne stvarna i djelotvorna kad ne bi postojala obaveza sudske vlasti da u postupku primijeni sva procesna i materijalnopravna jemstva pravičnog suđenja, koja su u tom smislu i propisana, kao i obaveza da svoje odluke obrazloži. Zahtjev za pravičnošću suđenja i dobrim radom pravosuđa pretpostavlja i pravo stranke u postupku da njegovi navodi budu pažljivo ispitani u svakoj fazi postupka. Obaveza obrazlaganja odluke i obaveza pažljivog ispitivanja navoda stranke imaju posebnu važnost i to ne samo kada je u pitanju korišćenje prava na djelotvoran pravni lijek, već i iz razloga što predstavlja potvrdu časti i dostojanstva subjekata o čijim se pravima i obavezama odlučuje. Premda u drugostepenom postupku obrazloženje drugostepene odluke ne mora uvijek biti jednako prvostepenom, posebno kad je prvostepeno obrazloženje bilo vrlo iscrpno, a drugostepeno nadležno tijelo prihvatilo njegovu argumentaciju (predmet Evropskog suda za ljudska prava u Strazburu /u daljem tekstu: ELJSP/ Garcia Ruiz protiv Španije, presuda, 29. januar 1999., zahtjev br. 30544/96), ipak se i u tako reduciranom obrazloženju drugostepene odluke mora jasno pokazati da je drugostepeno tijelo "u stvarnosti ocijenilo sva važna sporna pitanja žalbe" (predmet Helle protiv Finske, presuda, 19. decembar 1997., zahtjev br. 20772/92).
+
+5.8. Polazeći od navedenog i principa da sudska odluka mora imati razloge na kojima je utemeljena i da mora imati obrazloženje, Ustavni sud smatra da se iz ovakvog obrazloženja odluke Vrhovnog suda ne vide jasni i sigurni razlozi koji su opredijelili sud da podrži zaključnu ocjenu da u predmetnom slučaju ne postoji odgovornost tuženog za nastalu nematerijalnu štetu.
+
+5.9. Imajući u vidu prirodu postupka koji je prethodio osporenoj presudi Vrhovnog suda, te okolnosti konkretnog slučaja, Ustavni sud utvrđuje da navedena presuda Vrhovnog suda predstavlja miješanje u ustavno pravo podnosioca na pravično suđenje, budući da iz obrazloženja presude nije moguće donijeti razuman zaključak o pravičnosti sudskog postupka u smislu člana 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+U-III br. 525/17 Predsjednica Vijeća,
+20. maj 2020. godine Mevlida Muratović,s.r.
+P o d g o r i c a
+```
