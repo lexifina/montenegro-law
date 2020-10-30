@@ -1,0 +1,149 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2020-10-30
+date_basis: session
+filed: "2017-09-07"
+number: "U-III br.612/17"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.612/17, iddok 30799)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 30799
+---
+
+# U-III br.612/17 (2020-10-30)
+
+```
+Prvo vijeće za meritorno odlučivanje o ustavnim žalbama Ustavnog suda Crne Gore, u sastavu: sudija – Mevlida Muratović, predsjednica vijeća i sudije Miodrag Iličković i Budimir Šćepanović, članovi vijeća, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava Crne Gore i člana 48. tačka 10. Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15.), na sjednici vijeća od 30. oktobra 2020. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba u odnosu na I. B., M. B., S. G., B. G., B. G., D. B., V. B., F. B., N. B., S. G., A. G., H. G., Q. B., B. B., D. B., S. G., X. B., B. B., A. S., O. S., I. S., A. S., D. S., I. G., R. G., S. G., F. G., T. G., N. G., I. G., B. G., B. G., R. G., D. G., I. S., H. S., H.S. i Z.S..
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba u odnosu na I. G., A. G., M. S., I. S., A. G., V. B., X. G., S. S., Z. S., R. S., G. S., H. G. i Z. G.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. I. B., I. G., M. B., A. G., S. G., B. G., B. G.1, D. B., V. B., F. B., N. B., S. G., A.G., M. S., I. S., H. G., A. G., V. B., Q. B., B. B., D. B., S. G., X. B., B. B., X.G., S. S., Z. S., A.S., Z.S., J. S., O. S., I.S., A. S., R. S., G.S., D. S., I. G., H. G., R. G., S. G.1, Z. G., F. G., H. G., T. G., N. G.,I. G., B. G., B. G., R. G. i D. G., svi iz P. – K., koje zastupa N.K., advokat iz R., podnijeli su blagovremenu i dozvoljenu ustavnu žalbu protiv presude Vrhovnog suda Crne Gore, Rev.br.63/17, od 19.aprila 2017.godine, zbog povrede prava iz čl.32 Ustava Crne Gore i čl. 6 st. 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+1.1. U ustavnoj žalbi je u suštini, navedeno: da je Vrhovni sud počinio bitnu povredu odredaba parničnog postupka iz člana 367 stav 2 tačka 15 Zakona o parničnom postupku u vezi sa odredbom člana 401 istog propisa, jer nije cijenio sve navode iznijete u reviziji, a koji se odnose na činjenicu da je drugostepeni sud u svojoj odluci iznio samo činjenično utvrđenje pred prvostepenim sudom i pravnu ocjenu tog suda, ne osvrćući se na primarni tužbeni zahtjev; da su postupajući sudovi pogrešno cijenili izvedene dokaze, što je imalo za posljedicu pogrešnu primjenu materijalnog prava; da u predmetnom slučaju sudovi nijesu dali ocjenu krucijalnih dokaza, konkretno iskaze svjedoka S. D. i H. Lj., i iskaze tužilaca datih u svojstvu stranke – A.., Š. G. i O.Š.; da drugostepeni i revizioni sud nijesu cijenili činjenicu da prvostepeni sud u svojoj presudi nije naveo šta je našao prilikom vršenja uviđaja na licu mjesta; da iz zapisnika o izvršenom uviđaju proizilazi nesporan zaključak da se na spornoj nepokretnosti nalazi preko 50 objekata u vlasništvu tužilaca, zatim groblja tužilaca stara više od 100.godina, pojila za stoku i drugi objekti koji nesporno ukazuju na to da se tužioci i njihovi pravni prethodnici nalaze u neprekidnoj državini iste; da se prema stavu punomoćnika podnosilaca, odredbe Zakona o osnovama svojinskopravnih odnosa na kojima se zasniva prvostepena presuda, nijesu mogle primijeniti jer su prestale da važe; da su tužioci u toku postupka nesporno dokazali da su savjesni i zakoniti držaoci sporne nepokretnosti počevši od Drugog svjetskog rata, kao i da im pravo korišćenja sporne nepokretnosti tokom cjelokupnog perioda niko nije osporavao, iako su pravni prethodnici tužilaca i sami tužioci na spornoj parceli sagradili katunska naselja, starosti preko 50 godina, a na istoj se nalaze i njihova groblja; da su shodno prednjem tužioci pravo trajnog korišćenja stekli kao savjesni i zakoniti držaoci spornih nepokretnosti vanrednim održajem u smislu odredbe člana 54 stav 2 Zakona o svojinskopravnim odnosima, dok je sticanje prava korišćenja po pravilima redovnog održaja u smislu odredbe člana 53 stav 2 istog propisa, neupitno; da tužena u toku postupka nije dokazala da je u vremenskom periodu od Drugog svjetskog rata do pokretanja postupka, na bilo koji način osporavala tužiocima pravo trajnog korišćenja; da sud u osporenoj odluci nije zauzeo jasan stav u pogledu izjednačavanja prava korišćenja i prava svojine i da to pravo ne prepoznaje odredba člana 419 Zakona o svojinskopravnim odnosima; da Vrhovni sud nije cijenio revizione navode koji se odnose na alternativno postavljeni tužbeni zahtjev; da je nesporno da je lična službenost vremenski vezana za lica u čiju se korist ustanovljava, ali se tužbenim zahtjevom tražilo utvrđivanje sticanja prava lične službenosti u korist tužilaca i za vrijeme njihovog života, što se podrazumijeva trajnim, zbog čega ta okolnost nije mogla predstavljati razlog za odbijanje tužbenog zahtjeva. Predlažu usvajanje ustavne žalbe, ukidanje osporene presude i vraćanje predmeta na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredbe člana 149 stav 1 tačka 3 Ustava i odredaba čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI PREDMETA
+
+3. Uvidom u osporene presude i drugu dokumentaciju, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovoj ustavnosudskoj stvari:
+
+3.1. Predmet postupka koji je prethodio ustavnosudskom predstavljali su primarni tužbeni zahtjev tužilaca (podnosilaca ustavne žalbe), da se utvrdi da su putem održaja stekli trajno pravo korišćenja na spornim nepokretnostima bliže opisanim u stavu I izreke prvostepene presude i da se obaveže tužena (D. C. G.) da im prizna predmetno pravo na spornim nepokretnostima u vidu izdizanja na katune i napasanje sitne i krupne stoke u toku trajanja ljetnje sezone, kao i eventualni tužbeni zahtjev da se utvrdi da su putem održaja na istim nepokretnostima, bliže navedenim u stavu II izreke, stekli trajno pravo lične službenosti - pravo upotrebe i da se obaveže tužena (D. C. G.) da im prizna predmetno pravo na spornim nepokretnostima u vidu izdizanja na katune i napasanje sitne i krupne stoke u toku trajanja ljetnje sezone.
+
+3.2. Presudom prvostepenog suda, odbijeni su kao neosnovani tužbeni zahtjevi tužilaca (podnosilaca), što je potvrdio drugostepeni sud, a žalbu tužilaca odbio kao neosnovanu.
+
+3.3. Odlučujući po reviziji tužilaca (podnosilaca) protiv drugostepene presude, Vrhovni sud je istu odbio kao neosnovanu.
+
+3.3.1. U postupku pred sudovima utvrđeno je: da prema činjeničnim navodima tužbe tužioci (podnosioci) su tvrdili da su njihovi pravni prethodnici S. K. i drugi 1813. godine kupili spornu nepokretnost od bratstva G. iz R., koji su bili vlasnici iste i sve do 1953. godine bili u nesmetanom posjedu nepokretnosti, a tada postigli "dogovor" sa državnim organima (predstavnicima vlasti) da se sporna nepokretnost evidentira u zemljišnim knjigama kao svojina D., a njima omogući nesmetano korišćenje u vidu izdizanja na katune sa sitnom i krupnom stokom, postavljanjem katuna na spornom zemljištu, te korišćenjem iste za napasanje stoke, kosidbu itd., kao i da im se nakon raspada Savezne Republike Jugoslavije ovo pravo korišćenja nezakonito osporava; da je identifikujući sporne nepokretnosti preko vještaka geodetske struke prvostepeni sud utvrdio da je zemljište locirano u katastarskom bloku br. 14 KO Daciće, označeno kao kat. parcela 14/1, po kulturi planinski pašnjak, koja kultura je bila i prije Drugog svjetskog rata i da se uvijek koristilo za ispašu stoke; da je iz nalaza i mišljenja vještaka utvrđeno da je sporna nepokretnost od 1954.godine, prilikom formiranja popisnog katastra, upisana na tuženu, dok prema podacima popisnog katastra tužioci nemaju upisane imovine u bloku 14; da je uviđajem suda na licu mjesta utvrđeno da na pašnjačkim prostorima postoji više lokacija na kojima su izgrađena katunska naselja koja se koriste za izgon i ispašu stoke; da su nižestepeni sudovi našli da se radi o zemljištu koje je u društvenoj, odnosno sada državnoj svojini: da prema odredbi člana 29 Zakona o osnovama svojinsko-pravnih odnosa, pravo svojine na zemljištu u društvenoj, odnosno državnoj svojini nije se moglo steći održajem, dok Zakonom o izmjenama i dopunama Zakona o osnovama svojinsko-pravnih odnosa, koji je stupio na snagu 4.jula 1996.godine, a kojim je brisana pomenuta odredba člana 29 pomenutog propisa, nije predviđena retroaktivna primjena, pa rok za održaj na nepokretnosti u društvenoj, odnosno državnoj svojini počinje da teče od 4.jula 1996.godine; da tužioci nijesu dokazali da su njihovi pravni prethodnici imali zakonitu državinu na spornim nepokretnostima, jer nijesu prezentirali dokaze o sticanja tog prava za pravne prethodnike; da činjenični navodi u tužbi da su nepokretnosti kupljene od bratsva G. iz R. ne predstavljaju valjan dokaz za takve tvrdnje; da su Zakonom o proglašenju imovine plemenskih, seoskih i bratstveničkih zajednica u NRCG sporne nepokretnosti proglašene opštenarodnom imovinom, bez naknade dotadašnjim korisnicima, što bi upućivalo na zaključak da bratstveničke nepokretnosti nijesu mogle biti predmet prometa izmedju fizičkih lica; da tužioci nijesu dokazali da su pravo korišćenja na predmetnom zemljištu stekli poravnanjem zaključenim pred Sreskim sudom u Beranama, br. 6554-0-7 od 17.juna 1932. godine, na koje su se tokom spora pozivali kao osnov sticanja tog prava, jer prema nalazu vještaka geometra navedeno poravnanje se odnosi na nepokretnosti koje se nalaze na drugom lokalitetu; da nijesu ispunjeni ni uslovi za postojanje vanrednog održaja, jer nije protekao rok od 20 godina, a tužioci nijesu dokazali savjesnost državine, što je neophodan uslov za sticanje prava svojine vanrednim održajem u smislu odredbe člana 28 Zakona o osnovama svojinsko - pravnih odnosa, sa razloga što je za vanredni održaj, pored proteka roka od 20 godina za sticanje prava svojine, potrebno i da državina bude savjesna i nesmetana; da su bez osnova navodi revizije kojima se ukazuje da je na predmetnoj nepokretnosti izgrađeno više katunskih naselja koja koriste tužioci i koja naseljavaju sa svojim krupnom i sitnom stokom u ljetnjem periodu, o čemu su se izjasnili saslušani svjedoci i tužioci, jer faktički posjed, kada nijesu ispunjeni ostali zakonom propisani uslovi potrebni za održaj, ne može dovesti do sticanja traženih prava; da su odredbom člana 415 Zakona o svojinsko pravnim odnosima, koji se nalazi u primjeni u vrijeme podnošenja tužbe, predviđena ograničenja za strana lica u sticanju prava svojine, i da shodno navedenoj odredbi, strano lice ne može imati pravo svojine na poljoprivrednom zemljištu, a izuzetno, strano fizičko lice može steći i pravo svojine na poljoprivrednom zemljištu, šumama i šumskom zemljištu površine do 5.000 m2 samo ako je predmet ugovora o otuđenju (kupoprodaja, poklon, razmjena i dr.) stambena zgrada koja se nalazi na tom zemljištu; da kako se u konkretnom sporu ne radi o pravnim poslovima čiji je predmet stambena zgrada, to je isključena mogućnost sticanja traženog prava tužilaca; da pravo upotrebe, kao jedna od ličnih službenosti, shodno odredbi člana 244. Zakona o svojinsko-pravnim odnosima, podrazumijeva ovlašćenje imaoca prava upotrebe da tuđu stvar (poslužno dobro) upotrebljava i pribira plodove sa nje, u granicama svojih ličnih potreba i potreba članova svoje porodice, bez narušavanja suštine stvari; da je ovo pravo neprenosivo, a nastaje i prestaje na način i pod uslovima koji važe za pravo plodouživanja – odredbe čl.245 i 247 istog zakona; da shodno navedenim zakonskim odredbama, sudovi su pravilno zaključili da tužioci nijesu dokazali da su ličnu službenost upotrebe stekli održajem, jer nijesu dokazali ispunjenost uslova potrebnih za takvo sticanje, a ovo imajući u vidu da se na održaj prava upotrebe, odnosno pravo plodouživanja shodno primjenjuju odredbe o sticanju prava svojine održajem.
+
+III RELEVANTNE USTAVNE I KONVENCIJSKE NORME
+
+Ustava Crne Gore:
+
+»Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom.«
+
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+»Član 6 stav 1
+Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona.«
+
+IV MJERODAVNO PRAVO
+
+Zakona o iskorišćavanju poljoprivrednog zemljišta (»Službeni list SRCG«, br.16/77):
+
+»Član 1 st.1 i 2
+Poljoprivredno zemljište kao dobro od opšteg interesa, uživa posebnu zaštitu i iskorišćava se pod uslovima i na način koji su propisani ovim zakonom, a u skladu sa prirodnim i ekonomskim uslovima proizvodnje.
+Poljoprivrednim zemljištem, u smislu ovog zakona, smatraju se: njive, vrtovi, voćnjaci, vinogradi, livade, pašnjaci, trstici i drugo zemljište, koje bi po svojoj namjeni najkorisnije služilo opštim interesima ako bi se iskorišćavalo za poljoprivrednu proizvodnju.«
+
+Zakona o poljoprivrednom zemljištu (»Službeni list RCG«, br.15/92, 59/92, 27/94, 73/10 i 32/11):
+»Član 1
+Poljoprivredno zemljište, kao dobro od opšteg interesa, uživa posebnu zaštitu i koristi se pod uslovima i na način propisan ovim zakonom.
+Član 2 stav 1
+Poljoprivrednim zemljištem, u smislu ovog zakona, smatraju se: oranice, bašte, voćnjaci, vinogradi, livade, pašnjaci, trstici, bare i močvare, kao i drugo zemljište koje, po svojim prirodnim i ekonomskim uslovima, može da služi opštim interesima, ako se koristi ili može koristiti za poljoprivrednu proizvodnju.«
+
+Zakona o osnovama svojinsko-pravnih odnosa (“Službeni list SFRJ", br. 6/80 i 36/90):
+
+»Član 28 st. 2 i 4
+Savjestan i zakoniti držalac nepokretne stvari, na koju drugi ima pravo svojine, stiče pravo svojine na tu stvar održajem protekom deset godina.
+Savestan držalac nepokretne stvari na koju drugi ima pravo svojine, stiče pravo svojine na tu stvar održajem protekom 20 godina.
+Član 29
+Na stvari u društvenoj svojini pravo svojine ne može se steći održajem.
+Član 72 stav 1
+Državina je zakonita ako se zasniva na ponovažnom pravnom osnovu koji je potreban za sticanje prava svojine i ako nije pribavljena silom, prevarom ili zloupotrebom poverenja”.
+
+Zakona o izmjenama i dopunama Zakona o osnovama svojinsko-pravnih odnosa (“Službeni list SRJ”, br. 29/96):
+
+“Član 16
+Član 29. briše se”.
+
+Zakona o svojinsko-pravnim odnosima ("Službeni list Crne Gore", br.19/09):
+
+»Član 226 stav 1
+Pravo plodouživanja stiče se na osnovu ugovora, testamenta i održajem.
+
+Član 244
+Imalac prava upotrebe ovlašćen je da tuđu stvar (poslužno dobro) upotrebljava i pribira plodove sa nje, u granicama svojih ličnih potreba i potreba članova svoje porodice, bez narušavanja suštine stvari.
+Sve koristi koje poslužno dobro daje preko toga pripadaju vlasniku.
+Član 245
+Pravo upotrebe je neprenosivo.
+Član 247
+Pravo upotrebe nastaje i prestaje na način i pod uslovima koji važe za pravo plodouživanja.
+Član 415
+Strano lice ne može imati pravo svojine na:
+1) prirodnom bogatstvu;
+2) dobru u opštoj upotrebi;
+3) poljoprivrednom zemljištu;
+4) šumi i šumskom zemljištu;
+5) spomeniku kulture od izuzetnog i posebnog značaja;
+6) nepokretnoj stvari u kopneno-pograničnom području u dubini od jednog kilometra i ostrvima;
+7) nepokretnoj stvari koja se nalazi na području koje je, radi zaštite interesa i bezbjednosti zemlje, zakonom proglašeno područjem na kome strano lice ne može imati pravo svojine.
+Posebni zakon, u smislu stava 1 tačka 7 ovog člana, donosi se na način i po postupku propisanom za donošenje ovog zakona.
+Izuzetno, strano fizičko lice može steći i pravo svojine na poljoprivrednom zemljištu, šumama i šumskom zemljištu površine do 5.000 m2 samo ako je predmet ugovora o otuđenju (kupoprodaja, poklon, razmjena i dr.) stambena zgrada koja se nalazi na tom zemljištu.
+Strano lice može imati pravo dugoročnog zakupa, koncesije, BOT i drugih aranžmana privatno - javnog partnerstva, na nepokretnim stvarima iz stava 1 tač. 1 do 6 ovog člana kao i domaće lice.«
+
+V OCJENA USTAVNOG SUDA
+
+4. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda, Ustavni sud je ocijenio da je podnosiocima žalbe u postupku koji je prethodio ustavnosudskom bilo obezbijeđeno pravično suđenje. Osporenu presudu donio je sud ustanovljen Ustavom i zakonom, koji je postupao u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+
+4.1. Podnosioci ustavne žalbe povredu prava na pravično suđenje zasnivaju na problematici utvrđenog činjeničnog stanja, primjene materijalnog prava i načina na koji je obrazložena osporena odluka.
+
+4.2. U vezi sa prednjim navodima, Sud ukazuje da je ustavna obaveza Ustavnog suda zaštita ustavnih prava podnosilaca ustavnih žalbi, u slučajevima kad su ta prava povrijeđena odlukom suda ili drugim pojedinačnim aktom nadležnog tijela državne ili javne vlasti. Ustaljeno je stanovište Ustavnog suda da je zadatak u prvom redu nadležnih tijela državne i javne vlasti da tumače i primjenjuju pravo. Uloga Ustavnog suda ograničena je na ispitivanje jesu li učinci takvog tumačenja, odnosno primjene prava saglasni s Ustavom i jesu li u konkretnom slučaju doveli do povrede ustavnih prava podnosioca ustavne žalbe.
+
+4.2.1. U postupcima pokrenutim ustavnom žalbom Ustavni sud se, po pravilu, ne upušta u ispitivanje činjenica, jer njegov zadatak nije bavljenje greškama o činjenicama ili o pravu, osim ako i u mjeri u kojoj te greške mogu povrijediti ljudska prava i slobode zajemčene Ustavom. Ustavni sud, u tom smislu svoje odluke zasniva na činjenicama utvrđenim u sudskom postupku, osim ako podnosilac ustavne žalbe ne iznese ozbiljnije, relevantne i dovoljne razloge zbog kojih je od tog pravila potrebno odstupiti. Ustavni sud se, može izuzetno, kada ocijeni da je u određenom postupku redovni sud proizvoljno postupao, kako u utvrđivanju činjenica, tako i u primjeni relevantnih pozitivnopravnih propisa, upustiti u ispitivanje načina na koji su nadležni sudovi utvrđivali činjenice i na tako utvrđene činjenice primijenili pozitivnopravne propise.
+
+4.2.2. Evropski sud za ljudska prava je i u presudi Anđelković protiv Srbije, od 9. aprila 2013. godine, izrazio stav da Sud neće postavljati pitanje tumačenja domaćeg prava od strane domaćih sudova, osim u slučaju očigledne proizvoljnosti (vidi, mutatis mutandis, Ādamsons protiv Letonije, broj 3669/03, stav 118., 24. jun 2008. godine), drugim riječima, kada uoči da je primjena prava od strane domaćih sudova u određenom slučaju bila očigledno pogrešna ili takva da su izvedeni proizvoljni zaključci i/ili da je došlo do uskraćivanja pravde (vidi, mutatis mutandis, Farbers i Harlanova protiv Litvanije (odluka), broj 57313/00, 6. septembar 2001. godine, i, mada u kontekstu člana 1. Protokola broj 1, Beyeler protiv Italije [VV], broj 33202/96, stav 108., ECHR 2000-I).
+
+4.3. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988.godine, serija A, broj 146, stav 68). Pravo na pravični postupak obavezuje sud da predoči razloge presude koji strankama omogućavaju da djelotvorno koriste raspoložive pravne ljekove. Princip pravičnog suđenja, takođe zahtijeva da se sud pozove na određenu pravnu normu. Pravna osnova presude ne smije da bude proizvoljna tj.van konkretnog predmeta.
+
+4.5. Odredbom člana član 1 stav 1 ranije važećeg Zakona o iskorišćavanju poljoprivrednog zemljišta propisano je da poljoprivredno zemljište kao dobro od opšteg interesa, uživa posebnu zaštitu i iskorišćava se pod uslovima i na način koji su propisani ovim zakonom, a u skladu sa prirodnim i ekonomskim uslovima proizvodnje, dok je u odredbi stav 2 istog člana predviđeno da se poljoprivrednim zemljištem, pored ostalog smatraju i pašnjaci, koje zakonsko određenje je predviđeno i odredbama čl. 1 i 2 sada važećeg Zakona o poljoprivrednom zemljištu. Nadalje, odredbom člana 16 Zakona o izmjenama i dopunama Zakona o osnovama svojinsko-pravnih odnosa propisano je da se briše odredba člana 29 osnovnog zakona, kojom odredbom je bilo propisano da se pravo svojine na stvari u društvenoj svojini ne može steći održajem. Odredbom člana 226 stav 1 Zakona o svojinsko-pravnim odnosima propisano je da se pravo plodouživanja, pored ostalog, stiče i održajem, odredbom člana 244 istog zakona predviđena su ovlašćena imaoca prava upotrebe, odredbom člana 245 ovog zakona predviđeno je da je pravo upotrebe neprenosivo, dok je odredbom člana 247 istog propisa predviđeno da pravo upotrebe nastaje i prestaje na način i pod uslovima koji važe za pravo plodouživanja, dok su odredbama člana 415 citiranog zakona predviđena ograničenja za sticanje prava svojine za strana pravna lica.
+
+4.6. U postupku koji je prethodio ustavnosudskom, sudovi su utvrdili da su se sporne nepokretnosti nalazile u režimu opštenarodne imovine, na kojem obliku pojedinačna pravna lica (pravni prethodnici podnosilaca) nijesu mogli steći pravo svojine, niti vršiti raspolaganje istom u smislu Zakona o proglašenju imovine plemenskih, seoskih i bratstveničkih zajednica u SRCG, da su iste kategorisane kao pašnjaci i kao takve počevši od 1954.godine u popisnom katastru upisane na tuženu kao nosioca prava svojine, zbog čega se u odnosu na njih primjenjuje režim državne svojine, odnosno dobra od opšteg interesa, u skladu sa odredbom člana 1 stav 1 ranije važećeg Zakona o iskorišćavanju poljoprivrednog zemljišta, odnosno odredbi člana 1 sada važećeg Zakona o poljoprivrednom zemljištu. Nadalje, sudovi su u osporenim presudama izrazili stav da nijesu ispunjeni uslovi za sticanje prava korišćenja osnovom redovnog održaja u smislu odredbi člana 28 stav 2 ranije važećeg Zakona o osnovama svojinsko-pravnih odnosa, sa razloga što podnosioci nijesu prezentirali dokaze da su njihovi pravni prethodnici imali zakonitu državinu nad spornim nepokretnostima. Kada su u pitanju uslovi za sticanje prava korišćenja vanrednim održajem u smislu odredbe stava 4 istog člana citiranog propisa, Sud je izrazio stav da nedostatak proteka roka od 20 godina računajući od 4. jula 1996.godine (kao dana stupanja na snagu Zakona o izmjenama i dopunama osnovnog teksta pomenutog zakona kojim je uvedena mogućnost sticanja prava održajem na stvarima u državnoj svojini) i nepostojanje savjesnosti na strani podnosilaca, ne može dovesti do sticanja ovog prava. Polazeći od činjenice da su podnosioci strani državljani, revizioni sud je izrazio stav da nijesu ispunjeni uslovi za sticanje prava korišćenja u smislu odredbe člana 415 Zakona o svojinsko-pravnim odnosima, kao užeg prava od prava svojine, sa razloga što sticanje ovog prava na poljoprivrednom zemljištu može biti punovažno samo kada se radi o pravnim poslovima koji za predmet imaju stambenu zgradu na tom zemljištu, što u konkretnom nije slučaj.
+
+4.6.1. Kada je u pitanju eventualni tužbeni zahtjev - sticanje prava lične službenosti - prava upotrebe spornih nepokretnosti, Vrhovni sud je prihvatio stav nižestepenih sudova da nijesu ispunjeni uslovi za sticanje ovog prava osnovnom održaja, koji uslovi se shodno uslovima za sticanje prava službenosti održajem, primjenjuju na zasnivanje ovog prava u smislu odredbe člana 247 Zakona o svojinsko-pravnim odnosima, imajući u vidu da podnosioci nijesu prezentirali dokaze u tom pravcu.
+
+4.7. U odnosu na navode podnosilaca žalbe, koji se tiču obrazloženja osporene presude, Ustavni sud podsjeća da, prema ustaljenoj praksi Evropskog suda za ljudska prava i Ustavnog suda, odredba člana 6. stav 1. Evropske konvencije obavezuje sudove, između ostalog, da obrazlaže svoje presude. Ova obaveza, međutim, ne može biti shvaćena kao obaveza da se u presudi iznesu svi detalji i daju odgovori na sva pitanja i iznese argumente. Kada je u pitanju odluka višeg suda dovoljno je da obrazloženje odluke sadrži slaganje s utvrđenjem nižestepenog ili sudećeg suda tako što će viši sud u obrazloženju svoje odluke inkorporirati ili uputiti na razloge i obrazloženja nižestepenog suda ili na drugi način ukazati da se slaže sa njim (Evropski sud, Garcia Ruiz protiv Španije, 1999-I, 31 EHRR 589 GC). Najzad, kada se radi o odluci višeg suda suštinski zahtjev je da viši sud ukaže da je razmotrio pitanje istaknuto u žalbi koja su bila od suštinskog značaja; da je u slučaju neslaganja sa odlukom nižestepenog suda, neslaganja zasnovao na njenoj procjeni (Evropski sud, Helle protiv Finske, 1997-VIII, 26 EHRR 159) i da žalbu nije odbio prije nego što je prethodno razmotrio (Evropski sud, Lindner i Hammermayer protiv Rumunije, HUDOC 2002). Isto tako, konačne odluke žalbenih sudova ne moraju imati iscrpna obrazloženja (Evropska komisija za ljudska prava, odluka 8769/07 od 16. jula 1981, OI 25), već obrazloženja koja se tiču relevantnih žalbenih navoda, koje takvima sud ocijenio.
+
+4.7.1. Ustavni sud smatra da je revizioni sud jasno i iscrpno obrazložio zbog čega nije bilo moguće udovoljiti tužbenim zahtjevima podnosilaca žalbe, primjenjujući pri tom relevantne odredbe materijalnog prava na činjenično stanje koje je utvrđeno u sudskom postupku. Stoga, u ustavnosudskom postupku, Ustavni sud nije našao postojanje razloga koji bi ukazivali na proizvoljnost u utvrđivanju činjenica, niti na arbitrernu i nepravičnu primjenu materijalnopravnih propisa na štetu podnosilaca žalbe. Ostali razlozi ustavne žalbe, posebno oni koji se odnose na navode da su tužioci nesmetano koristili sporne nepokretnosti duži vremenski period nastavljajući pravni kontinuitet svojih pravnih prethodnika, iscrpljuju se u ponavljanju razloga kojima se već bavio revizioni sud, koji je u svojoj odluci, naveo da nijesu ispunjeni uslovi za sticanje prava korišćenja, odnosno sticanje ličnog prava upotrebe, pri čemu je za svoje zaključke dao relevantne i ustavno - pravno prihvatljive razloge, koji ne daju povod za sumnju da je bilo proizvoljnosti u bilo kojem segmentu odlučivanja.
+
+5. Ustavni sud je u stavu 2 izreke odbacio ustavnu žalbu u odnosu na I. G., A.G., M. S., I. S., A. G., V. B., X. G., S. S., Z. S., R. S., G. S., H. G. i Z. G.. Naime, utvrđeno je da je punomoćnik podnosilaca advokat N. K., postupajući po aktu ovog Suda U-III br.612/17, od 20.septembra 2017.godine, dostavio podnesak od 6.oktobra 2017.godine, uz koji je dostavio specijalna punomoćja za podnošenje ustavne žalbe. Imajuću u vidu da uz ovaj akt nijesu bila dostavljena specijalna punomoćja za sve podnosioce, Ustavni sud je aktom U-III br.612/17, od 16.maja 2018.godine, zatražio od istog punomoćnika da dostavi specijalna punomoćja, odnosno ovlašćenja za podnošenje ustavne žalbe za sljedeće podnosioce i to – M.B., D. B., F. B., S. G., A. G., S. S., Z. S., A.S., R.S., H. G. i B. G., pri čemu je u istom aktu dato upozorenje punomoćniku da će ukoliko u ostavljenom roku od 8 dana ne dostavi tražene akte, Sud odbaciti ustavnu žalbu u odnosu na navedene podnosioce. Postupajući po navedenom aktu, punomoćnik podnosilaca je 5.decembra 2018.godine, dostavio podnesak koji je u prilogu sadržavao specijalna punomoćja – ovlašćenja za podnošenje ustavne žalbe za M. B., D. B. i F. B., navodeći da do momenta podnošenja ovog podneska nije bio u mogućnosti da pribavi ovjerena posebna punomoćja za podnošenja ustavne žalbe, jer se većina podnosilaca za koje ista nedostaju nalaze na privremenom radu u inostranstvu.
+
+5.1. Ustavni sud je aktom U-III br.612/17, od 15.juna 2020.godine, ponovo zatražio od podnosioca da dostavi specijalna punomoćja – ovlašćenja za podnošenje ustavne žalbe za podnosioce u odnosu na koje to nije učinjeno nakon prethodnog traženja od strane ovog Suda prema aktu U-III br.612/17, od 16.maja 2018.godine i to za – I. G., A. G., M.S., I. S., A.G., V. B., X. G., S. S., Z. S., R. S., G. S., H. G. i Z. G., svih iz P. – K. Takođe, istim aktom je punomoćnik podnosilaca pozvan da se određeno izjasni da li podnosi ustavnu žalbu za sljedeća lica i to – S. B., T. B., E. B., H. S., M. B. i A. S., te u tom slučaju na koji način postoji i čime se dokazuje aktivna legitimacija za podnošenje ustavne žalbe od strane istih, a imajući u vidu da navedena lica prvobitno nijesu ni označena kao podnosioci predmetne ustavne žalbe, niti egzistiraju kao tužioci u osporenim odlukama.
+
+5.1.2. Imajući u vidu da do dana donošenja odluke u ovom ustavnosudskom postupku nije postupljeno po navedenom nalogu Suda, odnosno da nijesu dostavljena specijalna punomoćja - ovlašćenja za podnošenje ustavne žalbe za podnosioce bliže navedene u stavu 2 izreke odluke, Ustavni sud nalazi da ne postoje procesne pretpostavke za odlučivanje o navodnoj povredi njihovih ustavnih prava i sloboda. Takođe, polazeći od toga da se punomoćnik podnosilaca ustavne žalbe prema istom nalogu Suda u ostavljenom roku nije izjasnio ni o statusu lica za koja je dostavio specijalna punomoćja za podnošenje ustavne žalbe, a koja prvobitno nijesu ni označena kao podnosioci u ustavnoj žalbi, kao ni tužioci u osporenim odlukama, Ustavni sud nalazi da im se ne može priznati procesni status učesnika ustavnosudskog postupka.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+U-III br. 612/17 Predsjednica Vijeća,
+30. oktobar 2020. godine Mevlida Muratović,s.r.
+P o d g o r i c a
+```
