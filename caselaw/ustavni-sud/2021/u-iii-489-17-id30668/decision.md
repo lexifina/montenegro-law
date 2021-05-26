@@ -1,0 +1,96 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2021-05-26
+date_basis: session
+filed: "2017-06-28"
+number: "U-III br.489/17"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.489/17, iddok 30668)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 30668
+---
+
+# U-III br.489/17 (2021-05-26)
+
+```
+Ustavni sud Crne Gore, u Drugom vijeću za meritorno odlučivanje o ustavnim žalbama, u sastavu: sudija Desanka Lopičić, predsjednica Vijeća i sudije Dragoljub Drašković i Milorad Gogić, članovi Vijeća, na osnovu odredaba člana 249 stav 1 tačka 3 Ustava Crne Gore i člana 48 tačka 10 Zakona o Ustavnom sud Crne Gore (,,Službeni list Crne Gore'', broj 11/15.), na sjednici Vijeća od 26. maja 2021. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. V.T., iz P., podnijela je blagovremenu i dozvoljenu ustavnu žalbu protiv presuda Privrednog suda Crne Gore, P.br.758/16, od 29.09.2016. godine, Apelacionog suda Crne Gore, Pž.br.1109/16, od 1.12.2016. godine i Vrhovnog suda Crne Gore, Rev.IP.br.27/17, od 5.04.2017. godine, zbog povrede prava na čl.6, 8, 10, 11, 17,19, 20 i 32 Ustava Crne Gore i člana 6 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+1.1.U ustavnoj žalbi, pored ostalog, se navodi: da je u parničnom postupku P.br.758/16 pred Privrednim sudom Crne Gore povrijeđeno pravo na sudsku zaštitu, pravo na suđenje u razumnom roku, da je od strane istog suda diskriminisana i da se sud nije pridržavao Ustava i zakona, da nije imala jednak tretman i da nije bila ravnopravan sa tuženima, da nije imala pravično suđenje i da je sud pristrasno postupao; da je podnosilac ustavne žalbe utvrđeni stečajni povjerilac stečajnog dužnika drugotuženog Elektrotehne AD nad kojim je otvoren stečajni postupak St.br.87/13 dana 17.05.2013. godine; da je tužbu podnio iz razloga što je imovina drugotuženog, stambeni prostor PD 46 upisan u LN 6989 KO Podgorica III, nakon što je podnijet predlog za pokretanje stečajnog postupka 22.03.2013. godine, na osnovu Ugovora UZZ.br.146/13 od 28.03.2013. godine uknjižen kod Uprave za nekretnine na prvotuženog B.M. na koji način je oštećena stečajna masa drugotuženog; da žalilac ne bi podnio tužbu da nije bio 100% siguran da B.M. nije platio prednje navedeni stan koja činjenica mu je poznata jer je bio u radnom odnosu kod drugotuženog od 1.05.2001. godine pa sve do otvaranja stečajnog postupka nad istim; da je izlučni zahtjev za izlučenje stana iz stečajne mase prvotuženi podnio stečajnom sudu 29.11.2013. godine i tražio da se predmetni stan izuzme iz stečajne mase, što je stečajni sud odbio jer B.M. nije dostavio valjan ugovor o kupoprodaji i dokaz da je ugovor izvršen odnosno dokaz da je izmirio svoju obavezu iz ugovora i drugotuženom platio stan; da je sve pisane dokaze koji se nalaze u spisima predmeta dostavio tužilac ali je Privredni sud izveo samo nekoliko dokaza iz razloga što to nije odgovaralo B.M. na koji način je diskriminsan podnosilac ove žalbe, a opisano postupanje suda ukazuje na nejednak tretman, pristrasno postupanje i diskriminaciju tužioca, koji je dokazao da su ugovori o kupoprodaji stana zaključeni između tuženih apsolutno ništavi po sili zakona i iz razloga što nijesu potpisani od ovlašćenog lica pa zbog toga ne proizvode pravno dejstvo prema stečajnoj masi Elektrotehne AD. Navodi presude Vrhovnog suda Crne Gore, Rev. IP.br.27/17, od 5.04.2017. godine da kod nižestepenih sudova nije počinjena povreda pravila postupka i da je revzija tužioca neosnovana i dokaz su pristrasnog postupanja i nepravičnog odnosa prema tužiocu prilikom razmatranja revizije i donošenja odluke. Podnositeljka smatra da se ugovori koji nijesu valjani ne mogu osnažiti nezakonitim radnjama kojim je izvršeno krivično djelo, preduzetim nakon otvaranja stečajnog postupka i da takve radnje nemaju nikakve veze sa ovom parnicom koju je vodio podnosilac ustavne žalbe, te da je ova tvrdnja Vrhovnog suda Crne Gore dokaz pristrasnog postupanja i diskriminacije tužioca.
+
+Podnositeljka žalbe predlaže da Ustavni sud Crne Gore, ukine presudu Vrhovnog suda Crne Gore, Rev.IP.br.27/17, od 5.04.2017. godine i vrati predmet na ponovno postupanje, utvrdi postojanje povrede ljudskog prava i slobode i obustavi izvršenje pravosnažne presude Privrednog suda Crne Gore, P.br.758/16, od 29.09.2016. godine.
+
+1.2. U postupku pokrenutom ustavnom žalbom, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava i čl.68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI
+
+2. Uvidom u spise predmeta i dostavljenom dokumentacijom Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom pretmetu:
+
+2.1. Presudom Vrhovnog suda Crne Gore, Rev.IP.br.27/17, od 5. aprila 2017. godine, revizija je odbijena kao neosnovana. U presudi se pored ostalog, navodi: da je predmet spora u ovoj pravnoj stvari je zahtjev tužilje za utvrdjenje da je bez pravnog dejstva prema stečajnoj masi ugovor o kupoprodaji br.535 zaključen izmedju tuženih dana 13.11.2001. godine i ugovor Uzz.br.146/13 od 28.03.2013. godine, te da se obaveže prvotuženi da u stečajnu masu vrati stan, koji je bio predmet tih ugovora. Tužilja je svoj zahtjev temeljila na tvrdnji, da je ista kao stečajni povjerilac ima interes da dokaže da su bez pravnog dejstva prema stečajnoj masi drugotuženog ugovori o kupoprodaji stana, koji se nalazi u Podgorici na Starom aerodrumu, zgradi br.372, površine 47,85 m2 i da se stan vrati u stečajnu masu, uz obrazloženje da se radi o ništavom pravnom poslu, zaključenom od strane neovlašćenog lica, kojim se narušava namirenje stečajnih povjerilaca s pozivom na čl.122 st.1 Zakona o stečaju ("Sl.list CG" br.1/11.); da se osnovano revizijom ukazuje da D.V., kao član Odbora direktora drugotuženog nije bio ovlašćen za zaključenje ugovora. Jer, saglasno čl.34 st.3 Zakona o privrednim društvima Odbor direktora je organ upravljanja i rukovodjenja društva, čije odluke izvršavaju Sekretar društva i izvršni direktor. Kako nema zakonske pretpostavke o načinu vršenja zastupničke funkcije Odbora direktora, to se pitanje uredjuje Statutom i taj podatak se obavezno registruje. Sledstveno tome, kako D.V. nije upisan u registar kao zakonski, niti statutarni zastupnik, već kao član Odbora direktora, to isti po nalaženju ovog suda nije bio ovlašćen da zaključi sporne ugovore o kupoprodaji. Medjutim, i takav ugovor, koji je zaključen od neovlašćenog lica može predstavljati valjan osnov zasnivanja prava i obaveza za zastupanog ukoliko ih isti naknadno odobri saglasno čl.88. st.1. ZOO-a, a ugovor se može odobriti izričito ili pak, posredno - konkludentnim radnjama.Dakle, saglasno citiranoj zakonskoj odredbi ugovor je naknadno odobren i osnažen, a prednje ako se ima utvrdjenje da je upravo drugotuženi pred Privrednim sudom Crne Gore protiv B.M. - kupca vodio parnicu, radi isplate dijela kupoprodajne cijene predmetnog stana u iznosu od 24.820,61 €, koji je okončan presudom P.br.1107/13 od 30.03.2016. godine, kojom je odbijen zahtjev, što ukazuje da se isti saglasio sa zaključenjem spornih ugovora i prihvatio da je dio kupoprodajne cijene u iznosu od 15.179,39 €, po zaključenom Protokolu plaćen, a da je ostao neizmiren dio cijene u traženom iznosu od 24.820,61 €. Bez osnova je ukazivanje revidenta da prvotuženi nije izmirio kupoprodajnu cijene za sporni stan. Jer, nasuprot tim navodima u postupku je utvrdjeno, da je prvotuženi dio kupoprodajne cijene, u iznosu od 15.179,39 € izmirio putem kompenzacije, a po Protokolu, a preostali dio gotovinski, a što je uostalom i u saglasnosti sa sadržinom pravosnažene presude Privrednog suda Crne Gore P.br.1107/13 od 30.03.2016. godine, kojom je odbijen zahtjev za isplatu dijela kupoprodajne cijene. Dakle, kod naprijed navedenog da se radi o valjanom pravnom poslu, iz 2001. godine, to se i po nalaženju ovog suda ne radi o pravnom poslu, kojim bi se narušavalo ravnomjerno namirenje stečajnih povjerilaca u smislu čl.122. st.1. Zakona o stečaju, zbog čega je reviziju valjalo odbiti kao neosnovanu.
+
+3.2. Presudom Apelacionog suda Crne Gore, Pž.br.1109/16, od 1.12.2016. godine, odbijena je žalba kao neosnovana i potvrđena presuda Privrednog suda Crne Gore P.br.758/16, od 29.09.2016. godine kojom je odbijen tužbeni zahtjev tužilje kojim je tražila da se utvrdi da je bez pravnog dejstva prema stečajnoj masi Ugovor o kupoprodaji br.535 zaključen između B.M. i stečajnog dužnika AD ,,Eletrotena’’ dana 13.11.2001. godine i Ugovor UZZ 146/13 od 28.03.2013. godine, te da se obaveže prvotuženi da vrati u stečajnu masu predmetni stambeni prostor, kao neosnovan. Prvostepeni sud je iz Protokola od 18.07.2002. godine, utvrdio da je tuženi B. M., po Ugovoru br. 535 od 13.11.2001. godine kupio stan od AD "E.", te da AD "E." duguje "M.", po osnovu isporučenog građevinskog materijala na dan 18.07.2002. godine, iznos od 15.179,39€ i da je postignuta saglasnost, da izmirenje duga AD "E." prema "M.", preuzme B. M. i da se za taj iznos umanji potraživanje AD "E." prema B.M. po Ugovoru br. 535, na koji način se u cjelosti izmiruje dug AD "E." prema "M.". Iz Potvrde drugotuženog od 27.07.2000. godine proizilazi da je B.M.izmirio obaveze za kupovinu stana u stambeno poslovnoj zgradi kat. parceli br.2089/10 stambeni prostor PD 46, spratnost P1, površine 48m2, te da se Potvrda izdaje kupcu kako bi se kod Uprave za nekretnine uknjižio stan na kupca. Sud je u svojstvu svjedoka saslušao D. V. koji je izjavio da mu je poznato da je B. M. zaključio ugovor o kupoprodaji stana sa AD "E." i da je po predmetnom ugovoru u cjelosti izmirio kupoprodajnu cijenu, u kom pravcu je izdata Potvrda radi uknjižbe predmetnog stana kod Direkcije za nekretnine, koji iskaz je u saglasnosti sa pisanim dokazima, pa je prvostepeni sud pravilno postupio kada je isti iskaz prihvatio, te su tom pravcu navodi žalbe tužilje neosnovani. Na osnovu ovako utvrđenog činjeničnog stanja, pravilno je prvostepeni sud postupio kada je odbio tužbeni zahtjev, a ovo kod činjenice da je D. V., koji je potpisao predmetni Ugovor i Potvrdu, član odbora direktora, kako to proizilazi iz izvoda iz CRPS-a Privrednog suda Podgorici, pa imajući u vidu odredbu čl. 29 Zakona o privrednim društvima kojom je predviđeno da objavljivanje imena članova odbora direktora, izvršnog direktora ili sekretara društva, koji su ovlašćeni da zastupaju društvo, obavezuje društvo i na to se mogu pozivati treća lica, ukoliko društvo ne dokaže da su treća lica znala ili mogla znati za nepravilnosti prilikom njihovog izbora, to je u konkretnom slučaju V. D., kao član odbora direktora ovlašćeno lice koje je zaključilo ugovor o kupoprodaji stana i izdalo Potvrdu, pa su kod toga, navodi žalbe tužioca, kao i drugotuženog u cjelosti neosnovani.
+
+III USTAVNE I KONVENCIJSKE ODREDBE
+
+Ustav Crne Gore:
+Član 8
+Zabranjena je svaka neposredna ili posredna diskriminacija, po bilo kom osnovu.
+Neće se smatrati diskriminacijom propisi i uvođenje posebnih mjera koji su usmjereni na stvaranje uslova za ostvarivanje nacionalne, rodne i ukupne ravnopravnosti i zaštite lica koja su po bilo kom osnovu u nejednakom položaju.
+Posebne mjere se mogu primjenjivati samo dok se ne ostvare ciljevi zbog kojih su preduzete.
+Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom’’.
+Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+“Član 6.
+Pravo na pravično suđenje
+1.Svako, tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim na osnovu zakona”.
+
+IV MJERODAVNO PRAVO
+
+Zakon o stečaju (,,Službeni list Crne Gore’’, br.1/11.)
+
+,,Član 122 st.1 i 2
+(1) Pravne poslove i druge pravne radnje zaključene, odnosno preduzete prije otvaranja stečajnog postupka, kojima se narušava ravnomjerno namirenje stečajnih povjerilaca ili oštećuju povjerioci, kao i pravne poslove i druge pravne radnje kojima se pojedini povjerioci stavljaju u povoljniji položaj, mogu pobijati stečajni upravnik, u ime stečajnog dužnika, i povjerioci, u skladu sa odredbama ovog zakona.
+(2) Propuštanje zaključenja pravnog posla, odnosno propuštanje preduzimanja radnje, u pogledu pobijanja, izjednačava se sa pravnim poslom, odnosno sa pravnom radnjom’’.
+
+V OCJENA USTAVNOG SUDA
+
+4. Polazeći od navoda u ustavnoj žalbi, osporenih presuda i mjerodavnih ustavnih i konvencijskih prava, Ustavni sud je razmatrao osporenu presudu, sa aspekta odredbi čl.8, 17, 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+5. Ustavni sud ukazuje da diskriminacija postoji ako rezultira različitim tretmanom pojedinaca u sličnim situacijama i ako taj tretman nema objektivnog ili razumnog opravdanja. Ustavni sud je ocijenio da su nadležni sudovi određeno i potpuno obrazložili kojim su se razlozima vodili pri donošenju osporenih presuda, pri čemu u sprovedenom postupku nijesu utvrđene činjenice ili okolnosti koje bi na bilo koji način upućivale na to da je podnosilac u postupku koji je prethodio ustavnosudskom postupku, bio diskriminisan po bilo kom ličnom svojstvu.
+
+6. Ustavnom odredbom iz člana 17 Ustava, jemči se zaštita od arbitrarnog odlučivanja sudova i drugih državnih organa koji vrše javna ovlašćenja, koja se, pored ostalog, zasnivana na načelu da nadležni ograni u istovjetnim slučajevima jednako odlučuju, odnosno da istovjetna činjenična i pravna stanja ne mogu imati bitno različit pravni ishod. Podnosilac ustavne žalbe je imao pravo na jednak pristup sudu i na jednaku zaštitu svojih prava pred nadležnim sudovima, a nije dokazana razlika u tretmanu koja bi bila diskriminatorska.
+
+7. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava, odnosno člana 6 stav 1 Konvencije, Ustavni sud je ocijenio da je postupak vođen na način propisan zakonom i pred zakonom ustanovljenim sudovima, a podnosiocu je omogućeno učešće u postupku, praćenje njegovog toka, predlaganje dokaza, preduzimanje zakonom dopuštenih procesnih radnji i ulaganje dozvoljenih pravnih ljekova.
+
+8. Kada je riječ o primjeni materijalnog prava od strane redovnih sudova, Ustavni sud podsjeća na praksu Evropskog suda, koji je u odluci Anđelković protiv Srbije, od 9. aprila 2013. godine, izrazio stav da Sud neće postavljati pitanje tumačenja domaćeg prava od strane domaćih sudova, osim u slučaju očigledne proizvoljnosti (vidi, mutatis mutandis, Adamsons protiv Letonije, broj 3669/03, stav 118., 24. jun 2008. godine), drugim riječima, kada uoči da je primjena prava od strane domaćih sudova u određenom slučaju bila očigledno pogrešna ili takva da su izvedeni proizvoljni zaključci i/ili uskraćivanja pravde (vidi, mutatis mutandis, Farbers i Harlanova protiv Litvanije (odluka), broj 57313/00, 6. septembar 2001. godine i mada u kontekstu člana 1 Protokola broj 1, Beyeler protiv Italije [VV], broj 33202/96, stav 108., ECHR 2000-I).
+
+9. Naime, u konkretnom slučaju, Vrhovni sud je potvrdio stav nižestepenih sudova koji su odbili zahtjev tužilje, nalazeći da se radi o pravno valjanim ugovorima, koje je u ime drugotuženog zaključio D.V. – član Odbora direktora koji je bio ovlašćen za zaključenje ugovora s pozivom na odredbu člana 29 Zakona o privrednim društvima koji se odnosi na pravne posljedice obaveza preuzetih od strane društva, te da se tim pravnim poslom ne narušava ravnomjerno namirenje stečajnih povjerilaca u smislu čl. 122 stav 2 Zakona o stečaju. Razloge za potvrdu navedenog stava sudova, Vrhovni sud zasniva na ocjeni da ugovor o kupoprodaji koji je zaključen od neovlašćenog lica može predstavljati valjan osnov zasnivanja prava i obaveza za zastupanog ukoliko ih isti naknadno odobri, saglasno čl. 88 stav 1 ZOO-a. Dakle saglasno citiranoj zakonskoj odredbi ugovor je naknadno odobren i osnažen i ne radi se o pravnom poslu kojim bi se narušavalo ravnopmjerno namirenje stečajnih povjerilaca, u smislu člana 122 stav 1 Zakona o stečaju.
+
+9.1. Ustavni sud ukazuje da nije nadležan da vrši provjeru utvrđenih činjenica i načina na koji su redovni sudovi protumačili pozitivno-pravne propise, osim ukoliko ti sudovi krše ustavna prava. To će biti slučaj kada odluka redovnog suda ne uključuje ili pogrešno primjenjuje ustavno pravo, kada je primjena pozitivno-pravnih propisa bila očigledno proizvoljna ili kada je došlo do povrede osnovnih procesnih prava i u drugim slučajevima.
+
+9.2. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 68). Princip pravičnog suđenja, pored ostalog zahtijeva da se sud pozove na određenu pravnu normu, jer pravna osnova presude ne smije da bude proizvoljna, tj. van konkretnog predmeta.
+
+9.3. Osporene presude, po ocjeni Ustavnog suda, zasnivaju se na zakonito sprovedenom postupku i na ustavnopravno prihvatljivom tumačenju i primjeni relevantnog materijalnog prava na činjenično stanje koje je utvrđeno u postupku pred sudovima i ne ostavljaju utisak proizvoljnosti u odlučivanju, već sadrže jasne i konzistentne razloge, kako u pogledu stavova, tako i u odnosu na primjenu relevantnih propisa što je u skladu sa jemstvom sadržanim u članu 32 Ustava i članu 6 stav 1 Evropske konvencije
+
+9.4. Kada je riječ o navodima žalbe, kojima se dovodi u pitanje pravo podnosioca na nepristrasan sud, Ustavni sud podsjeća da nepristrasnost suda podrazumijeva da sud i njegov sastav jamče dovoljno sigurnosti kojom isključuju svaku opravdanu sumnju u nepristrasnost suda. Postojanje nepristrasnosti, u smislu člana 6 stav 1 Evropske konvencije mora biti utvrđeno prema subjektivnom testu pri čemu se mora uzeti u obzir i lično uvjerenje i ponašanje konkretnog sudije, tj. da li je sudija imao neke lične predrasude ili pristrasnosti u tom predmetu. Isto tako, prema objektivnom testu treba utvrditi je li sam sud i njegov sastav nudio dovoljno jemstva kako bi se isključila svaka legitimna sumnja u pogledu njegove nepristrasnosti. U svakom pojedinačnom predmetu treba odlučiti je li odnos o kojemu se radi takve prirode i stepena da ukazuje na nedostatak nepristrasnosti kod suda. U konkretnom slučaju podnosilac ustavne žalbe nije naveo razloge za postojanje pristrasnosti suda, osim što se paušalno pozvao na isto.
+
+9.5. Na osnovu navedenih razloga Ustavni sud ocjenjuje da je postupak koji je prethodio ustavnosudskom postupku, sagledavajući ga kao jedinstvenu cjelinu, bio vođen na način kojim je podnositeljki ustavne žalbe bilo obezbijeđeno pravo na pravični postupak iz člana 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+Na osnovu izloženog, odlučeno je kao u izreci.
+
+U-III br. 489/17 Predsjednica Vijeća,
+26. maj 2021. godine Desanka Lopičić,s.r.
+P o d g o r i c a
+```
