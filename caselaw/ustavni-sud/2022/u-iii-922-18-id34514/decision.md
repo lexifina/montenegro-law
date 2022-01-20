@@ -1,0 +1,92 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2022-01-20
+date_basis: session
+filed: "2018-06-26"
+number: "U-III br.922/18"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.922/18, iddok 34514)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 34514
+---
+
+# U-III br.922/18 (2022-01-20)
+
+```
+Ustavni sud Crne Gore, u Prvom vijeću za meritorno odlučivanja o ustavnim žalbama, u sastavu: sudija Budimir Šćepanović, predsjednik Vijeća i sudije Milorad Gogić i Miodrag Iličković, članovi Vijeća, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava Crne Gore i člana 48. tačka 10. Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15.), na sjednici Vijeća od 20. januara 2022. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. M.V., V.V., V.K. D.M., B.R., A.V., N.P., D.B., N.Š., T.Đ., M.C., Z.R., P.K. i H.H., iz Podgorice, koje sve zastupa B.V., advokat iz Podgorice, podnijeli su blagovremenu i dozvoljenu ustavnu žalbu protiv presude Višeg suda u Podorici, Gž.br. 5720/17, od 27. aprila 2018. godine, zbog povrede prava iz odredaba čl. 19., 32. i 58. Ustava Crne Gore, člana 6. stav 1. Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda i člana 1. Protokola br. 1. uz Konvenciju.
+
+1.1. U ustavnoj žalbi je, u bitnom, navedeno: da su podnosioci lica zaposlena kod Ž.I.; da je Ž.I.u periodu od 1. januara 2011. godine, do 1. maja 2013. godine obračunavala i isplaćivala stratni dio zarade po koeficijentu složenosti od 90€, umjesto da je za obračun zarade koristila obračunsku vrijednost koeficijenta od 128€, koji je koristila prilikom obračuna osnovne zarade; da se startni dio zarade obračunavao po jednom, a osnovna zarada po drugom koeficijentu; da je odluka suda zasnovana isključivo na činjenici da tužena nije donijela odluku o utvrđivanju obračunske vrijednosti koeficijenta za strartni dio zarade; da je takvo obrazloženje neprihvatljivo i kontradiktorno; da je tužena, prije 2011. godine, podnosiocima obračunavala zaradu i startni dio zarade po koeficijentu od 128€; da je tužena bila dužna da taj koeficijent primijeni i na strartni dio zarade; da je tužena bila dužna da donese Odluku o utvrđivanju obračunske vrijednosti koeficijenta, a kako to nije uradila, tužioci su pretrpili štetu; da je tužena morala da primijeni sopstvenu Odluku o utvrđivanju najniže cijene rada iz 2008. godine, gdje se koristi koeficijent od 128€; da se bruto zarada obračunava sabiranjem startne i osnovne zarade i množenjem sa jednim obračunskim koeficijentom; da je tužena bila u privilegovanom položaju, jer je mogla da koristi različite obračune za zaradu i stratni dio zarade. Predložili su da Ustavni sud usvoji ustavnu žalbu, ukine osporavanu presudu i predmet vrati na ponovni postupak i odlučivanje.
+
+1.2. U postupku pokrenutom ustavnom žalbom, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava i čl. 68. i 75. Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI PREDMETA
+
+2. Podnosioci ustavne žalbe su tužioci u parničnom postupku, koji je prethodio ustavnosudskom. Predmet spora je zahtjev da se obaveže tužena („Ž.I. Crne Gore“ AD Podgorica) da tužiocima, za period od 1. januara 2011. godine do 1. maja 2013. godine, po osnovu naknade materijalne štete, isplati iznose precizirane izrekom prvostepene presude.
+
+2.1. Odlučujući o postavljenom tužbenom zahtjevu, prvostepni sud je isti usvoji na način bliže opisan u izreci Odluke, na osnovu odredaba čl. 78. Zakona o radu, Opšteg kolektivnog ugovora, a pozivajući se i na Sporazum o utvrđivanju najniže cijene rada za zaposlene kod tuženog br. 77 od 21. marta 2008. godine i Upustvo o načinu obračuna i plaćanja poreza i doprinosa na lična primanja po osnovu zaposlenja.
+
+2.2. Presudom drugostepenog suda preinačena je prvostepena presuda i odbijen je, kao neosnovan, tužbeni zahtjev tužilaca.
+
+2.2.1. U obrazloženju osporene presude, se ističe: (…) da je pravni pristup prvostepenog suda nepravilan i da je taj sud na utvrđeno činjenično stanje pogrešno primijenio materijalno pravo; da je Sud našao da se ne može ocjenjivati pravilnost obračuna startnog dijela zarade u smislu primjene Sporazuma o utvrđivanju obračunske vrijednosti koeficijenta i startnog dijela zarade u bruto iznosima i drugih propisa; da je obaveza iskazivanja zarada u bruto iznosu predviđena kolektivnim ugovorom i zakonskim propisima koji uređuju plaćanje poreza na dohodak fizičkih lica i doprinosa za obavezno socijalno osiguranje; da je, imajući u vidu da je posebnim sporazumom, koji se zaključuje u postupku pregovaranja potpisnika kolektivnog ugovora, obračunska vrijednost koeficijenta složenosti utvrđena u mjesečnom bruto iznosu od najmanje 90,00€, a strartni dio zarade u bruto iznosu, koji čini topli obrok i 1/12 regresa za korišćenje godišnjeg odmora, za polugodišnje periode 2011 i 2012. godine, utvrđen u procentima od obračunske vrijednosti koeficijenta, tuženi je startni dio zarade za zaposlene mogao obračunavati i isplaćivati primjenjujući obračunsku vrijednost koeficijenta predviđenu Sporazumom i na taj način nije manje isplaćivao startni dio zarade; da samim tim nije ostvaren zakonski osnov za isplatu traženih iznosa iz osnova naknade štete, kako su to zaključili nižestepeni sudovi; da tužena nije bila u obavezi da isplaćuje zaradu tužiocima u većem iznosu od isplaćenog, te da je tužbeni zahtjev neosnovan, proizilazi i iz presude Vrhovnog suda Crne Gore, Rev.br. 1133/17, od 24. novembra 2017. godine; da na drugačije zaključivanje ne utiče činjenica da je u periodu prije 1. januara 2011. godine tužena obračunavala i isplaćivala zaposlenima zaradu (startni dio zarade i zaradu) prema obračunskoj vrijednosti koeficijenta od 128,oo€ koji je dobijen iskazivanjem u bruto iznosu ranije utvrđenog neto iznosa najniže cijene rada od 78,00€ koju je tužena primjenjivala prilikom obračuna mjesečne zarade počev od februara 2008. godine. (…)
+
+III RELEVANTNE USTAVNE I KONVENCIJSKE NORME
+
+Mjerodavne odredbe Ustava:
+„Član 32.
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom.“
+
+Mjerodavne odredbe Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+„Član 6. stav 1.
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona. “
+
+IV MJERODAVNO PRAVO
+
+Sporazum o utvrđivanju obračunske vrijednosti koeficijenta i startnog dijela zarade u bruto iznosima (“Sl.list CG”, br.80/10):
+
+“Član 2.
+Minimalna zarada zaposlenog za standardni radni učinak i puno radno vrijeme za prosječno 176 časova u mjesecu ne može biti niža od 30% prosječne zarade u Crnoj Gori u prethodnom polugodištu.
+Zarada zaposlenog u bruto iznosu se utvrđuje po formuli:
+Zarada = Startni dio zarade + Koeficijent složenosti (uvećan za minuli rad) x Obračunska vrijednost koeficijenta.
+Član 3.
+Obračunska vrijednost koeficijenta u bruto iznosu se utvrđuje na mjesečnom nivou u iznosu od najmanje 90 eura.”
+
+V OCJENA USTAVNOG SUDA
+
+3. Imajući u vidu razloge navedene u ustavnoj žalbi i sadržaj prava koja se štite Ustavom i Evropskom konvencijom, Ustavni sud je razmatrao povredu prava iz odredaba člana 32. Ustava i člana 6 stav 1 Evropske konvencije.
+
+4. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije, Ustavni sud je ocijenio da je podnosiocima ustavne žalbe, u parničnom postupku, bilo obezbijeđeno pravično suđenje. Osporavanu presudu donio je sud ustanovljen Ustavom i zakonom, koji je postupao u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+
+4.1. Navodi podnosilaca o povredi prava na pravično suđenje odnose se na primijenjeno materijalno pravo.
+
+4.2. U postupku povodom ustavne žalbe, Ustavni sud nije žalbeni sud u odnosu na sudove čije se odluke osporavaju, već sud koji utvrđuje da li je u postupku odlučivanja o ustavnim pravima i obavezama, došlo do nedopuštene povrede osnovnih sloboda i prava. Međutim, kako i pogrešna primena materijalnog prava, može dovesti do povrede prava na pravično suđenje, to je u određenim situacijama, koje prvenstveno zavise od ustavnopravnih razloga navedenih u ustavnoj žalbi, Ustavni sud ovlašćen da cijeni da li je sa stanovišta primene materijalnog prava povređeno pravo na pravično suđenje.
+
+4.3. Evropski sud za ljudska prava je u presudi Anđelković protiv Srbije, od 9. aprila 2013. godine, izrazio stav da zadatak Suda nije da preuzima ulogu domaćih sudova. Prvenstveno je na domaćim vlastima, posebno sudovima, da riješe probleme tumačenja domaćeg zakonodavstva (vidi, među mnogim autoritetima, Brualla Gomez de la Torre protiv Španije, 19, decembar 1997. godine, stav 31., Izveštaji o presudama i odlukama 1997 Vlll). U tom slučaju, Sud neće postavljati pitanje tumačenja domaćeg prava od strane domaćih sudova, osim u slučaju očigledne proizvoljnosti (vidi, mutatis mutandis, Adamsons protiv Letonije, broj 3669i03, stav 118,, 24, jun 2008. godine), drugim riječima, kada uoči da je primjena prava od strane domaćih sudova u određenom slučaju bila očigledno pogrešna ili takva da su izvedeni proizvoljni zaključci ili uskraćena pravda (vidi, mutatis mutandis, Farbers i Harlanova protiv Litvanije (odluka), broj 57313l00, 6. septembar 2001. godine, i, mada u kontekstu člana 1, Protokola broj 1, Beyeler protiv Italije (VV], broj 33202I96, stav 108„ECHR 20OO-I).
+
+4.4. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 68). Princip pravičnog suđenja, takođe zahtijeva da se sud pozove na određenu pravnu normu, jer pravna osnova presude ne smije da bude proizvoljna tj. van konkretnog predmeta.
+
+4.5. U postupku, koji je prethodio ustavnosudskom, utvrđeno je da je tuženi isplaćivao zaradu podnosiocima, primjenjujući obračunsku vrijednost koeficijenta od 90€, koja vrijednost je, kao minimalna, propisana i članom 3. Sporazuma o utvrđivanju obračunske vrijednosti koeficijenta i startnog dijela zarade u bruto iznosima, te da tuženi, na taj način nije manje isplaćivao starni dio zarade. Dakle, da tužena nije bila u obavezi da isplaćuje zaradu tužiocima u većem iznosu od isplaćenog, te da je tužbeni zahtjev neosnovan, proizilazi i iz presude Vrhovnog suda Crne Gore, Rev.br. 1133/17, od 24. novembra 2017. godine.
+
+4.6. Viši sud je u osporavanoj presudi, iscrpno i detaljno analizirao sve navode koje su podnosioci istakli, uključujući i sva pitanja koja su ponovljena u ustavnoj žalbi. Pravni stavovi navedeni u osporavanoj presudi zasnivaju se na ustavnopravno prihvatljivom tumačenju materijalnog prava, u skladu sa zahtjevima iz odredaba člana 32. Ustava i člana 6. stav 1. Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda. Obrazloženje osporavane presude, po ocjeni Ustavnog suda, ne ukazuje na bilo kakvu proizvoljnost u odlučivanju i arbitrernost u tumačenju primijenjenih normi.
+
+4.7. U odnosu na navode žalbe da je tuženi, s obzirom da nije donosio Odluku obračunskoj vrijednosti koeficijenta, bio u obavezi da primjenjuje obračunsku vrijednost koeficijenta u iznosu od 128€, a koju obračunsku vrijednost je primjenjivao prije spornog perioda, Ustavni sud naglašava da je tužena bila u obavezi da donese odluku o obračunskoj vrijednosti koeficijenta nakon donošenja Sporazuma o utvrđivanju obračunske vrijednosti koeficijenta i startnog dijela zarade u bruto iznosima. Činjenica je da to nije učinjeno, ali se tuženi, i dalje, kretao u zakonskim okvirima i primijenjivao minimalno utvrđenu vrijednost koeficijenta. Isplata veće obračunske vrijednosti koeficijenta, bez donošenja odluke, nije bila obaveza tuženog, dok god je isti poštovao zakonsku regulativu, pa nije ni pričinio štetu tužiocima, o čemu su sudovi, u osporavanim odlukama, dali ustavnopravno prihvatljive razloge.
+
+4.8. Stoga, sagledavajući postupak koji je prethodio ustavnosudskom postupku, kao jedinstvenu cjelinu, Ustavni sud ocjenjuje da je isti vođen na način kojim je podnosiocima ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje iz odredaba člana 32. Ustava i člana 6. stav 1. Evropske konvencije.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+U-III br. 922/18 Predsjednik Vijeća,
+20. januar 2022. godine Budimir Šćepanović,s.r.
+P o d g o r i c a
+```
