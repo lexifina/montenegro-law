@@ -1,0 +1,121 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2022-02-22
+date_basis: session
+filed: "2018-02-20"
+number: "U-III br.190/18"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.190/18, iddok 33044)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 33044
+---
+
+# U-III br.190/18 (2022-02-22)
+
+```
+Ustavni sud Crne Gore, u Trećem vijeću za meritorno odlučivanje o ustavnim žalbama, u sastavu: sudija – Desanka Lopičić, predsjednica Vijeća i sudije - Milorad Gogić i Budimir Šćepanović, članovi Vijeća, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore i člana 48 tačka 10 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15), na sjednici Vijeća od 22. februara 2022. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. R., R.1, A., A.1 i A.2. P., S. M., I. R. i I. B., svi iz G., koje zastupa M. K., advokat iz R., podnijeli su blagovremenu i dozvoljenu ustavnu žalbu protiv presuda Vrhovnog suda Crne Gore, Rev.br.684/17, od 9.novembra 2017.godine, Višeg suda u Bijelom Polju, Gž.br.419/16, od 24.marta 2016.godine i Osnovnog suda u Plavu, P.br.484/14, od 30.oktobra 2015.godine, rješenja Višeg suda u Bijelom Polju, Gž.br.386/17, od 11.aprila 2017.godine i Osnovnog suda u Plavu, P.br.230/16, od 16.maja 2016.godine, zbog povrede prava iz čl. 8, čl.9, čl.19 i čl. 32 Ustava Crne Gore i čl. 6 st.1 i čl.14 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda.
+
+1.1. U ustavnoj žalbi je, u suštini, navedeno: da iz spisa predmeta i pobijanih odluka proizilazi da sudovi nijesu omogućili podnosiocima da predstave konkretan događaj na bazi svih prezentiranih dokaza, već su suprotno izvedenim dokazima pogrešno utvrdili činjenično stanje na njihovu štetu; da u uvodu prvostepene presude nije označena vrijednost predmeta spora, bez obzira što ista premašuje novčani iznos od 130.000,00 eura, na koje navode se nije osvrnuo drugostepeni sud, što je dovelo do povrede odredbi čl.31, 37 i 347 Zakona o parničnom postupku; da nadalje, u uvodu pobijane prvostepene presude nijesu navedena imena punomoćnika stranaka, kao i da je izreka prvostepene presude nerazumljiva zato što nije precizirana stavovima; da je od strane prvostepenog suda naknada troškova postupka tretirana pojom „nadoknada“, pri čemu se drugostepeni i revizioni sud nijesu obazirali na ove navode; da je prvostepeni sud prilikom primjene odredbe člana 172 nije precizirao o kojem se zakonu radi, koje žalbene navode su zanemarili drugostepeni i revizioni sud; da se bez obzira što je u tužbi potraživanje podnosilaca zasnovano na odredbi člana 148 stav 2 Zakona o obligacionim odnosima, sudovi se u osporenim presudama uopšte ne bave ovom materijalnopravnom odredbom, obzirom da je brojnim dokazima potvrđena činjenica da okno lifta u izgradnjji nije bilo obezbijeđeno na bilo koji način, osim prislonjenim plotom vrata; da su povodom ovih okolnosti, sudovi bili dužni da nalože izvođenje dokaza vještačenjem po vještaku zaštite na radu; da su sudovi ignorisali neprimjenu odredbe člana 167 Zakona o obligacionim odnosima, jer se radi o pravom primjeru odgovornosti po osnovu opasne stvari ili opasne djelatnosti; da prvostepeni sud nije uopšte obrazložio ni minimum od izvedenih dokaza, kao i da je grubo prekršio odredbu člana 208 st.1 i 2 Zakona o obligacionim odnosima; da je podnosiocima prekršeno pravo na upotrebu svog jezika, jer ih Sud kao stranke u postupku nije pitao kojim će se jezikom služiti tokom postupka; da bi i pod pretpostavkom da je pok. B. izvršila samoubistvo, i u tom slučaju bi tužbeni zahjtev bio osnovan; da u pogledu troškova parničnog postupka, nije poznata konačna odluka revizionog suda, jer se u odluci tog Suda ne pominju isti. Predložili su da Ustavni sud usvoji ustavnu žalbu, ukine osporavane odluke i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava i čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI PREDMETA
+
+3. Uvidom u dostavljene pojedinačne akte i drugu dokumentaciju, Ustavni sud je utvrdio sledeće činjenice i okolnosti od značaja za odlučivanje o ovom ustavnosudskom predmetu:
+
+3.1. Predmet postupka koji je prethodio ustavnosudskom predstavljao je tužbeni zahtjev tužilaca (podnosilaca) da se tuženi obavežu da im solidarno na ime naknade nematerijalne štete usljed smrti pok. S.P., po osnovu pretrpljenih duševnih bolova isplate pojedinačno svakom tužiocu iznos od po 15.500,00 eura, sa zakonskom kamatom od dana presuđenja do konačne isplate, na ime naknade materijalne štete po osnovu troškova sahrane pok. S.P., na ime nabavke nadgrobnog spomenika, novčani iznos od 855,47 eura i na ime troškova sahrane pok. S.P. novčani iznos od 1.947,82 eura, sa zakonskom kamatom od dana presuđenja do konačne isplate.
+
+3.2. Presudom prvostepenog suda, u dijelu izreke pod stavom I tužbeni zahtjev tužilaca (podnosilaca), odbijen je, kao neosnovan, dok su u dijelu izreke pod stavom II obavezani tužioci da tuženima I i IV reda, solidarno nadoknade troškove parničnog postupka u iznosu od 22.400,00 eura.
+
+3.3. Presudom drugostepenog suda u dijelu izreke pod stavom I, žalba tužilaca (podnosilaca) odbijena je, kao neosnovana i potvrđena prvostepena presuda u dijelu izreke pod stavom I kojim je odlučeno o glavnoj stvari,
+u dijelu izreke pod stavom II ukinuta je prvostepena presuda u dijelu izreke pod stavom II, kojim je odlučeno o troškovima postupka i predmet vraćena prvostepenom sudu na ponovno odlučivanje.
+3.4. Rješenjem prvostepenog suda P.br.716/16, od 6.decembra 2016.godine, obavezani su tužioci (podnosioci) da tuženima I i IV reda, solidarno nadoknade troškove parničnog postupka u iznosu od 6.997,50 eura.
+
+3.5. Rješenjem drugostepenog suda Gž.br.386/17, od 11.aprila 2017.godine, preinačeno je rješenje o troškovima prvostepenog suda, tako što su obavezani tužioci (podnosioci) da tuženima I i IV reda, solidarno nadoknade troškove parničnog postupka u iznosu od 6.187,50 eura.
+
+3.5.1. U obrazloženju rješenja je, u suštini, navedeno: da po ocjeni ovog Suda, prvostepeni sud nije pravilno postupio kada je navedenim tuženima dosudio troškove na ime prevoza na relaciji Bijelo Polje – Plav i troškove odsustva iz kancelarije, sa razloga što se ne radi o troškovima potrebnim za vođenje spora, zbog čega je odluku prvostepenog suda valjalo preinačiti i tuženima I i IV reda dosuditi troškove postupka u iznosu od 6.187,50 eura, u skladu sa odredbom čl.152, 153 i 161 Zakona o parničnom postupku; da se troškovi postupka odnose na sastav odgovora na tužbu od strane punomoćnika, u iznosu od 825,00 eura, zastupanje punomoćnika – advokata na šest održanih ročišta, u iznosu od po 825,00 eura i na jednom odloženom ročištu u iznosu od 412,50 eura, u skladu sa tarifnim brojem 11 Advokatske tarife.
+
+3.6. Pobijanom presudom Vrhovnog suda Crne Gore, u dijelu izreke pod stavom I, revizija tužilaca (podnosilaca) odbijena je, kao neosnovana, dok je u dijelu izreke pod stavom II, odlučeno da svaka stranka snosi svoje troškove revizijskog postupka.
+
+3.6.1. U obrazloženju presude je, u suštini, navedeno: da je po razmatranju spisa predmeta ovaj Sud ispitao pobijanu presudu, u smislu odredbe člana 401. Zakona o parničnom postupku, pa je našao da je revizija neosnovana; da kako je postupak u kojem je donijeta drugostepena presuda protiv koje su tužioci (podnosioci) izjavili reviziju pokrenut prije početka primjene Zakona o izmjenama i dopunama Zakona o parničnom postupku (tužba podnijeta 4.aprila 2014. godine), nesumnjivo je da je revizija tužilaca dozvoljena, shodno odredbi člana 397. stav 2. Zakona o parničnom postupku, jer vrijednost predmeta spora pobijanog dijela pravosnažne presude prelazi mjerodavnu vrijednost za ocjenu dozvoljenosti revizije (10.000,00 eura); da se neosnovano osporavaju nižestepene presude zbog pogrešne primjene materijalnog prava;
+Da je u postupku koji je prethodio donošenju pobijane presude utvrđeno da je u noći 23.januara 2011. godine, pravna prethodnica tužilaca S.P., koja je bila stacionirana na internom odjeljenju D. z. u P. - tuženog II reda, smrtno stradala padom u otvor za lift čija je izgradnja bila u toku; da su tužioci odgovornost tuženog I reda zasnivali na krivici jer je kao vlasnik i direktor tuženog II reda - privrednog društva koje je bilo izvođač radova propustio da preduzme potrebne mjere prilikom izgradnje lifta, odgovornost tuženog II reda u činjenici da se opasna stvar nalazila u okviru te zdravstvene ustanove zbog čega je postojala obaveza preduzimanja aktivnosti u pravcu upozorenja izvođača na propuste prilikom izvođenja radova; da su odgovornost tužene III reda tužioci zasnovali na činjenici da kao investitor odgovara zajedno sa izvođačem za štete nastale u izvođenju radova, a da je tužena VI reda, osim izdavanja odgovarajućih dozvola, bila dužna da prati tok izgradnje lifta kao opasne stvari; da je utvrđeno da je protiv tuženog I reda, vođen krivični postupak zbog izvršenja krivičnog djela teško djelo protiv opšte sigurnosti iz odredbe člana 338. stav 4. u vezi sa odredbom člana 329. stav 3. u vezi sa odredbom st.2 i 1. Krivičnog zakonika Crne Gore; da je presudom Višeg suda u Bijelom Polju, Kž.br.604/14 od 2.februara 2015. godine preinačena presuda Osnovnog suda u Plavu, K.br.29/2013 od 12.decembra 2013. godine, na način što je okrivljeni oslobođen od optužbe zbog krivičnog djela izazivanja opasnosti neobezbjeđenjem mjera zaštite na radu iz odredbe člana 329. stav 3. u vezi sa odredbom stava 2. Krivičnog zakonika Crne Gore, koja presuda je potvrđena presudom Vrhovnog suda Crne Gore, Kž I br.7/15 od 16.juna 2015. godine; da je nadalje, izvedenim dokazima u postupku, posebno iskazima svjedoka, utvrđeno da je pok. P.S. znala raspored prostorija u stacionaru i za izgradnju lifta i postojanje otvora okna lifta, jer je i ranije bila hospitalizovana u stacionaru, kao i da nije imala potrebe da se kreće u pravcu u kojem se otvor nalazio, te posebno cijeneći usaglašene nalaze i mišljenje vještaka sudske medicine D. Č. i N. R., koji su dati u krivičnom postupku protiv tuženog I redas, a iz kojih proizilazi da je smrt pok. P. S. nastupila kao posljedica samoubilačke volje, a ne kao posljedica nesrećnog slučaja, prvostepeni sud je odbio tužbeni zahtjev kao neosnovan; da su kod ovakvog stanja stvari, nižestepeni sudovi pravilno primijenili materijalno pravo kada su odbili postavljeni tužbeni zahtjev; da je u nalazu i mišljenju vještaka prof.dr.sc.med. D. Č , datom u krivičnom postupku koji je vođen protiv tuženog I reda, navedeno da se mišljenje da je smrt pok. P.S. samoubilačkog karaktera zasniva na osnovu rasporeda povreda kod iste, te da ukoliko se o radi o padu koji je rezultat nesrećnog slučaja gdje ne postoji namjera raspored povreda je bitno drugačiji, da su u konkretnom slučaju vrata koja su štitila otvor za lift bila poprečno, odnosno koso postavljena, dimenzija 2x0,80 m, dok je pok. S. bila visoka oko 155 cm, te da je i to još jedna činjenica koja bi ukazivala da se nenamjerno ne bi moglo pasti preko ovih vrata, već je mišljenja da je to bilo namjerno, i da je režnjevita rana u predjelu glave u čijoj se visini nalaze višestruki prelomi lobanje nastala direktnim kontaktom glave u tvrdu neravnu podlogu, te da isključuje mogućnost da su ovakvi prelomi lobanje i rana razderina, kao i lokalizacija preloma lobanje mogli nastati padom sa sopstvene visine na tvrdu podlogu; da je prema zapisniku o uviđaju sačinjenom kritičnog dana na licu mjesta utvrđeno da je otvor koji je planiran za lift i improvizovano obezbijeđen postavljanjem pod kosinom sobnih vrata dimenzija 2x0,80 m i da na drugi način nije obezbijeđen, da su zatečena uključena svjetla i vidljivost dobra; da imajući u vidu činjenično utvrđenje u ovom sporu, i ovaj Sud nalazi da ne postoji odgovornost tuženih za naknadu tražene štete za pretrpljene duševne bolove zbog smrti bliskog lica za tužioce, jer su pravilnom primjenom materijalnog prava iz odredbe člana 168. Zakona o obligacionim odnosima, nižestepeni sudovi pravilno zaključili da šteta nije nastala u vezi sa opasnom stvari, odnosno opasnom djelatnošću, zbog čega se imalac opasne stvari oslobađa odgovornosti saglasno odredbi člana 172. istog propisa; da je u konkretnom slučaju, odgovornost tuženog I reda otklonjena s ozbirom da je u krivičnom postupku optužba protiv istog odbijena, a parnični sud je vezan oslobađajućom presudom donijetom u krivičnom postupku; da se otvor za izgradnju lifta svakako karakteriše kao opasna stvar, međutim, izvođač radova – tuženi IV reda se, i pored propusta pri izvođenju radova, oslobađa odgovornosti pri činjenici da je uzrok smrti pok. S. isključivo u njenim radnjama - samoubilačkoj volji, te dejstvo i posledice tih radnji nijesu se mogle predvidjeti, niti spriječiti; da su u pogledu odgovornosti tuženih II, III, V i VI reda, nižestepeni sudovi pravilno zaključili da njihove radnje, odnosno eventualna propuštanja ne mogu biti u uročno posledičnoj vezi sa smrću pok. S.;
+Da su bez značaja navodi tužilaca kojima se ističe da se iz otpravka prvostepene presude ne može vidjeti da li je sud upoznao stranke kojim jezikom će se u postupku služiti; da će u zapisniku sud zabilježiti da je data pouka strankama o njihovom pravu da postupak pred sudom prate na svom jeziku posredstvom tumača u smislu odredbe člana 7 stav 2 Zakona o parničnom postupku, ali ova zabilježba podrazumijeva prethodni zahtjev stranke da im se obezbijedi prevođenje na njihov jezik onoga što se na ročištu iznosi, odnosno da obavijeste sud da ne razumiju jezik na koji se postupak vodi, odnosno da žele da upotrebljavaju svoj jezik; da je u konkretnom slučaju očigledno izostao takav zahtjev tužilaca, pa izostanak pouke o ovom pravu na zapisniku sa održanog pripremnog ročišta ne predstavlja povredu postupka iz odredbe člana 367. stav 1 Zakona o parničnom postupku, koja je uticala ili je mogla uticati na zakonitost prvostepene presude.
+
+III RELEVANTNE USTAVNE I KONVENCIJSKE NORME
+
+4. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe sljedećih propisa:
+
+Ustava Crne Gore:
+
+»Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom.«
+
+Evropske Konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+
+»Član 6 stav 1
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona.«
+
+IV MJERODAVNO PRAVO
+
+Zakona o obligacionim odnosima (»Službeni list Crne Gore«, br.47/08 i 4/11):
+
+»Član 168
+Šteta nastala u vezi sa opasnom stvari, odnosno opasnom djelatnošću smatra se da potiče od te stvari, odnosno djelatnosti, izuzev ako se dokaže da one nijesu bile uzrok štete.
+Član 172
+Imalac se oslobađa odgovornosti ako dokaže da šteta potiče od nekog uzroka koji se nalazio van stvari, a čije se dejstvo nije moglo predvidjeti, ni izbjeći ili otkloniti.
+Imalac stvari oslobađa se odgovornosti i ako dokaže da je šteta nastala isključivo radnjom oštećenika ili trećeg lica, koju on nije mogao predvidjeti i čije posljedice nije mogao izbjeći ili otkloniti.
+Imalac se oslobađa odgovornosti djelimično, ako je oštećenik djelimično doprinio nastanku štete.
+Ako je nastanku štete djelimično doprinijelo treće lice, ono odgovara oštećeniku solidarno sa imaocem stvari, a dužno je snositi naknadu srazmjerno težini svoje krivice.
+Lice kojim se imalac poslužio pri upotrebi stvari ne smatra se trećim licem.
+Član 200 stav 1
+Ko prouzrokuje nečiju smrt dužan je da naknadi uobičajene troškove njegove sahrane.
+Član 208 stav 1
+U slučaju smrti nekog lica, sud može dosuditi članovima njegove uže porodice (bračni drug, djeca i roditelji) pravičnu novčanu naknadu za njihove duševne bolove.«
+
+Zakona o parničnom postupku (»Službeni list Republike Crne Gore«, br.22/04 i 28/05 i »Službeni list Crne Gore«,br. 47/15):
+
+»Član 7
+Parnični postupak vodi se na jeziku koji je u službenoj upotrebi u sudu.
+Stranke i drugi učesnici u postupku koji ne razumiju ili ne govore jezik koji je u službenoj upotrebi u sudu imaju pravo da se služe svojim jezikom ili jezikom koji razumiju.«
+
+V. OCJENA USTAVNOG SUDA
+
+5. Ustavni sud je, polazeći od razloga navedenih u žalbi i sadržine prava koja se štite Ustavom i Konvencijom analizirao osporene odluke sa aspekta odredaba člana 32 Ustava i člana 6 stav 1 Evropske konvencije.
+
+6. Ocjenjujući razloge ustavne žalbe sa aspekta odredbe člana 32 Ustava i člana 6 stav 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda, Ustavni sud je ocijenio da je podnosiocima žalbe u postupku koji je prethodio ustavnosudskom bilo obezbijeđeno pravično suđenje. Osporene odluke donijeli su sudovi ustanovljeni Ustavom i zakonom, koji su postupali u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+6.1. Podnosioci ustavne žalbe povredu prava na pravično suđenje zasnivaju na problematici činjeničnog utvrđenja i primjeni materijalnog i procesnog prava.
+
+6.2. U pogledu navoda podnosilaca u odnosu na ocjenu dokaza, Ustavni sud ukazuje da prema praksi Evropskog suda, zadatak tog suda nije da preispituje zaključke redovnih sudova u pogledu činjeničnog stanja i materijalnog prava (Evropski sud, Pronina protiv Ukrajine – aplikacija br.63566/00, od 18. juna 2006. godine), niti da supstituiše redovne sudove u procjeni činjenica i dokaza, već je zadatak upravo redovnih sudova da ocijene činjenice i dokaze koje su izveli (vidi, Evropski sud, Thomas protiv Ujedinjenog Kraljevstva, presuda od 10. maja 2005. godine, br.19354/ 02). Pri tome, Ustavni sud podsjeća da redovni sudovi imaju određenu diskrecionu ocjenu u vezi sa tim koje će argumente i dokaze prihvatiti u određenom predmetu, ali istovremeno imaju obavezu da obrazlože svoju odluku tako što će navesti jasne i razumljive razloge na kojima su tu odluku zasnovali (Evropski sud za ljudska prava, Suominen protiv Finske broj 37801, presuda od 1.jula 2003).
+
+6.2.1. U vezi sa navodima žalbe o primjeni materijalnog prava, Ustavni sud konzistentno ukazuje da nije nadležan da vrši provjeru načina na koji su sudovi protumačili pozitivnopravne propise, osim ukoliko se odlukama suda krše ustavna prava. To će biti slučaj kada odluka suda ne uključuje ili pogrešno primjenjuje ustavno pravo, kad je primjena pozitivnopravnih propisa bila očigledno proizvoljna ili kada je došlo do povrede osnovnih procesnih prava, kao što su pravo na pravičan postupak, pravo na pristup sudu, pravo na djelotvoran pravni lijek i u drugim slučajevima.
+
+6.3. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988.godine, serija A, broj 146, stav 68). Pravo na pravični postupak obavezuje sud da predoči razloge presude koji strankama omogućavaju da djelotvorno koriste raspoložive pravne ljekove. Princip pravičnog suđenja, takođe zahtijeva da se sud pozove na određenu pravnu normu. Pravna osnova presude ne smije da bude proizvoljna, tj. van konkretnog predmeta.
+
+6.4. Odredbom člana 168 Zakona o obligacionim odnosima propisano je da se smatra da šteta nastala u vezi sa opasnom stvari, odnosno opasnom djelatnošću potiče od te stvari, odnosno djelatnosti, izuzev ako se dokaže da one nijesu bile uzrok štete, dok je odredbom člana 172 istog propisa predviđeno u kojim slučajevima se imalac opasne stvari oslobađa od odgovornosti, pored ostalog i ako dokaže da je šteta nastala isključivo radnjom oštećenika ili trećeg lica, koju on nije mogao predvidjeti i čije posljedice nije mogao izbjeći ili otkloniti. Odredbom člana 200 istog zakona predviđeno je da ko prouzrokuje nečiju smrt dužan je da nadoknadi uobičajene troškove njegove sahrane, dok je odredbom člana 208 stav 1 ovog zakona propisano da u slučaju smrti nekog lica sud može dosuditi članovima njegove porodice pravičnu naknadu za njihove duševne bolove. Odredbom člana 7 stav 2 Zakona o parničnom postupku predviđeno je da stranke i drugi učesnici u postupku koji ne razumiju ili ne govore jezik koji je u službenoj upotrebi u sudu imaju pravo da se služe svojim jezikom ili jezikom koji razumiju.
+
+6.5. U postupku koji je prethodio ustavnosudskom, Vrhovni sud je prihvatio stav nižestepenih sudova da nijesu ispunjeni uslovi za postojanje odštetne odgovornosti na strani tuženih zbog smrti bliskog lica – pravne prethodnice podnosilaca u smislu odredbi člana 200 stav 1 i člana 208 stav 1 Zakona o obligacionim odnosima. Ovakav zaključak sudovi su formirali polazeći od činjeničnog utvrđenja da predmetni vid štete nije nastao u vezi sa opasnom stvari, odnosno opasnom djelatnošću, već se isti ogleda isključivo u radnjama pravne prethodnice podnosilaca u kojima je ispoljena samoubilačka volja, pa se njihove posljedice nijesu mogle izbjeći ili otkloniti. Obzirom da je tuženi I reda u krivičnom postupku pravosnažno oslobođen odgovornosti za izvršenje krivičnog djela stavljenog mu na teret i vezanosti suda u građanskom postupku oslobađajućom presudom u krivičnom postupku, proizilazi da na strani tuženog I reda, kao odgovornog lica kod tuženog IV reda – privrednog društva koje je bilo izvođač radova prilikom izgranje predmetnog lifta, nema odgovornosti za predmetnu štetu. Kada su u pitanju tuženi II, III, V i VI reda, sudovi su izrazili stav da se njihove radnje ne mogu dovesti u uzročnu vezu sa kritičnim događajem, zbog čega je i u odnosu na njih odbijen tužbeni zahtjev.
+
+6.5.1. Sledstveno prednjem, Ustavni sud ocjenjuje da su stavovi Vrhovnog suda rezultat ustavnopravno prihvatljive primijene mjerodavnih zakonskih odredaba –Zakona o obligacionim odnosima i Zakona o parničnom postupku, te da ne postoji proizvoljnost ili arbitrarnost u primjeni i tumačenju mjerodavnog prava, na činjenično stanje koje je utvrđeno u parničnom postupku, što osporene presude čini saglasnim sa zahtjevima iz člana 32. Ustava i člana 6.stav 1. Evropske konvencije. Osporene presude, po ocjeni Ustavnog suda, sadrže jasne i konzistentne razloge, kako u pogledu stavova, tako i u odnosu na primjenu propisa koji su važili u vrijeme njenog donošenja.
+
+6.6.Kada su u pitanju navodi podnosilaca koji se tiču prava na upotrebu svog jezika, s obzirom da je postupak u kojem su donijete osporene presude vođen na crnogorskom jeziku kao službenom jeziku u Crnoj Gori, a da podnosioci tokom postupka nijesu istakli zahtjev da im se omogući prevođenje na njihov maternji jezik, niti da im se obezbijedi sudski tumač, kao i da su imali kvalifikovanog punomoćnika – advokata, u takvoj situaciji nije došlo do povrede njihovog prava na upotrebu svog jezika.
+
+6.7.Osporavajući razlozi istaknuti u ustavnoj žalbi koji se odnose na neoznačavnje vrijednosti predmeta spora i razloga koji se tiču sadržine uvoda prvostepene presude, iscrpljuju se u ponavljanju razloga kojima su se već bavili drugostrepeni i revizioni sud, koji su u svojim odlukama dali dovoljne, jasne i ustavnopravno prihvatljive razloge, koji ne daju povod za sumnju da je bilo proizvoljnosti i arbitrernosti u predmetnom parničnom postupku. Takođe, nijesu osnovani navodi podnosioca koji se odnose na troškove postupka pred revizionim sudom, obzirom da se revizioni sud prilikom donošenja odluke o troškovima u toj fazi postupka, upravo rukovodio ishodom odluke po reviziji, zbog čega je ustanopravno prihvatljiv stav da svaka stranka snosi svoje troškove tog postupka.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+U-III br. 190/18 Predsjednica Vijeća,
+22. februar 2022. godine Desanka Lopičić,s.r.
+P o d g o r i c a
+```
