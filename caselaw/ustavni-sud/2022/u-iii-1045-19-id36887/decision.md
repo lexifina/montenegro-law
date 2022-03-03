@@ -1,0 +1,107 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2022-03-03
+date_basis: session
+filed: "2019-04-24"
+number: "U-III br.1045/19"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.1045/19, iddok 36887)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 36887
+---
+
+# U-III br.1045/19 (2022-03-03)
+
+```
+Ustavni sud Crne Gore, u Prvom vijeću za meritorno odlučivanje o ustavnim žalbama, u sastavu: sudija Budimir Šćepanović, predsjednik Vijeća i sudije Milorad Gogić i Miodrag Iličković, članovi Vijeća, na osnovu odredaba člana 149. stav 1. tačka 3. Ustava Crne Gore i člana 48. tačka 10. Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15.), na sjednici Vijeća od 3. marta 2022. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. IP “O.“ AD C., koga zastupa J.B.N., advokatica iz P., podnijelo je blagovremenu i dozvoljenu ustavnu žalbu protiv presude Vrhovnog suda Crne Gore, Rev. IP br. 5/19, od 6. februara 2019. godine, Apelacionog suda Crne Gore, Pž.br. 488/18, od 20. septembra 2018. godine i Privrednog suda Crne Gore, P.br. 778/16, od 14. oktobra 2016.godine, zbog povrede prava iz odredaba čl. 19., 32. i čl. 58.st.1. Ustava Crne Gore, čl. 6. Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda kao i čl. 1. Protokola br.1 uz Konvenciju.
+
+1.1. U ustavnoj žalbi je, u suštini, navedeno: da su sudovi usvajanjem tužbenog zahtjeva povrijedili pravo svojine podnosioca ustavne žalbe, koje pravo podnosilac crpi kao imalac autorsko-pravnih ovlaćenja za izdavanje naslova “A.” i “M.i”, po osnovu punovažnih izdavačkih ugovora; da je u odgovoru na tužbu podnosilac istakao prigovor nepostojanja pravnog interesa za podnošenje tužbe za utvrđenje, pozivajući se na presudu Višeg suda u P., P.br. 4/97, od 20. maja 2005. godine; da je podnosilac ustavne žalbe izdavačka kuća koja ima punovažne pravne osnove - ugovore za objavljivanje navedenih naslova, zaključene sa nosiocima autorskog priređivačkog prava, pok. R. D. i njegovim pravnim sljedbenikom; da prvostepeni sud citira mjerodavni Zakon o autorskom pravu, ali ga pogrešno primjenjuje; da je nevjerovatno da sud u dvije rečenice daje potpuno drugo tumačenje autorskog prava i da sud nije mogao upoređivati dvije knjige niti je mogao konstatovati da se radi o priređivaču pete knjige “…..”, s obzirom na to da su istu priredila dva autora; da, shodno važaćim propisima, jedna autorsko - priređivačka kuća ne može zabraniti, niti osporavati pravo objavljivanja trećim licima iz prostog razloga što nema legitimaciju za to; da sudovi nijesu mogli utvrditi da je pok. R. Đ. stvorio novu intelektualnu tvorevinu, kao priređivač knjige ”D.” i pružiti tužiocu pravnu zaštitu po tom osnovu, sa prostog razloga što je neovlašćeno koristio tuđu intelektualnu duhovnu tvorevinu, koja ima autorsko pravnu zaštitu, te da je očigledno da je došlo do prozvoljnosti, odnosno nezakonitosti, kako u pogledu utvrđivanja činjeničnog stanja, tako i kod primjene materijalnog prava. U konačnom je predložio da Ustavni sud usvoji ustavnu žalbu, ukine osporavane presude i predmet vrati na ponovni postupak i odlučivanje.
+
+2. U postupku pokrenutom ustavnom žalbom, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava i čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI SLUČAJA
+
+3. Podnosilac ustavne žalbe je tuženi u postupku pred redovnim sudovima.
+
+3.1. Predmet spora, u postupku koji je prethodio ustavnosudskom, je tužbeni zahtjev tužioca kojim je traženo da se utvrdi da je isti imao pravo da objavi knjigu „D.“ N. I P., koju je tužilac izdao 1997. godine i u ponovljenom izdanju 2001. godine, te da njenim objavljivanjem nije povrijedio autorsko imovinsko pravo tuženom.
+
+3.2. Presudom prvostepenog suda usvojen je ovako postavljen tužbeni zahtjev tužioca. Presudom drugostepenog suda odbijena je žalba tuženog i potvrđena prvostepena presuda.
+
+3.3. Presudom Vrhovnog suda odbiejna je revizija tuženog kao neosnovana.
+
+3.3.1. U obrazloženju osporavane presude se ističe:
+
+"(...)Naime, pravilan je zaključak nižestepenih sudova da se radi o dva posebna autorska djela u smislu čl.9 st.1 u vezi čl.4 Zakona o autorskim pravima (“Sl.list SFRJ” br.19/78, 24/86 i 21/90) i Zakona o autorskim i srodnim pravima (“Sl.list SRJ” br.24/98), odnosno o dvije potpuno različite zbirke autorskih djela …. – dva originalna izdavačka poduhvata, s obzirom na izbor i raspored književne gradje.
+Prednje, ako se ima u vidu da književno djelo koje je objavio tužilac, a priredio sada pok. R. Đ.. pod nazivom “D. N. I P. 1997. godine i u ponovljenom izdanju 2001. godine ima 1216 stranica, a djelo koje je objavio pravni prethodnik tuženog i tuženi, a priredio sada pok. R.D. – naučni savjetnik iz C. 780 stranica, da koncept književnog djela, koje je objavio tužilac nosi naslov “…” i ima sedam djelova: ….., dok koncept književnog djela koje je objavio tuženi ima samo tri djela i to: prvi dio ..”, u kojem postoji samo jedan podnaslov “….”, koji se sastoji od četiri dijela, sa posebnim naslovima str.67-631 (prvi dio ima pet podnaslova, drugi ima deset, treći dio pod naslovom .” ima šest podnaslova, četvrti dio pod naslovom “.” ima šest podnaslova) i treći dio “.” str.659-777 i sadrži pet podnaslova. Od 633-659 strane nalaze se tri posebna naslova: “., “.” i “…”. Djelo koje je objavio tuženi takodje sadrži i: predgovor, pogovor, komentare, rječnik, objašnjenja, naučna razmatranja i fusnote, dok djelo koje je objavio tužilac tog nema (predgovor, pogovor....), već isto sadrži isključivo tekstove samog autora N. I P., bez komentara i fusnota. Osim toga, djelo koje je objavio tužilac, pored već navedenog sadrži još i pjesme, spjevove, drame, govore, pisma, bibliografiju i političke spise, ali bez komentara, riječnika, objašnjenja, naučnih razmatranja i fusnota, koji su (komentar, riječnik ...) plod intelektualnog rada priredjivača sada pok. R. D., iz C..(...)"
+
+III RELEVANTNE USTAVNE I KONVENCIJSKE NORME
+
+Mjerodavne odredbe Ustava:
+
+„Član 32.
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom.“
+
+Mjerodavne odredbe Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+„Član 6. stav 1.
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj tužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona.“
+
+IV OCJENA USTAVNOG SUDA
+
+4. U ustavnoj žalbi podnosilac u bitnom obrazlaže povrede ustavnog prava na pravično suđenje, koje je zajemčeno odredbama člana 32. Ustava i člana 6. stav 1. Evropske konvencije. Navodi o povredi navedenog ustavnog i konvencijskog prava odnose se na utvrđeno činjenično stanje i primjenjeno materijalno pravo.
+
+4.1. Sadržaj ustavnih prava zajemčenih odredbom člana 32. Ustava ograničen je na jemstva pravičnog suđenja. U skladu sa tim, Ustavni sud ispituje postojanje povreda u postupcima pred sudovima i na osnovu toga ocjenjuje da li je postupak, razmatran kao jedinstvena cjelina, bio vođen na način koji je podnosiocu osigurao pravično suđenje.
+
+4.2. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 68). Princip pravičnog suđenja, takođe zahtijeva da se sud pozove na određenu pravnu normu, jer pravna osnova presude ne smije da bude proizvoljna tj. van konkretnog predmeta.
+
+5. Cijeneći postupak koji je rezultirao osporavanom presudom, ocjena je Ustavnog suda da podnosiocu nijesu povrijeđena procesna jemstva koja su element prava na pravično suđenje. U spornoj pravnoj situaciji odluku su donijeli sudovi u okviru svoje nadležnosti utvrđene zakonom. Takođe, podnosilac je imao mogućnost da učestvuje u postupku i prati ga uz stručnu pomoć po svom izboru. U skladu sa tim, po ocjeni Ustavnog suda, postupak, u konkretnom slučaju, je proveden na način koji otklanja sumnju da je proveden suprotno standardima propisanim Ustavom.
+
+5.1. U konkretnom slučaju, Vrhovni sud je, potvdio stav drugostepenog i prvostepenog suda da je riječ o dva posebna autorska djela u smislu odredaba čl. 9 st. 1 u vezi čl. 4 Zakona o autorskim pravima (“Sl.list SFRJ” br.19/78, 24/86 i 21/90) i Zakona o autorskim i srodnim pravima (“Sl.list SRJ” br.24/98), odnosno o dvije potpuno različite zbirke autorskih djela N. I P. – dva originalna izdavačka poduhvata, s obzirom na izbor i raspored književne građe. Ovakav svoj stav Vrhovni sud temelji na utvrđenju da je, u konkretnom slučaju, tužilac, u svojstvu izdavača dana 28.novembra 1996. godine sa sada pok. R. Đ., kao autorom, zaključio izdavački ugovor, kojim se autor obavezao da izdavaču priredi djela N. I P., a izdavač se obavezao da za taj rad istom plati honorar.
+
+5.1.1. Sudovi su, naime, utvrdili da je autor izvršio svoju ugovornu obavezu - priredio djela, nakon čega je tužilac, u svojstvu naručioca usluge dana 4.marta 1997. godine zaključio ugovor sa Vojnom štamparijom, iz B., kao izvršiocem usluge, koja se obavezala da štampa i opremi knjigu "D." N. I P., u tiražu od 1800 primjeraka. Tužilac je knjigu "D." u navedenom tiražu izdao 1997. godine i u ponovljenom izdanju 2001. godine. Nadalje, pravni prethodnik tuženog IŠP "." C., kao izdavač i sada pok. R. D. - naučni savjetnik iz C., kao priređivač, dana 6.aprila 1969. godine, zaključili su ugovor, kojim je priređivač ustupio izdavaču isključivo pravo objavljivanja rukopisa navedenih, u čl.1 ugovora ("…) i obavezao da će (čl.3. ugovora) rukopis sa predgovorom, pogovorom, rječnikom manje poznatih riječi i svim potrebnim naučnim dopunama i ispravkama, potpuno spreman za štampu predati izdavaču najkasnije do kraja 1969. godine, uz obavezu izdavača na plaćanje honorara (čl.5). Pravni prethodnik tuženog je, u skladu sa ugovorom objavio rukopise, kao knjigu petu pod naslovom "….", a ovi rukopisi su po prvi put objavljeni u časopisu "Z.", koji je izdavan od strane "G." C. istorijskog društva, u periodu od 1928 - 1937. godine od strane D. V.. Pravni prethodnik tuženog IŠP "O." dana 11.jula 1988. godine sa M. D. - zakonskim naslednikom pok. R. D., kao nosioca priređivačkog prava zaključio ugovor, kojim je dobio isključivo pravo objavljivanja drugog izdanja knjige ".. i "M." N. I P., a potom između istih ugovornih strana dana 20.marta 1997. godine Ugovor o objavljivanju trećeg i svih ponovljenih izdanja "A." i "M.". Po tužbi M. D. i ovdje tuženog IP "O." C., protiv tuženog DOO "C..", (tužioca u ovoj parnici) vođena je parnica, radi zaštite autorskog - priredjivačkog prava, koja je okončana pravosnažnom presudom Višeg suda u P. P.br.4/97, od 20.maja 2005. godine i usvojen zahtjev tužilje, kojim je tražena zabrana izdavanja i prodaje djela "A." i "M." u obimu, sadržaju, književnoj formi i sintezi, kako su objavljena u knjizi petoj "C. djela N. I P. Nj. - A. - . P.", 1969. godine, na C., u izdanju pravnog prethodnika tužioca drugog reda - IŠP "O." C., počev od dana pravosnažnosti presude, pa ubuduće, te obavezan tuženi da tužilji prvog reda naknadi štetu, po osnovu izgubljene dobiti, zbog neisplaćenog honorara u iznosu od 4.163,70 eura, a u preostalom dijelu tužbeni zahtjev odbijen odnosno tužba odbačena, dok je protivtužbeni zahtjev odbijen u cjelosti.
+
+5.2. Odredbom čl. 4 st.1. Zakona o autorskim pravima ( „Sl. list SFRJ“, br. 19/78, 24/86, 21/90) propisuje se da se pod autorskim delom podrazumevaju i zbirke autorskih dela, kao što su: enciklopedije, zbornici, antologije, muzičke zbirke, fotografske zbirke i sl, koje, s obzirom na izbor i raspored građe, predstavljaju samostalne tvorevine, dok je st. 2 istog člana Zakona propisano da se pod autorskim delom podrazumevaju i zbirke narodnih književnih i umetničkih tvorevina, dokumenata, sudskih odluka, ili zbirke druge slične građe, koje same po sebi ne predstavljaju zaštićena autorska dela, ako te zbirke, s obzirom na izbor, raspored i način izlaganja građe, predstavljaju samostalne tvorevine. Odredbom čl. 8 st.1 istog Zakona propisano je da je autor dela onaj ko je delo stvorio, dok je st. 2 istog člana Zakona propisano da se autorom smatra lice čije je ime i prezime ili pseudonim na delu označeno, dok
+se protivno ne dokaže. Odredbom čl. 9 st. 1 istog Zakona je propisano da je autor zbirke autorskih djela lice koje je takvu zbirku sačinilo, dok je st.1 istog člana Zakona propisano da autor prevoda, kao i prilagođenog, muzički obrađenog ili na drugi način prerađenog autorskog dela, jeste lice koje je to delo prevelo, prilagodilo, muzički obradilo ili na drugi način preradilo.
+
+6. Imajući u vidu citirane zakonske odredbe, te utvrđenja sudova da je riječ o dva posebna autorska djela, odnosno o dvije potpuno različite zbirke autorskih djela N. I P. – dva originalna izdavačka poduhvata, s obzirom na izbor i raspored književne građe, sudovi su našli da je osnovan tužbeni zahtjev tužioca upravljen na utvrđenje da je tužilac imao pravo da objavi knjigu "D." N. P. Nj., koju je tužilac objavio 1997. godine i u ponovljenom izdanju 2001. godine, te da njenim objavljivanjem nije povrijedio autorsko imovinsko pravo tuženom.
+
+6.1. Ovakvo obrazloženje osporavane presude Vrhovnog suda, Ustavni sud ocjenjuje ustavnopravno prihvatljivim, jer je očigledno kojim razlozima se vodio Vrhovni sud i na kojim pravnim osnovama su zasnovani stavovi koji opravdavaju osporavanu presudu.
+
+6.2. Ustavni sud ocjenjuje da je Vrhovni sud u osporavnoj presudi detaljno obrazložio kojim razlozima se vodio prilikom potvrđivanja stava prvostepenog i drugostepenog suda, kojim je usvojen tužbeni zahtjev tužioca upravljen na utvrđenje da je tužilac imao pravo da objavi knjigu „D.“ N. I P., koju je tužilac izdao 1997. godine i u ponovljenom izdanju 2001. godine, te da njenim objavljivanjem nije povrijedio autorsko imovinsko pravo tuženom.
+
+6.2.1. Svoju ocjenu Ustavni sud temelji na iscrpnom obrazloženju presude Vrhovnog suda. U tom smislu Ustavni sud primjećuje da je prilikom upoređivanja dva djela Vrhovni sud dao detaljno i u ustavnopravnom smislu iscrpno obrazloženje, koje je samim tim za Ustavni sud ustavnopravno prihvataljivo. U istom se ističe:
+“….. ako se ima u vidu da književno djelo koje je objavio tužilac, a priredio sada pok. R. Đ., pod nazivom “ D. N. P. I “ 1997. godine i u ponovljenom izdanju 2001. godine ima 1216 stranica, a djelo koje je objavio pravni prethodnik tuženog i tuženi, a priredio sada pok. R. D. – naučni savjetnik iz C. 780 stranica, da koncept književnog djela, koje je objavio tužilac nosi naslov .” i ima sedam djelova: …str. 1195-1214, dok koncept književnog djela koje je objavio tuženi ima samo tri djela i to: prvi dio “Autobiografija”, u kojem postoji samo jedan podnaslov “Djetinjstvo, školovanje i prve godine vlade” str.25-64, “Memoari”, koji se sastoji od četiri dijela, sa posebnim naslovima str.67-631 (prvi dio ima pet podnaslova, drugi ima deset, treći dio pod naslovom “.” ima šest podnaslova, četvrti dio pod naslovom “.” ima šest podnaslova) i treći dio “.” str.659-777 i sadrži pet podnaslova. Od 633-659 strane nalaze se tri posebna naslova: “., “..” i “….”. Djelo koje je objavio tuženi takodje sadrži i: predgovor, pogovor, komentare, rječnik, objašnjenja, naučna razmatranja i fusnote, dok djelo koje je objavio tužilac tog nema (predgovor, pogovor....), već isto sadrži isključivo tekstove samog autora N. I P., bez komentara i fusnota. Osim toga, djelo koje je objavio tužilac, pored već navedenog sadrži još i pjesme, spjevove, drame, govore, pisma, bibliografiju i političke spise, ali bez komentara, riječnika, objašnjenja, naučnih razmatranja i fusnota, koji su (komentar, riječnik ...) plod intelektualnog rada priredjivača sada pok. R. D., iz C..”
+
+6.3. Prema ocjeni Ustavnog suda osporena presuda ne može se ocijeniti produktom arbitrernog postupanja. Ovo s obzirom na to što su se sudovi u potpunosti bavili detaljnom analizom djela, koja je objavio pravni prethodnik tuženog, a priredio sada pok. R.D. i djela koja je objavio tužilac, a priredio R. Đ.. Pok. R. Đ. izvršio je potpuno drugačiji izbor književne građe, koji čine opus N. I P. u odnosu na pok. R. D., u knjizi "Cj. djela N. I P. A. - M. – P.. Riječ je o dva posebna autorska djela, u smislu citiranih oderdbi čl.9 st.1 u vezi čl.4 Zakona o autorskim pravima ("Sl.list SFRJ" br.19/78, 24/86 i 21/90)) i Zakona o autorskim i srodnim pravima ("Sl.list SRJ" br.24/98).
+
+6.3.1. Ustavni sud posebno naglašava distinkciju između autorskog i autorsko-priređivačkog prava. Naime, tekst “ A.” i “M.” vjerodostojan je orginalu, onako kako ga je napisao autor N. I P.. U časopisu ''Z.', koji je izdavan od strane ''G.'' C. istorijskog društva, u periodu od 1928. godine do 1937. godine, prvi put od strane D. V., objavljeni rukopisi N. I P. koji čine sadržinu ''A.'' i ''M.'', što dalje znači da je izvorno djelo ''A.'' i ''M.'' (bez predgovora, pogovora, rječnika manje poznatih riječi i svih potrebnih naučnih dopuna i ispravki) prvi put objavio D. V.. Navedeno upućuje na zaključak da izvorno djelo ne može biti predmet zaštite autorskog prava od strane ovdje podnosioca ustavne žalbe, pošto isti nije autor, niti bilo kojeg drugog lica, ako se ima u vidu da je tužilac predmetno književno djelo izdao prvi put 1997. godine, odnosno da je predmetno djelo izdato nakon proteka roka od 50 godina nakon smrti autora, pa samim tim tužilac nije mogao povrijediti ni autorsko pravo autoru koji je to djelo stvorio (ni licima na koje je to pravo preneseno), N. I P.. Izloženi činjenični supstrat adekvatna je podloga za primjenu odredbe člana 82. stav 1. Zakona o autorskom pravu.
+
+6.3.1.1. Mjerodavni Zakon o autorskom pravu, odredbom čl. 82. st.1, propisuje da autorska imovinska prava traju za života autora i pedeset godina po njegovoj smrti, ako odredbama ovog zakona za pojedine vrste autorskog imovinskog prava nije drukčije određeno. Odredbom čl. 82. st.2 istog Zakona je propisano da ako je nosilac autorskog imovinskog prava, u smislu odredbe člana 20. ovog zakona, pravno lice, autorsko pravo prestaje po isteku pedeset godina po objavljivanju dela, odnosno pedeset godina posle ostvarivanja računarskog programa.
+
+6.3.2. Naprijed navedeno dalje znači da autorsko priređivačko pravo koje se štiti ne može biti po sadržini identično sa pravom autora koji je djelo stvorio. Stoga, ustavnopravnu, a u domenu zaštite autorskog prava, zaštitu ne mogu uživati djela “A.” i “M.i”, onako kako ih je autor napisao, već to mogu biti samo predgovor, pogovor, rječnik manje poznatih riječi i sve potrebne naučne dopune i ispravke (kako i stoji u priređivačkom ugovoru koji je zaključio podnosilac ustavne žalbe sa nasljednicom pok.R. D. ili književno djelo koje je izdao podnosilac - u cjelini (…, knjiga peta, A. – M. – P.), koje djelo s obzirom na izbor i raspored književne građe predstavlja posebnu duhovnu tvorevinu i predmet autorsko-pravne zaštite, shodno odredbi člana 4. tada važećeg Zakona o autorskim pravu.
+
+6.4. Obrazlažući navode podnosioca da ne postoji pravni interes, Ustavni sud primjećuje da je Privredni sud u svojoj presudi dao ustavnopravno prihvatljivo obrazloženje da “ …po stanovištu ovog suda, tužilac ima pravni interes da traži da sud utvrdi da je on imao pravo da objavi, u okviru knjige „D.“ N. I N. (koju je tužilac izdao 1997.godine i u ponovljenom izdanju 2001.godine. „….(…)… “S toga tužilac želi u ovom postupku postići pravnu korist na način što ide za tim da sud donese utvrđujuću presudu kojom će razriješiti neizvjesnost oko njegovog prava na objavljivanje predmetnog književnog “D. “1997. godine i 2001.godine, a to je period koji nije obuhvaćen presudom Višeg suda (koja zabranjuje ovdje tužiocu da izdaje predmetna D. počev od pravosnažnosti te presude pa ubuduće).”
+
+6.4.1. Sud je imao u vidu i ostale navode, kao što su navodi o dejstvu pravosnažne presude Višeg suda u P., P.br. 4/97, od 20.maja 2005.godine. U tom smislu, Ustavni sud nalazi da su sudovi detaljno i jasno odgovorili i na konkretno pitanje, na način koji otklanja svaku sumnju u arbitrarnost postupanja i odlučivanja.
+
+6.5. Stoga nema proizvoljnosti u primjeni materijalnog prava kada su sudovi dali u potpunosti ustavnopravno prihvatjivo obrazloženje zbog čega je trebalo usvojiti tužbeni zahtjev tužioca upravljen na utvrđenje da je tužilac imao pravo da objavi knjigu „D.“ N. I P.koju je tužilac izdao 1997. godine i u ponovljenom izdanju 2001. godine, te da njenim objavljivanjem nije povrijedio autorsko imovinsko pravo tuženom.
+
+7. Ustavni sud je imao u vidu i navode o povredama drugih ustavnih i konvencijskih prava, navedenih u ustavnoj žalbi. Međutim, s obzirom na način na koji su ti navodi postavljeni u ustavnoj žalbi, a imajući u vidu utvrđenja iznesena u prethodnima tačkama, Ustavni sud nalazi da nema povreda navedenih ustavnih i konvencijskih prava.
+
+Na osnovu iznijetih razloga odlučeno je kao u izreci.
+
+U-III br. 1045/19 Predsjednik Vijeća,
+3. mart 2022. godine Budimir Šćepanović,s.r.
+P o d g o r i c a
+```
