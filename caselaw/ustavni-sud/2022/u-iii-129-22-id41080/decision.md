@@ -1,0 +1,144 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2022-06-28
+date_basis: session
+filed: "2022-02-11"
+number: "U-III br.129/22"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.129/22, iddok 41080)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 41080
+osporeni_akt: "Presuda Višeg suda u Podgorici, Gž.br.5259/21 od 7.12.2021. godine"
+---
+
+# U-III br.129/22 (2022-06-28)
+
+```
+Ustavni sud Crne Gore, u Drugom vijeću za meritorno odlučivanje o ustavnim žalbama u sastavu: sudija – Desanka Lopičić, predsjednica Vijeća i sudije Milorad Gogić i Budimir Šćepanović, članovi Vijeća, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore i člana 48 tačka 10 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15), na sjednici Vijeća od 28. juna 2022. godine, donio je
+
+O D L U K U
+
+ODBIJA SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+I POSTUPAK PRED USTAVNIM SUDOM
+
+1. O. M., iz P., kojeg zastupa V. B., advokat iz P., podnio je blagovremenu i dozvoljenu ustavnu žalbu protiv presude Višeg suda u Podgorici, Gž.br. 5259/21, od 7. decembra 2021. godine, zbog povrede prava iz odredaba čl. 8, 9, 17, 19, 20, 32, 118, 124, 147 i 148 Ustava, zatim čl. 6 st.1, čl.13, 14, 17 i 18 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda i člana 1 Protokola broj 12 uz Evropsku konvenciju.
+
+1.1. U ustavnoj žalbi je, u bitnom, navedeno: da su sudovi za period do 1. decembra 2019. godine priznavali predmetne tužbene zahtjeve i dosuđivali podnosiocu naknadu materijalne štete zbog nepravilnog i nezakonitog rada organa tužene; da je sud bio u obavezi da izvrši uvid u te predmete, kako bi provjerio navode podnosioca o osnovanosti tužbenog zahtjeva u ovom postupku; da je takvo postupanje suda u predmetnoj pravnoj stvari imalo za posledicu neadekvatno obrazloženje i pogrešnu primjenu materijalnog prava na štetu podnosioca; da sud zanemaruje činjenicu da je predmet spora naknada štete zbog nepravilnog i nezakonitog obračuna penzije od strane tuženog, a ne preispitivanje zakonitosti upravnog akta; da postupanjem suda podnosiocu nije obezbijeđeno pravično suđenje, jer je materijalno pravo tumačeno i primijenjeno arbitrarno i da je sud dužan da materijalne propise primijeni bez diskriminacije; da sud postupajući na navedeni način krši prava podnosioca u odnosu na sve druge korisnike penzija da su svi pred zakonom jednaki i da svako ima pravo na jednaku zaštitu svojih prava i sloboda i pravo na pravni lijek; da istrajavanje suda da se predmetno pravo može ostvariti samo u upravnom postupku, pokazuje da sud nije vodio računa da se u konkretnom slučaju radi o sporu građansko pravnog karaktera, te da bi takav stav suda u odnosu na podnosioca ustavne želbe predstavljao nesrazmjeran teret u izboru pravnog puta za ostavarivanje svojih prava u odgovarajućem postupku. Predloženo je da Ustavni sud usvoji ustavnu žalbu, ukine osporavanu presudu Višeg suda u Podgorici i predmet vrati na ponovni postupak i odlučivanje.
+
+1.2. Podnosilac ustavne žalbe je Sudu nakon podnesene ustavne žalbe dostavio više urgencija za hitno postupanje u predmetnoj pravnoj stavri. Takođe, Sudu je dostavlio i dopune ustavne žalbe sa priloženim dokazima.
+
+1.3. U postupku pokrenutom ustavnom žalbom, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava i čl. 68 i 75 Zakona o Ustavnom sudu, Ustavni sud, u granicama zahtjeva istaknutog u ustavnoj žalbi, utvrđuje da li je u postupku odlučivanja o pravima i obavezama podnosiocu ustavne žalbe povrijeđeno ustavno pravo, pri čemu se, po pravilu, ne upušta u pitanje jesu li sudovi pravilno i potpuno utvrdili činjenično stanje i ocijenili dokaze. Za Ustavni sud relevantne su samo one činjenice od čijeg postojanja zavisi ocjena o povredi ustavnog prava.
+
+II ČINJENICE I OKOLNOSTI PREDMETA
+
+2. Uvidom u osporavanu presudu, presudu koja joj je prethodila i drugu dokumentaciju, dostaavljenu uz ustavnu žalbu, Ustavni sud je utvrdio sljedeće činjenice i okolnosti od značaja za odlučivanje u ovom ustavnosudskom predmetu:
+
+2.1. Predmet parničnog postupka, koji je prethodio ustavnosudskom, bio je tužbeni zahtjev tužioca (podnosilac ustavne žalbe), kojim je tražio da se obaveže tuženi (Fond PIO Crne Gore), da mu na ime naknade materijalne štete, po osnovu manje isplaćene penzije za sporni period, isplati iznose precizirane izrekom prvostepene presdude.
+
+2.2. Prsudom Osnovnog suda u Podgorici, P.br. 335/21, od 5. novembra 2021. godine, odbijen je, kao neosnovan, predmetni tužbeni zahtjev.
+
+2.3. Osporavanom presudom Višeg suda, odbijen je žalba tužioca, kao neosnovana i potvrđena prvostepena presuda.
+
+2.3.1. U obrazloženju osporavane presude je, između ostalog, navedeno:
+
+”(…) Iz spisa predmeta proizilazi da su dana 01.12.2007. godine ("SI.list CG" broj 15/07) i 01.12.2008. godine ("SI.list CG" broj 72/08) od strane Upravnog odbora Republičkog fonda PIO donijete dvije Odluke kojima se usklađuju penzije počev od 01.12.2007.godine, odnosno 01.12.2008.godine za po 10%, a osnov za usklađenje čini iznos penzije za novembar 2007.godine, odnosno novembar 2008. godine i da je u odlukama dalje navedeno da će se usklađivanje vršiti po službenoj dužnosti, bez donošenja posebnog rješenja. Dalje proizilazi iz rješenja Republičkog fonda PIO od 19.10.2007. godine da je tužilac ostvario pravo na starosnu penziju prema rješenju Fonda za socijalno osiguranje vojnih osiguranika, počev od 15.08.2007. godine i da je tim rješenjem tužiocu obezbjeđeno korišćenje prava na starosnu penziju i zatečeni iznos od 353,35 eura se prevodi na 87,8980 ličnih bodova te da isplatu penzije po tom rješenju vrši Fond PIO Crne Gore, a sredstva se obezbeđuje iz Budžeta Države i penzija se utvrđuje u mjesečnom iznosu, a za isplatu će dospijevati unazad, kao i da se usklađivanje penzije vrši automatskim putem bez donošenja posebnog rješenja. Nadalje, proizilazi da je nakon tog rješenja, tužilac vodio upravni postupak, pa i upravni spor, u kojim postupcima su u konačnom ukidana prvostepena rješenja tuženog o određivanju iznosa invalidske penzije, da bi u konačnom dana 22.07.2016. godine Fond PIO PJ Podgorica donio rješenje br.07-02-36/17 kojim je tužiocu utvrđen iznos penzije u iznosu od 473,93 eura, sa svim usklađenjima počev od 01.01.2008. godine, a koje rješenje je potvrđeno rješenjem Ministarstva rada i socijalnog staranja broj 0402-07-02-36/18 od 21.12.2016. godine a na koje je rješenje Ministarstva rada i socijalnog staranja tužilac podnio tužbu Upravnom sudu Crne Gore, koja tužba je odbijena presudom tog suda U.br.4575/16 od 07.09.2017. godine, dok je zahtjev za ispitivanje sudske odluke odbijen presudom Vrhovnog suda Crne Gore Uvp.br.448/17 od 08.11.2017. godine. Takođe proizilazi da je prvostepeni sud sproveo vještačenje po sudskom vještaku ekonomsko finansijske struke i da iz njegovog nalaza i mišljenja proizlilazi da razlika između penzije koja je određena rješenjem od 22.07.2016.godine i visine penzije od 473,93 € usklađene za po 10% shodno odlukama tuženog od 01.12.2007. godine ("SI.list CG" broj 15/07) i 01.12.2008.godine ("SI.list CG" broj 72/08) za period od 22.07.2016. do 01.12.2019. godine iznosi 6.100, 74 €, sa obračunatom zateznom kamatom od dana dospijeća pojedinačnih iznosa do dana izrade nalaza i mišljenja u iznosu od 771,06 €. Takođe, vještak se izjasnio da je u isplatnom kartonu tužioca u periodu do 22.07.2016. godine evidentirana isplata penzije sa uvećanjem od 10%. Na osnovu navedenog činjeničnog stanja prvostepeni sud je riješio kao u izreci pobijane presude.
+I po nalaženju ovog suda pravilno je postupio prvostepeni sud kada je tužbeni zahtjev odbio kao neosnovan. Naime, Upravni odbor Republičkog Fonda PIO je pod brojem 63 dana 20.07.2007. godine donio odluku o usklađvanju penzija i novčanih naknada koja je stupila na snagu 04.08.2007.godine. U to vrijeme tužilac nije imao status osiguranika tuženog niti su mu prava iz penzijsko invalidskog osiguranja bila priznata od strane tuženog već je bio osiguranik Fonda za socijalno osiguranje Vojnih osiguranika u Beogradu. Tek je nakon toga donijet Zakon o izmjenama i dopunama Zakona o PIO (Sl. list RCG br. 47/2007 od 07.08.2007. godine) koji je stupio na snagu 15.08.2007. godine kojim su tužilac i ostali osiguranici koji su prava iz PIO stekli po vojnim propisima uključeni u penzijsko invalidski sistem Crne Gore tako što je čl. 215v predviđeno da im se prava koja su ostvarili po vojnim propisima koji su se primjenjivali do dana stupanja na snagu tog zakona obezbjeđuju u istom obimu od dana stupanja na snagu tog zakona a da se koriste u skladu sa tim zakonom, što ukazuje da se na tužioca ne mogu primjenjivati odluke koje je tuženi donosio prije nego što je tužilac stekao status osiguranika tuženog. Neopravdano tužilac smatra da je tuženi bio u obavezi da mu ovo usklađivanje prizna jer, nasuprot do sada pravosnažno okončanim postupcima ovaj sud smatra da to što je Odluka tuženog od 20.07.2007. godine bila na snazi u vrijeme kada je tužilac uveden u penzioni sistem Crne Gore (15.08.2007. godine) nije od uticaja jer upravo je odluka donijeta u odnosu na tada postojeći krug osiguranika koje je tuženi imao u vidu pa se bez posebnog pravnog osnova ne može protezati na nove osiguranike i to ne samo ta odluka nego ni ostale koje je tuženi donio po tom pitanju (br. 4 od 08.02.2006. br. 58 od 20.07.2006. br. 10 od 04.02.2005. godine i dr.) jer je čl. 215v Zakona o PIO precizno određen obim prava koja su mu kao novom osiguraniku priznata što je samo onaj obim prava koji je do 15.08.2007. godine ostvario po vojnim propisima.
+Neosnovanost tužbenog zahtjeva proizilazi i iz činjenice što je tuženom konačnim i pravosnažnim rješenjem br. 07-02-36/17 od 22.07.2016.godine, utvrđen konačni iznos penzije od 473,93 eura sa svim usklađenjima počev od 01.01.2008. godine, koje rješenje je potvrđeno rješenjem Ministarstva rada i socijalnog staranja i u odnosu na koje je odbijena tužba tužioca kod Upravnog suda Crne Gore presudom tog suda U.br. 4575/16 od 07.09.2017. godine, a zahtjev tužioca za ispitivanje sudske odluke odbijen presudom Vrhovnog suda CG Uvp. br. 448/17 od 08.11.2017. godine. Zbog tih činjenica na strani tuženog nema protivpravnog odstupanja odnosno nepravilno ili nezakonitog rada sa ciljem da se tužiocu nanese šteta pa je zahtjev istog bez osnova jer nije dokazao da je pretrpio materijalnu štetu niti protivpravnost u postupanju tuženog.Ovaj sud je imao u vidu da su tužbeni zahtjevi u nekim predmetima i sličnog činjeničnog a istog pravnog osnova usvajani i da su takve prvostepene presude potvrdjivane od strane ovog suda kao i Višeg suda u Bijelom Polju, međutim, te odluke i njihovi razlozi nisu dovele u pitanje razloge na kojima ovaj sud temelji odluku o neosnovanosti tužbenog zahtjeva. Pri navedenom imalo se u vidu i da samo nedosljedna sudska praksa na nivou Vrhovnog suda Crne Gore kao najvišeg suda u državi može dovesti do povrede standarda prava na pravično suđenje koji je garantovan čl. 6 st. 1 Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda (standard između ostalih izražen presudom Evropskog suda za ljudska prava u predmetu Tomić i ostali protiv Crne Gore predstavke br. 18650/09, 18676/09, 18679/09, 38855/09, 38859/09, 38883/09, 39859/09, 39592/09, 65365/09 i 7316/10, presuda od 17.03.2012. godine, stav 53 i 54). U pogledu potraživanja ovdje tužioca i drugih osiguranika koji su pravo iz PIA ostvarili po vojnim propisima nije bilo odluke Vrhovnog suda u meritumu kojim im se pravo na predmetno usklađivanje priznaje. Budući su principu pravne siguranosti suprotne samo duboke i dugotrajne razlike u praksi najvišeg domaćeg suda to se različitim presudama drugostepenog suda ne krši pravo stranke na pravično suđenje, posebno što je upravo u tu svrhu zakonom propisana i mogućnost revizije pod posebnim uslovima po odredbama čl. 397a i 397b ZPP-a. (…)”.
+
+III RELATIVNE USTAVNE U KONVENCIJSKE NORME
+
+Mjerodavne odredbe Ustava Crne Gore:
+
+„Član 8
+Zabranjena je svaka neposredna ili posredna diskriminacija, po bilo kom osnovu. Neće se smatrati diskriminacijom propisi i uvođenje posebnih mjera koji su usmjereni na stvaranje uslova za ostvarivanje nacionalne, rodne i ukupne ravnopravnosti i zaštite lica koja su po bilo kom osnovu u nejednakom položaju. Posebne mjere se mogu primjenjivati samo dok se ne ostvare ciljevi zbog kojih su preduzete.
+
+Član 17 stav 2
+Svi su pred zakonom jednaki, bez obzira na bilo kakvu posebnost ili lično svojstvo
+Član 19
+Svako ima pravo na jednaku zaštitu svojih prava i sloboda
+Član 32
+Svako ima pravo na pravično i javno suđenje u razumnom roku pred nezavisnim, nepristrasnim i zakonom ustanovljenim sudom. “
+
+Mjerodavne odredbe Evropske konvencije za zaštitu ljudskih prava i osnovnih sloboda:
+»Član 6 stav 1
+Svako tokom odlučivanja o njegovim građanskim pravima i obavezama ili o krivičnoj optužbi protiv njega, ima pravo na pravičnu i javnu raspravu u razumnom roku pred nezavisnim i nepristrasnim sudom, obrazovanim po osnovu zakona.
+„Član 14
+Uživanje prava i sloboda predviđenih u ovoj Konvenciji obezbjeđuje se bez diskriminacije po bilo kom osnovu, kao što su pol, rasa, boja kože, jezik. Vjeroispovijest, političko i drugo mišljenje, nacionalno ili socijalno porijeklo, veza sa nekom nacionalnom manjinom, imovno stanje, rođenje ili drugi status)“.
+
+IV MJERODAVNO PRAVO
+
+Zakona o penzijskom i invaldskom osiguranju („Službeni list CG“ br., 42/2016, 55/2016):
+“Član 90
+Protiv prvostepenog rješenja može se izjaviti žalba organu državne uprave nadležnom za poslove penzijskog i invalidskog osiguranja, u roku od 15 dana od dana prijema rješenja.
+Član 94
+Protiv rješenja donijetog po žalbi, odnosno u vršenju revizije o pravima iz penzijskog i invalidskog osiguranja i o podacima utvrđenim u matičnoj evidenciji može se pokrenuti upravni spor kod nadležnog suda”.
+
+V OCJENA USTAVNOG SUDA
+
+3. U ustavnoj žalbi podnosilac navodi povredu prava iz odredaba člana 8 Ustava i člana 14 Evropske konvencije, koji se odnose na zabranu diskriminacije, u vezi sa članom 17 stav 2 Ustava, kojim se jemči jednakost pred zakonom, bez obzira na bilo kakvu posebnost ili lično svojstvo i odredbe člana 19 Ustava, kojim se jemči pravo na jednaku zaštitu svojih prava i sloboda.
+
+3.1. Povredu navadenih prava podnosilac obrazlaže činjenicom da nije imao jednak položaj kao ostali penzioneri, te različitim postupanjem sudova u predmetima istovjetne činjenično pravne prirode.
+
+3.2. Evropski sud za ljudska prava polazi od temeljne postavke da "vladavina prava znači da su sva ljudska bića jednaka pred zakonom, u svojim pravima i svojim dužnostima" (predmet RefahPartisi (Stranka prosperiteta) i drugi protiv Turske, presuda, 31. jula 2001, zahtjev br. 41340/98 i dr.), uz uvažavanje njihovih različitosti. Osnovno načelo savremenog koncepta zaštite ljudskih prava i sloboda je načelo nediskriminacije odnosno slobode od diskriminacije. Jednakost u koncepcijskom pristupu može biti formalna i materijalna.
+
+3.3. Formalna jednakost odgovara temeljnoj ideji da se prema pojedincima u jednakim situacijama mora postupati jednako. Formalna je jednakost usmjerena na jednako postupanje utemeljeno na pojavnoj sličnosti nezavisno o širem kontekstu. Zakoni i praksa koji su usmjereni na različito postupanje prema pojedincima ili skupinama u sličnim situacijama mogu rezultirati neposrednom diskriminacijom.
+
+3.4. S druge strane, materijalna ili supstancijalna jednakost zahtijeva da se prema pojedincima u različitim situacijama postupa različito. Ta jednakost sadrži dvije zasebne ideje: onu o jednakosti rezultata i onu o jednakosti mogućnosti. Jednakost rezultata zahtijeva da rezultat mjere koja je predmet ispitivanja bude jednak. Ona priznaje da očito jednako postupanje može u praksi pojačati nejednakost zbog nekadašnjih ili postojećih razlika u praksi. Jednakost mogućnosti zahtijeva da pravo osigura svim pojedincima jednaku mogućnost, uzimajući u obzir njihove različite početne položaje, dobijanju pristupa željenim dobrima. Koncept jednakih mogućnosti teži osigurati jednake šanse, ali ne i jednake rezultate.
+
+3.5. Evropski sud za ljudska prava, kod utvrđivanja povrede odrdbe člana 14 Evropske konvencije, provodi test opravdanosti razlike u postupanju (test diskriminacije) koji je u svojoj osnovi, test upoređivanja. Prvo mjerilo testa diskriminacije jeste postojanje uporedivih (analognih) situacija - kod kojega moraju biti precizno određene skupine ili pojedinci koji će se upoređivati radi donošenja zaključka o postojanju različitog postupanja. Ukoliko se i utvrdi da je postupanje različito, mora utvrditi postoji li za to objektivno i razumno opravdanje, koje mora imati legitimni cilj, uz zavjet da su sredstva koja su pri tom primijenjena razumno srazmjerna legitimnom cilju, koji se nastojao postići.
+
+3.6. Iz prakse Evropskog suda za ljudska prava proizlazi da na podnosiocima leži teret dokazivanja da su diskriminisani. Dovoljno je da podnosilac pokaže da je postupanje prema njemu bilo nepovoljnije nego prema nekom drugom u uporedivoj (analogno) situaciji, a da je ta razlika u postupanju utemeljena na jednoj od zabranjenih osnova. Nakon što podnosilac to pokaže, teret dokazivanja prebacuje se, u pravilu, na drugu stranu (državu u postupcima pred Evropskim sudom za ljudska prava) koja treba pokazati da postoji objektivno i razumno opravdanje takvog različitog postupanja.
+
+3.7. U odnosu na to sudsko utvrđenje, Ustavni sud napominje da uopštenim tvrdnjama u ustavnoj žalbi podnosilac nije ukazao na tačno određene dokaze koji su izvedeni tokom postupka, koji je prethodio ustavnosudskom, a iz kojih bi proizilazilo da je dokazao svoje tvrdnje o diskriminaciji po tom osnovu. Stoga se taj prigovor nije mogao prihvatiti.
+
+4. Odredbama čl. 17 i 19 Ustava, jemči se zaštita od arbitrarnog odlučivanja sudova i drugih državnih organa koji vrše javna ovlašćenja, koja se, pored ostalog, zasniva na načelu da nadležni organi u istovjetnim slučajevima jednako odlučuju, odnosno da istovjetna činjenična i pravna stanja ne mogu imati bitno različit pravni ishod.
+
+4.1. Ustavno jemstvo jednakosti može biti povrijeđeno ako stranke u postupku koji je prethodio donošenju osporavanog akta, nijesu imale ravnopravan položaj, u smislu poštovanja njihovih procesnih prava, koja omogućuju ravnopravno učestvovanje stranaka u postupku i pravedno suđenje (saslušanje stranke, omogućavanje iznošenja činjenica i predlaganja dokaza, izjašnjavanje nadležnog tijela o navodima stranaka važnim za odlučivanje, obrazlaganje pojedinačnog akta, pravo na žalbu itd.). U materijalnopravnom smislu, načelo jednakosti znači da sudovi i druga tijela, načelno, u jednakim slučajevima trebaju jednako suditi. To pravo biće, međutim, povrijeđeno tek ako se u osporavanom aktu bez razboritih ili ikakvih razloga odstupilo od ustaljene prakse, odnosno ako se radi o aktu koji niti s jednog mogućeg gledišta nije pravno prihvatljiv, posebno ako nije uzet u obzir očigledno mjerodavan propis ili je mjerodavan propis grubo pogrešno shvaćen i primijenjen, u mjeri koja upućuje na zaključak da je pojedinačni akt donesen samovoljno.
+
+4.2. U konkretnom slučaju utvrđeno je da tužiocu ne pripada tražena naknada štete, jer tužilac nije, sa uspjehom, ostvario pravo na usklađivanje penzije u upravnom sporu, na šta ga obavezuju odredbe čl. 90 i 94 Zakona o penzijskom i ivalidskom osiguranju.
+
+4.3. Osporavana presuda se zasniva na ustavnopravno prihvatljivom tumačenju i primjeni mjerodavnog prava, na činjenično stanje koje je utvrđeno u sudskom postupku. U primjeni i tumačenju mjerodavnog prava nije utvrđena arbitrarnost.
+
+4.4. Ustavni sud naglašava da kada nadležni sud donose odluku na temelju mjerodavnih propisa koji se odnose na postupak, a i samo pravo, nema povrede jednakosti pred zakonom.
+
+4.5. S obzirom na to da je Ustavni sud utvrdio da je sud, postupajuću u konkretnoj pravnoj stvari, osporavanu odluku donio na temelju mjerodavanih propisa, to su navodi podnosioca o povredi navedenih prava lišeni svakog osnova. Podnosilac je imao pravo na jednak pristup sudu i na jednaku zaštitu svojih prava pred nadležnim sudom, a nije dokazana razlika u tretmanu koja bi bila diskriminatorska u odnosu na podnosioca, zbog čega nema ni povrede navedenog ustavnog prava.
+
+5. U vezi navoda ustavne žalbe koji se tiču različite prakse sudova u odnosu na konkretan predmet, Ustavni sud posebno naglašava da njegova ustavna nadležnost ne obuhvata i usklađivanje sudske prakse, već je to nadležnost Vrhovnog suda, u smislu člana 124 Ustava, jer ukoliko bi i postojala različita sudska praksa u pogledu primjene materijlanog prava to samo po sebi ne znači i povredu nekog ustavnog prava.
+
+5.1. Ustavni sud nije nаdležаn dа, kаo instаncioni sud, preispituje zаključke i ocjene nаdležnih sudovа u pogledu tumаčenjа odredаbа mjerodаvnog prаvа, iz čegа proističe dа njegovа ulogа nije dа se bаvi nedosljednostimа sudske prаkse i dа interveniše kаdа jednostаvno postoje protivrječne sudske odluke. Nije isključeno dа sudovi, kаo u konkretnom slučаju u osporavanoj presudi, ispitujući posebne predmete u okviru svojih nаdležnosti, dođu do drugаčijih, аli rаcionаlnih i obrаzloženih zаključаka. Stogа tumаčenje odredаbа mjerodаvnog prаvа, u osporavanoj sudskoj odluci, koliko god se ono podnosiocima ustаvne žаlbe činilo neprаvičnim, u odnosu nа tumаčenjа kojа su usvojili drugi sudovi, u dostаvljenim sudskim odlukаmа, ne morа, sаmo po sebi, ukаzivаti nа povredu oznаčenih ustаvnih i konvencijskih prаvа, pogotovo što se osporavana presuda, kao što je već iznijeto, zasniva na ustavnopravno prihvatljivom tumačenju i primjeni mjerodavnog prava, na činjenično stanje koje je utvrđeno u sudskom postupku i s obzirom na stav Suda da zаhtjev prаvne sigurnosti dopuštа određenа odstupаnjа u tumаčenju, kojа se prihvаtаju kаo sаstаvni dio svаkog prаvosudnog sistemа.
+
+5.2. Osim toga, za ukazati je da su nedoslednosti u sudkoj praksi, na koje se poziva podnosilac, riješene donošenjem pravnog stava Vrhovnog suda, Su.I br.26-1/20, od 25. juna 2020. godine.
+
+6. Ocjenjujući razloge ustavne žalbe sa aspekta odredaba člana 32 Ustava i člana 6 stav 1 Evropske konvencije, Ustavni sud je ocijenio da je podnosiocu žalbe, u sudskom postupku, bilo obezbijeđeno pravično suđenje. Osporavanu presudu i presudu koja joj je prethodila donijeli su sudovi ustanovljeni Ustavom i zakonom, koji su postupali u granicama svoje nadležnosti i u propisanom sastavu, kao i da je postupak sproveden u skladu sa zakonskim odredbama.
+
+6.1. Navodi o povredi prava na pravično i javno suđenje odnose se na primijenjeno materijalno pravo, kao i obrazloženje osporavane presude.
+
+6.2. U postupku povodom ustavne žalbe, Ustavni sud nije žalbeni sud u odnosu na sudove čije se odluke osporavaju, već sud koji utvrđuje da li je u postupku odlučivanja o ustavnim pravima i obavezama, došlo do nedopuštene povrede osnovnih sloboda i prava. Međutim, kako i pogrešna primjena materijalnog prava, može dovesti do povrede prava na pravično suđenje, to je u određenim situacijama, koje prvenstveno zavise od ustavnopravnih razloga navedenih u ustavnoj žalbi, Ustavni sud ovlašćen da cijeni da li je sa stanovišta primjene materijalnog prava povtrijeđeno pravo na pravično suđenje.
+
+6.3. Pravičnost postupka ocjenjuje se na osnovu postupka kao cjeline (Evropski sud za ljudska prava, Barbera, Messeque i Jabardo protiv Španije, presuda od 6. decembra 1988. godine, serija A, broj 146, stav 68). Princip pravičnog suđenja, takođe, zahtijeva da se sud pozove na određenu pravnu normu, jer pravna osnova presude ne smije da bude proizvoljna, tj.van konkretnog predmeta.
+
+6.4. U postupku koji je prethodio ustavnosudskom, utvrđeno je da je tužiocu (podnosiocu) konačan iznos penzije utvrđen rešenjem broj 07-02-36/17, od 22 jula 2016. godine, da je na to rješenje podnosilac izjavio žalbu, a zatim i podnio tužbu Upravnom sudu, što je u skladu sa članom 90 i 94 Zakona o penzijskom i invalidskom osiguranju, koja tužba je odbijena, pa da, kako podnosilac svoja prava nije, sa uspjehom, ostvario u upravnom sporu, isti nema pravo na naknadu štete.
+
+6.5. Utvrđeno činjenično stanje u postupku koji je prethodio ustavnosudskom, primijenjeno materijalno pravo, predstavljaju ustavnopravno utemeljen osnov za donošenje predmetnih odluka. Pravni stavovi nadležnih sudova, po ocjeni Ustavnog suda, zasnovani su na mjerodavnim odredbama propisa, koji su važili u vrijeme donošenja predmetnih presuda, pri čemu Sud nije pronašao bilo šta što bi ukazivalo da su materijalno – pravni i procesno – pravni propisi proizvoljno ili nepravično primijenjeni na štetu podnosioca ustavne žalbe.
+
+6.6. U odnosu na navode žalbe da sudovi zanemaruju da se, u konkretnom slučaju, ne radi o provjeri zakonitosti upravnog akta, već o naknadi štete zbog nezakonitog i nepravilnog rada državnog organa, Ustavni sud ističe sljedeće:
+
+6.6.1. Konačno rješenje o visini penziji tužioca, donijeto je 22. jula 2016. godine. Visinu tako utvrđene penzije, sa svim pripadajućim usaglašavanjima, o čemu se organ uprave izjasnio u obrazloženju, tužilac je mogao da osporava u upravnom postupku, a kasnije i sporu, što je i uradio. S obzirom na to da navedeni postupci nijesu rezultirali uspjehom tužioca, jasno je da se naknada štete ne može potraživati u parnici, o čemu su sudovi dali ustavnopravno prihvatljive razloge.
+
+6.7. Kada je riječ o navodima žalbe koji se odnose na obrazloženje osporavane presude, Ustavni sud podsjeća da, prema ustaljenoj praksi Evropskog suda za ljudska prava i Ustavnog suda, član 6 stav 1 Evropske konvencije obavezuje sudove, između ostalog, da obrazlože svoje presude. Ova obaveza, međutim, ne može biti shvaćena kao obaveza da se u presudi iznesu svi detalji i daju odgovori na sva postavljena pitanja i iznesene argumente. Isto tako, konačne odluke žalbenih sudova ne moraju imati iscrpna obrazloženja (Evropska komisija za ljudska prava, Odluka 8769/07 od 16.jula 1981, OI 25), već obrazloženja koja se tiču relevantnih žalbenih navoda, koje takvima sud ocijeni, pa stoga Ustavni sud ocjenjuje da je obrazloženje presude zasnovano na jasnim i konzistentnim razlozima.
+
+6.8. Sagledavajući postupak koji je prethodio ustavnosudskom postupku kao jedinstvenu cjelinu, Ustavni sud ocjenjuje da je isti vođen na način kojim je podnosiocu ustavne žalbe bilo obezbijeđeno pravo na pravično suđenje iz odredaba člana 32 Ustava i člana 6 stav 1 Evropske konvencije
+
+7. Ustavni sud utvrdio je da navodi podnosioca vezani za ostala ustavna i konvencijska prava, na način kako su postavljeni u ustavnoj žalbi, te u mjeri u kojoj bi u okolnostima konkretnog slučaja osporavana presuda mogla uticati na ostvarivanje sadržaja tih ustavnih normi, ne upućuju na mogućnost povrede ljudskih prava i temeljnih sloboda zajamčenih Ustavom.
+
+Na osnovu iznijetih razloga, odlučeno je kao u izreci.
+
+U-III br. 129/22 Predsjednica Vijeća,
+28. jun 2022. godine Desanka Lopičić,s.r.
+P o d g o r i c a
+```
