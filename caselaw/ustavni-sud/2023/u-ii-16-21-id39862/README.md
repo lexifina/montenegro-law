@@ -1,0 +1,9 @@
+# U-II br.16/21 (2023-10-19)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2023-10-19
+- Broj predmeta: U-II br.16/21
+- Postupak: U-II Postupak za ocjenu saglasnosti drugih propisa i opštih akata sa Ustavom i zakonom
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-II br.16/21, iddok 39862)
+- Osporeni akt: Uredba o izmjenama i dopuni Uredbe o organizaciji i načinu rada Državne uprave (Službeni list Crne Gore broj 2/21.)
+- Ključne riječi: Osporeni akt prestao da važi prije pokretanja postupka za ocjenu njene ustavnosti i zakonitosti, prestao da važi prije pokretanja postupka,
