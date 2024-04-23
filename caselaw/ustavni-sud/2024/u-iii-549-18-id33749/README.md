@@ -1,0 +1,7 @@
+# U-III br.549/18 (2024-04-23)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2024-04-23
+- Broj predmeta: U-III br.549/18
+- Postupak: U-III Postupak odlučivanja o ustavnoj žalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.549/18, iddok 33749)
