@@ -1,0 +1,59 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2024-07-25
+date_basis: session
+filed: "2024-07-09"
+number: "U-III br.825/24"
+type: "Anonimisana odluka/rješenje"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.825/24, iddok 44296)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 44296
+osporeni_akt: "Rješenje Apelacionog suda CG, Kvsž.br.192/24 od 11.06.2024. godine"
+---
+
+# U-III br.825/24 (2024-07-25)
+
+```
+USTAVNI SUD CRNE GORE
+U-III broj 825/24
+25. jul 2024. godine
+P o d g o r i c a
+
+Ustavni sud Crne Gore, u Vijeću za odlučivanje o pritvorskim predmetima, u sastavu: predsjednica Momirka Tešić i sudije Faruk Resulbegović i Budimir Šćepanović, na osnovu odredaba člana 149 stav 1 tačka 3 Ustava Crne Gore, člana 37 tačka 3 i člana 49 tačka 3 Zakona o Ustavnom sudu Crne Gore (“Službeni list Crne Gore«, broj 11/15), na sjednici Vijeća od 25. jula 2024. godine, donio je
+
+R J E Š E NJ E
+
+ODBACUJE SE ustavna žalba.
+
+O b r a z l o ž e nj e
+
+1. S.Š., advokatica, iz P., podnijela je, u ime D.P., ustavnu žalbu protiv rješenja Apelacionog suda Crne Gore, Kvsž. br. 192/24 od 11. juna 2024. godine i rješenja Višeg suda u Podgorici, Kvs. br. 273/24, od 22. aprila 2024. godine, zbog povrede prava iz čl. 17, 20, 29, 30, 32 i 35 Ustava Crne Gore i čl. 1, 5, 6, 13 Evropske konvencije za zaštitu ljudskih prava i sloboda.
+
+2. Ustavni sud je nakon razmatranja navedene ustavne žalbe utvrdio da su se stekli uslovi iz odredbe člana 37 tačka 3 Zakona o Ustavnom sudu Crne Gore, da se ustavna žalba odbaci.
+
+3. Za odlučivanje u konkretnom predmetu pravno relevantne su odredbe:
+
+Ustav Crne Gore
+Član 149 stav 1 tačka 3
+Ustavni sud odlučuje o ustavnoj žalbi zbog povrede ljudskih prava i sloboda zajamčenih Ustavom, nakon iscrpljivanja svih djelotvornih pravnih sredstava.
+
+Zakon o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br. 11/15)
+
+Član 72
+Ustavna žalba sadrži: lično ime, prebivalište ili boravište i adresu, odnosno naziv i sjedište podnosioca ustavne žalbe, razloge ustavne žalbe sa obrazloženim navodima o povredi ljudskog prava ili slobode zajemčenih Ustavom, zahtjev o kojem Ustavni sud treba da odluči i potpis podnosioca ustavne žalbe, odnosno lica kome je izdato specijalno punomoćje za podnošenje ustavne žalbe.
+Pored podataka iz stava 1 ovog člana, ustavna žalba koja se podnosi protiv pojedinačnog akta sadrži i broji datum pojedinačnog akta protiv kojeg je izjavljena i naziv organa koji ga je donio, a ako se podnosi zbog nepostupanja, odnosno radnje, sadržii naziv organa koji nije postupao ili je preduzeo radnju koja je predmet ustavne žalbe.
+Uz ustavnu žalbu se podnosi i ovjerena fotokopija osporenog pojedinačnog akta, dokaz da su iscrpljena djelotvorna pravna sredstva, činjenice na kojima se zasniva tvrdnja o postojanju povrede prava i slobode kao i drugi dokazi od značaja za odlučivanje.
+
+4. Navedenom odredbom Zakona o Ustavnom sudu Crne Gore utvrđeni su procesni uslovi potrebni za podnošenje ustavne žalbe, koji, u konkretnom predmetu, nijesu ispunjeni.
+
+5. Naime, Ustavni sud je na sjednici održanoj dana 20. marta 2024. godine, donio Stavove o pravnim pitanjima koji se odnose na postupak prethodnog ispitivanja ustavne žalbe, gje je, između ostalog, navedeno da uz ustavnu žalbu mora biti priloženo specijalno punomoćje, u skladu sa članom 72 Zakona o Ustavnom sudu, koje sadrži naznaku da se punomoćje odnosi na zastupanje pred Ustavnim sudom, te da ukoliko uz ustavnu žalbu nije priloženo specijalno punomoćje, ustavna žalba će se odbaciti bez vraćanja na uređenje, nezavisno od toga da li je lice koje zastupa kvalifikovano lice (advokat) ili fizičko ili pravno lice koje to nije.
+
+6. U postupku ispitivanja ispunjenosti procesnih pretpostavki za vođenje postupka i odlučivanje, Ustavni sud je utvrdio da žalba ne sadrži potrebne podatke predviđene odredbom člana 72 Zakona o Ustavnom sudu Crne Gore (»Službeni list Crne Gore«, br.11/15), odnosno ne sadži potpis podnosioca ustavne žalbe, odnosno lica kome je izdato specijalno punomoćje za podnošenje ustavne žalbe. Dakle, kako ustavna žalba ne sadrži potpis podnosioca ustavne žalbe, a uz istu nije dostavljeno specijalno punomoćje za podnošenje ustavne žalbe izdato od strane podnosioca, stekli su se uslovi da se ustavna žalba odbaci, kao nedopuštena.
+
+Na osnovu iznijetih razloga riješeno je kao u dispozitivu.
+
+Predsjednica Vijeća,
+Momirka Tešić,s.r.
+```
