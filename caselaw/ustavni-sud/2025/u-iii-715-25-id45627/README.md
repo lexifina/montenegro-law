@@ -1,0 +1,10 @@
+# U-III br.715/25 (2025-10-23)
+
+- Sud: Ustavni sud Crne Gore (Constitutional Court of Montenegro)
+- Datum: 2025-10-23
+- Broj predmeta: U-III br.715/25
+- Postupak: U-III Postupak odlučivanja o ustavnoj žalbi
+- Izvor: https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.715/25, iddok 45627)
+- Osporeni akt: Rješenje Apelacionog suda CG, Kvsž.br.210/25 od 19.06.2025. godine
+- Član Ustava: Pravo na ličnu slobodu (pritvor) (član 30.), Lišenje slobode (član 29.),
+- Član Konvencije: Pravo na slobodu i bezbjednost (član 5. stav 1. tačka c i st. 3.,4. i 5.),
