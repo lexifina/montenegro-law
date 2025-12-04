@@ -1,0 +1,35 @@
+---
+court: "Ustavni sud Crne Gore"
+court_en: "Constitutional Court of Montenegro"
+date: 2025-12-04
+date_basis: session
+filed: "2023-12-07"
+number: "U-III br.1062/23"
+type: "Anonimisano/a izdvojeno/a mišljenje/a sudije/a"
+procedure: "U-III Postupak odlučivanja o ustavnoj žalbi"
+url: "https://www.ustavnisud.me/ustavnisud/arhiva.php (predmet U-III br.1062/23, iddok 43271)"
+source: "Ustavni sud Crne Gore, ustavnisud.me (arhiva odluka od 1964; tekst iz zvaničnog dokumenta)"
+iddok: 43271
+osporeni_akt: "Presuda Višeg suda u Podgorici, Uvp.br.1072/22 od 25.09.2023. godine"
+---
+
+# U-III br.1062/23 (2025-12-04)
+
+```
+Na osnovu člana 40 stav 3 Zakona o Ustavnom sudu Crne Gore („Službeni list Crne Gore“, br. 11/15 od 12. marta 2015. godine), daje se
+IZDVOJENO RAZLIČITO MIŠLJENJE SUDIJE SNEŽANE ARMENKO
+uz Odluku Ustavnog suda Crne Gore, U-III br. 1062/23
+Ustavni sud Crne Gore, na sjednici suda održanoj dana 3. decembra 2025. godine, većinom glasova, donio je Odluku u predmetu formiranom po ustavnoj žalbi koju je podnio B. Z., iz P., preko svoje punomoćnice, advokatice M. K., iz P., tako što je odbio ustavnu žalbu podnosioca izjavljenu protiv presude Vrhovnog suda Crne Gore, Uvp. br. 1072/22, od 25. septembra 2023. godine.
+Nisam saglasna sa Odlukom većine sudija Ustavnog suda, kao ni sa njenim obrazloženjem. Naprotiv, smatram da je u konkretnom slučaju Ustavni sud trebao donijeti odluku kojom usvaja ustavnu žalbu.
+Naime, razlog kojim se većina sudija Ustavnog suda rukovodila prilikom odbijanja ustavne žalba i na koje je uputila u ovoj Odluci jeste da obzirom da je u upravnom postuku i u upravnom sporu utvrđeno da je podnosilac povučen iz međunarodne misije zbog neprimjerenog i nevojničkog ponašanja, jer prema personalnom dokazu – iskazu podnosioca datom na zapisnik sačinjen u toku službenog razgovora podnosioca sa komandantom D.K., koji je podnosilac potpisao (iz čije sadržine proizilazi da se podnosilac kaje za učinjenu radnju i da se takvo njegovo ponašanje i nepromišljene izjave neće ponoviti), proizilazi da su se u njegovim radnjama stekla obilježja postupanja koja su predstavljala povredu Kodeksa vojne etike i koja su takve prirode da onemogućavaju njegov dalji angažman u ovoj misiji. Pravnom osnovu za donošenje odluke o povlačenju podnosioca iz misije učešća u međunarodnim snagama, prethodilo je sprovođenje neophodne procedure u vidu podnošenja predloga za donošenje odluke o prestanku angažovanja podnosioca u misiji, njegovo dostavljanje G.V.C.G., nakon čega je uslijedio predlog Načelnika G.V.C.G. da se donese odluka o povlačenju podnosioca iz predmetne misije i odluka Ministarstva odbrane o povlačenju podnosioca u skladu sa odredbom člana 38 stav 1 tačka 3 Zakona o Vojsci Crne Gore. S tim u vezi, po ocjeni većine sudija Ustavnog suda, izostanak disciplinskog postupka u trenutku donošenja odluke o povlačenju, odnosno njegovo okončanje u trenutku kada se predmetni postupak nalazio u fazi upravnog spora, kao ni sam ishod tog postupka, nije predstavljao neophodnu pretpostavku za odlučivanje o povlačenju podnosioca iz međunarodne misije. Prednje stoga, što je u konkretnom slučaju, predmet preispitivanja od strane upravnih organa, a zatim i Upravnog suda Crne Gore i Vrhovnog suda Crne Gore, upravo bila ocjena da li se u ponašanju podnosioca stekla obilježja radnje koja predstavlja kršenje vojne etike i koja onemogućavaju njegov dalji angažman u međunarodnoj misiji, a na osnovu raspoloživih podataka i dokaza u drugom postupku, nezavisnom od disciplinskog postupka (čiji je predmet bilo utvrđenje da li je podnosilac spornom radnjom izvršio disciplinski prestup – svako drugo postupanje kojim se šteti ugledu Vojske Crne Gore, a čija obilježja se ne moraju poistovijetiti sa radnjom koja je predmet ovog postupka).
+Ustavni sud je, takođe, ukazao da su neosnovani navodi podnosioca o tome da mu je povrijeđeno pravo na odbranu i učešće u postupku, jer mu je upravo u konkretnom postupku bilo omogućeno da se, u smislu odredbe člana 115 Zakona o Vojsci Crne Gore, izjasni o relevantim činjenicama i okolnostima slučaja, što je konstatovano u zapisniku sačinjenom povodom službenog razgovora.
+Povodom navoda o povredi prava na djelotvoran pravni lijek, Ustavni sud je u odluci konstatovao da podnosilac nije ponudio relevantne argumente koji bi opravdali njegove tvrdnje da je njegova žalba na bilo koji način bila lišena svoje djelotvornosti, ukazujući i to da u smislu odredbe člana 38 stav 4 Zakona o Vojsci Crne Gore, žalba protiv rješenja ministra kojim je, pored ostalog, odlučeno o drugim pravima i obavezama lica u službi u Vojsci Crne Gore, ne odlaže izvršenje rješenja, odnosno nema suspenzivno dejstvo.
+
+Smatram da je u situaciji poput ove, kada je u disciplinskom postupku, podnosilac bio oslobođen disciplinske odgovornosti za izvršenje disciplinskog prestupa – svako drugo postupanje suprotno propisima kojima se šteti ugledu Vojske iz odredbe člana 157 stav 1 tačka 27 Zakona o Vojsci Crne Gore, trebalo krenuti od rezultata navedenog disciplinskog postupka. Naime, opravdano se postavlja pitanje, kako se za obilježja bića disciplinskog prestupa, u situaciji kada je podnosilac oslobođen za njegovo izvršenje, u drugom postupku – povlačenja iz međunarodne vojne misije, utvrđuje odgovornost podnosioca i on sankcioniše za isto postupanje na način što je povučen iz međunarodne misije. Polazeći od načelne uloge Ustavnog suda da ovaj Sud ne može utvrđivati da li je podnosilac odgovoran za izvršenje povrede Kodeksa vojne etike, stavljenog mu na teret u postupku koji je prethodio ustavnosudskom, mišljenja sam da je Vrhovni sud Crne Gore, u smislu standarda prava na obrazloženu sudsku odluku, morao na ustavnopravno prihvatljiv način izvršiti analizu uticaja rezultata disciplinskog postupka na konkretan postupak povlačenja podnosioca iz međunarodne misije, a ne samo da na proizvoljan način zanemari međusobni uticaj navedenih postupaka. Isključivo dovođenjem u vezu navedenih postupaka i ocjenom njihovog međusobnog uticaja, u smislu razmatranja svih aspekata u kojima se oni podudaraju, nakon čega bi Vrhovni sud Crne Gore bio u prilici da donese konačan stav o odgovornosti podnosioca, navedeni slučaj bi bio razmotren u svim bitnim segmentima. Takođe, time bi bio zadovoljen i standard pravne sigurnosti, u smislu da bi podnosilac bio lišen neizvjesnosti povodom različitih ishoda postupaka, koji su suštinski za predmet ocjene imali iste okolnosti slučaja, budući da postoje dvije različite odluke upravnih organa, povodom iste stvari istog podnosioca, sa različitim razlozima.
+Stoga, smatram da je odluka Ustavnog suda trebala dati detaljan osvrt na razloge koje je podnosilac naveo u ustavnoj žalbi, odnosno da li se izostanak odgovornosti u disciplinskom postupku, povodom istih okolnosti, može posmatrati izolovano od postupka povlačenja iz međunarodno vojne misije ili pak ovi postupci stoje u neposrednoj vezi.
+
+Iz navedenih razloga glasala sam i protiv izreke i protiv obrazloženja Odluke Ustavnog suda.
+
+SUDIJA USTAVNOG SUDA,
+Snežana Armenko
+```
