@@ -1,0 +1,2 @@
+# Član 2
+Zakon o Sudskom savjetu i sudijama („Službeni list CG”, br. 11/15, 28/15, 42/18, 60/24, 92/25, 31/26 i 114/26) uskladiće se sa Amandmanima u roku od 30 dana od dana stupanja na snagu ovog zakona. Članovi Sudskog savjeta nastavljaju sa radom do isteka mandata, sa izuzetkom ministra pravde čiji mandat prestaje danom stupanja na snagu ovog zakona. Istog dana biće pokrenut postupak izbora novih članova iz reda sudija, čiji mandat počinje danom izbora.
