@@ -187,3 +187,5 @@ Ustav · 3 versions, from 2007-10-22 (latest in force: 2026-08-24) · <https://w
 | Преамбула | [preambula.md](preambula.md) | 0 |  |
 
 Act id: `ustav` (tags `ustav/<day>`; `python tools/on.py <day> ustav`).
+
+Napomene o objavljivanju u Službenom listu Crne Gore (Ustav 1/2007, Amandmani I-XVI 38/2013, Amandmani XVII-XXI 126/2026): [notes.json](notes.json).

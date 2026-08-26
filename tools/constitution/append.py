@@ -13,6 +13,9 @@ in tools/constitution/sources/<id>.txt; the sha256 of each PDF is recorded below
 script splits that text into articles (a paragraph ends where a line ends with . : or ; and the next line starts
 a new sentence; a numbered item "1) " always starts a line) and, with --commit, makes one commit per act, oldest first.
 
+With --notes it writes ustav/notes.json: the Službeni list publication notes of the Constitution and its amendments
+(as given by the PIS), and adds one line about it to ustav/README.md.
+
 Usage (stdlib only), from the repository root:
     python tools/constitution/append.py [--check-pdf <dir with downloaded PDFs>] [--commit]
 """
@@ -104,11 +107,46 @@ def commit(act, n):
     subprocess.run(git + ['commit', '-q', '-m', msg], check=True, env=env)
 
 
+PIS = 'https://www.sluzbenilist.me/propisi/'
+NOTES = {"status": [], "notes": [
+    {"provision": "Ustav Crne Gore (cijeli tekst)",
+     "note": "Službeni list Crne Gore, broj 1/2007, registarski broj 1 (matični broj 0/1/2007/1); donosilac: "
+             "Skupština Crne Gore (Ustavotvorna skupština); datum objavljivanja 25.10.2007; datum stupanja na snagu "
+             "22.10.2007. Ustavni zakon za sprovođenje Ustava: isti broj, registarski broj 2.",
+     "source": PIS + "297951"},
+    {"provision": "Amandmani I do XVI",
+     "note": "Službeni list Crne Gore, broj 38/2013, registarski broj 843 (matični broj 0/38/2013/843); donosilac: "
+             "Skupština Crne Gore; datum objavljivanja 02.08.2013; proglašeni 31.07.2013. Ustavni zakon za "
+             "sprovođenje Amandmana I do XVI: isti broj, registarski broj 844.",
+     "source": PIS + "307536"},
+    {"provision": "Amandmani XVII do XXI",
+     "note": "Službeni list Crne Gore, broj 126/2026, registarski broj 2206 (matični broj 0/126/2026/2206); "
+             "donosilac: Skupština Crne Gore; datum objavljivanja 26.08.2026; usvojeni 24.08.2026. Ustavni zakon za "
+             "sprovođenje Amandmana XVII do XXI: isti broj, registarski broj 2207, na snazi od 24.08.2026.",
+     "source": PIS + "397527"},
+]}
+NOTES_LINE = ('Napomene o objavljivanju u Službenom listu Crne Gore (Ustav 1/2007, Amandmani I-XVI 38/2013, '
+              'Amandmani XVII-XXI 126/2026): [notes.json](notes.json).')
+
+
+def write_notes():
+    import json
+    write(os.path.join(ROOT, 'ustav', 'notes.json'), json.dumps(NOTES, ensure_ascii=False, indent=2) + '\n')
+    readme = os.path.join(ROOT, 'ustav', 'README.md')
+    t = open(readme, encoding='utf-8').read()
+    if NOTES_LINE not in t:
+        write(readme, t.rstrip('\n') + '\n\n' + NOTES_LINE + '\n')
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--check-pdf')
     ap.add_argument('--commit', action='store_true')
+    ap.add_argument('--notes', action='store_true', help='write ustav/notes.json (gazette publication notes) only')
     a = ap.parse_args()
+    if a.notes:
+        write_notes()
+        return
     for act in ACTS:
         if a.check_pdf:
             h = hashlib.sha256(open(os.path.join(a.check_pdf, act['id'] + '.pdf'), 'rb').read()).hexdigest()
