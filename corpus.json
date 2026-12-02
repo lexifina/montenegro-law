@@ -1,0 +1,16 @@
+{
+ "corpus": "me/national/acts",
+ "path": "montenegro/national/acts",
+ "acts": 36001,
+ "future_branch": "buduce",
+ "publisher": "Službeni list Crne Gore",
+ "name": "Montenegro",
+ "code": "ME",
+ "coverage": "36001 acts, 36022 dated versions from 1992-01-15 to 2026-11-11",
+ "history": "in-force",
+ "history_from": "1992-01-15",
+ "record_to": "2026-11-11",
+ "checked_on": "2026-11-11",
+ "record_note": "Publisher: Službeni list Crne Gore.",
+ "in_force_trailer": "In-force"
+}
