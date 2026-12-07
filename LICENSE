@@ -9,6 +9,15 @@ spacing was normalised and letter-spaced headings were joined; and the versions 
 commits credited to the amendments and laws that made each change. The wording of the law was not changed,
 and no text was transliterated between scripts. The Official Gazette does not endorse this repository.
 
+Decisions of the Constitutional Court of Montenegro (caselaw/ustavni-sud/) are official texts of
+the Court, taken from its archive at www.ustavnisud.me (arhiva.php and the documents it serves),
+retrieved from December 2026. Court
+decisions are official acts and are not protected by copyright under the Law on Copyright and
+Related Rights (Zakon o autorskom i srodnim pravima, Article 9). Only the text layer of each official
+document is kept; spacing is normalised and page numbers dropped, the wording is unchanged. Decisions
+in individual cases concerning minors, family matters, sexual offences, health or asylum are not
+published. The Court does not endorse this repository.
+
 Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the
 tools) are dedicated to the public domain under CC0 1.0 Universal:
 https://creativecommons.org/publicdomain/zero/1.0/

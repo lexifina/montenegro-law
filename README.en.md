@@ -77,7 +77,7 @@ Each act is credited to itself, with its Gazette issue (`Zakon o radu (Službeni
 - **Acts as amended.** Apart from the Constitution, an act changed later is held as published: 3,188 are labelled `amended, not consolidated` in [data/acts.json](data/acts.json), with the acts that amend them in `amended_by`; those changes are not applied to their text.
 - **41,636 acts in force held back** ([data/held.json](data/held.json)): 21,209 whose in-force day cannot be read, 8,567 amended acts whose published text is not read yet, 3,997 of kinds not built yet, and 7,863 whose text or dates do not read cleanly (scanned pages, wrong glyphs, articles out of sequence, a day that contradicts the act).
 - **Acts no longer in force.** Only acts the PIS marks in force (Važeći) are read; repealed acts and earlier texts are not here.
-- **Case law, bills and drafts** are not part of this repository.
+- **Case law of other courts, bills and drafts** are not part of this repository. Decisions of the Constitutional Court (454, from the ustavnisud.me archive, 1964 on) are in [`caselaw/ustavni-sud/`](caselaw/ustavni-sud/), one per folder `<year>/<case number>-id<id>/`.
 
 ## Sources
 
