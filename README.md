@@ -77,7 +77,7 @@ Svaki akt se pripisuje samom sebi, sa brojem Službenog lista (`Zakon o radu (Sl
 - **Akte sa kasnijim izmjenama.** Osim Ustava, akt koji je kasnije mijenjan nalazi se ovdje onakav kakav je objavljen: 3.188 akata označeno je kao `amended, not consolidated` u [data/acts.json](data/acts.json), a akti koji ih mijenjaju navedeni su u `amended_by`; te izmjene nijesu primijenjene na njihov tekst.
 - **41.636 važećih akata koji još nijesu ovdje** ([data/held.json](data/held.json)): 21.209 akata čiji se dan stupanja na snagu ne može pročitati, 8.567 izmijenjenih akata čiji objavljeni tekst još nije pročitan, 3.997 akata vrsta koje još nijesu obrađene i 7.863 akta čiji se tekst ili datumi ne čitaju čisto (skenirane stranice, pogrešni glifovi, članovi van redosljeda, dan koji je u suprotnosti sa aktom).
 - **Akte koji više nijesu na snazi.** Čitaju se samo akti koje PIS označava kao važeće; ukinuti akti i raniji tekstovi nijesu ovdje.
-- **Sudsku praksu drugih sudova, predloge i nacrte propisa**: nijesu dio ovog repozitorijuma. Odluke Ustavnog suda (1.632, iz arhive ustavnisud.me, od 1964) nalaze se u [`caselaw/ustavni-sud/`](caselaw/ustavni-sud/), jedna po folderu `<godina>/<broj predmeta>-id<id>/`.
+- **Sudsku praksu drugih sudova, predloge i nacrte propisa**: nijesu dio ovog repozitorijuma. Odluke Ustavnog suda (2.881, iz arhive ustavnisud.me, od 1964) nalaze se u [`caselaw/ustavni-sud/`](caselaw/ustavni-sud/), jedna po folderu `<godina>/<broj predmeta>-id<id>/`.
 
 ## Izvori
 
